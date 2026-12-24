@@ -1,26 +1,7 @@
-[server]
-# Supaya fon di static/fonts bisa dipakai.
-enableStaticServing = true
-
 [browser]
 gatherUsageStats = false
 
 [theme]
 base = "light"
 primaryColor = "#c94a05"
-backgroundColor = "#fffaf0"
-secondaryBackgroundColor = "#fff0cf"
 textColor = "#433a4d"
-linkColor = "#1573bd"
-borderColor = "#d5cfdb"
-font = "Nunito, sans-serif"
-headingFont = "Nunito, sans-serif"
-headingFontWeights = 800
-headingFontSizes = ["2.1rem", "1.5rem", "1.2rem"]
-baseRadius = "12px"
-showWidgetBorder = true
-
-[[theme.fontFaces]]
-family = "Nunito"
-url = "app/static/fonts/Nunito.ttf"
-weight = "200 1000"

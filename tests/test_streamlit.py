@@ -1,40 +1,38 @@
 """Jalankan dari folder proyek: python -m unittest tests.test_streamlit"""
 
+import json
+import re
 import unittest
 
 from streamlit.testing.v1 import AppTest
 
-from src.search_engine import METHODS
+from app import create_app
+
+
+def tidy(html):
+    return re.sub(r"Selesai dalam \d+ milidetik", "", html).replace('"/static/', '"')
 
 
 class StreamlitApp(unittest.TestCase):
+    """Halaman yang dikirim ke Streamlit harus sama dengan halaman Flask."""
+
     @classmethod
     def setUpClass(cls):
-        cls.app = AppTest.from_file("../streamlit_app.py", default_timeout=180).run()
+        cls.flask = create_app().test_client()
 
-    def search(self, query, method):
-        self.app.text_input(key="query").set_value(query)
-        self.app.segmented_control(key="method").set_value(method)
-        self.app.button[0].click().run()
-        self.assertFalse(self.app.exception)
-        return " ".join(block.proto.body for block in self.app.get("html"))
-
-    def test_search(self):
-        for method in METHODS:
-            with self.subTest(method):
-                page = self.search("gaji guru", method)
-                self.assertIn(METHODS[method], page)
-                self.assertEqual(page.count('class="t-card"'), 5)
-
-    def test_compare(self):
-        self.assertEqual(self.search("gaji guru", "compare").count('class="t-card"'), 20)
-
-    def test_no_match_and_escaping(self):
-        self.assertIn("Tidak ada artikel", self.search("zzqx", "bm25"))
-        self.assertNotIn("<script>", self.search("<script>alert(1)</script>", "hybrid"))
-
-    def test_empty_query(self):
-        self.assertNotIn("t-card\"", self.search("", "hybrid"))
+    def test_same_pages(self):
+        for query in ({}, {"q": "gaji guru", "method": "compare", "k": "10"},
+                      {"q": "zzqx", "method": "bm25"}, {"q": "<script>alert(1)</script>"}):
+            with self.subTest(query):
+                app = AppTest.from_file("../streamlit_app.py", default_timeout=180)
+                for key, value in query.items():
+                    app.query_params[key] = value
+                app.run()
+                self.assertFalse(app.exception)
+                page = json.loads(app.get("component_instance")[0].proto.json_args)
+                self.assertEqual(page["status"], 200)
+                self.assertEqual(tidy(page["html"]),
+                                 tidy(self.flask.get("/", query_string=query).get_data(as_text=True)))
 
 
 if __name__ == "__main__":

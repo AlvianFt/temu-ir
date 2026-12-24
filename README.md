@@ -23,7 +23,8 @@ dipakai tanpa internet.
 
 ## Versi Streamlit
 
-`streamlit_app.py` memakai mesin pencarian yang sama dengan tampilan lebih sederhana, untuk versi online.
+`streamlit_app.py` menampilkan halaman Flask yang sama persis di Streamlit, untuk versi online. Perubahan di
+`templates/` dan `static/` otomatis ikut.
 
 ```powershell
 .\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
@@ -67,7 +68,7 @@ Parameter ditetapkan sebelum evaluasi dan tidak disetel dari query uji.
 |---|---|
 | `Tugas_3_Semantic_Hybrid_Search.ipynb` | Notebook lengkap beserta keluarannya |
 | `app.py`, `templates/`, `static/` | Prototipe web: Cari, Cara Kerja, Evaluasi |
-| `streamlit_app.py`, `.streamlit/config.toml` | Versi Streamlit dan temanya |
+| `streamlit_app.py`, `static/index.html` | Versi Streamlit dan penghubungnya ke halaman Flask |
 | `static/koran.js` | Lembar koran di latar beranda dan rak hasil, satu lembar untuk tiap artikel |
 | `src/semantic.py`, `src/hybrid.py` | Semantic Search dan RRF |
 | `src/pembahasan.py` | Penjelasan penyebab perbedaan hasil di halaman Evaluasi |

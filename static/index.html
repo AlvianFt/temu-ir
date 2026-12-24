@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="id" class="js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    html.menunggu, html.menunggu * { cursor:progress !important; }
+    body.memuat { align-items:center; justify-content:center; background:#dff3ff; }
+    body.memuat img { width:96px; }
+  </style>
+</head>
+<body class="memuat">
+<img src="media/logo.svg" alt="Memuat">
+<script>
+// Hanya dipakai versi Streamlit. Halaman Flask ditampilkan di sini apa adanya;
+// setiap permintaan halaman diteruskan ke streamlit_app.py, bukan ke alamat web.
+(() => {
+  const root = document.documentElement;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Streamlit mematikan gulir pada bingkai komponen.
+  try { frameElement.setAttribute('scrolling', 'auto'); } catch {}
+  const send = (type, data) => parent.postMessage({ isStreamlitMessage: true, type, ...data }, '*');
+  const waiting = new Map();
+  const prefix = Math.random().toString(36).slice(2);
+  let count = 0, shown = false, visit = 0, life = new AbortController();
+
+  function ask(url) {
+    const { pathname, search } = new URL(url, location.origin);
+    const id = `${prefix}-${++count}`;
+    root.classList.add('menunggu');
+    return new Promise(resolve => {
+      waiting.clear(); // permintaan terbaru menggantikan yang lama
+      waiting.set(id, resolve);
+      send('streamlit:setComponentValue', { dataType: 'json', value: { id, url: pathname + search } });
+    });
+  }
+
+  // Ganti seluruh halaman. Pendengar milik halaman lama dilepas supaya tidak berjalan dua kali.
+  async function show(html, hash = '') {
+    const page = new DOMParser().parseFromString(html, 'text/html');
+    const swap = async () => {
+      life.abort();
+      life = new AbortController();
+      delete window.koran;
+      root.classList.remove('swapped');
+      document.body.className = page.body.className;
+      document.body.replaceChildren(...page.body.childNodes);
+      await Promise.all([...page.querySelectorAll('head script[src]')].map(old => new Promise(done => {
+        const script = document.createElement('script');
+        script.async = false;
+        script.onload = script.onerror = () => { script.remove(); done(); };
+        script.src = old.getAttribute('src');
+        document.head.append(script);
+      })));
+      const goal = hash && document.getElementById(hash.slice(1));
+      if (goal) goal.scrollIntoView({ behavior: 'instant' }); else scrollTo({ top: 0, behavior: 'instant' });
+    };
+    if (shown && !calm && document.startViewTransition) await document.startViewTransition(swap).updateCallbackDone;
+    else await swap();
+    shown = true;
+  }
+
+  async function visitPage(url, record = true) {
+    const mine = ++visit, page = await ask(url);
+    if (mine !== visit) return;
+    if (record) remember({ url: String(url) }, '');
+    await show(page.html, new URL(url, location.origin).hash);
+  }
+
+  const remember = history.pushState.bind(history);
+  history.pushState = (state, title, url) => remember({ url: String(url) }, '');
+  addEventListener('popstate', e => e.state?.url && visitPage(e.state.url, false));
+
+  const load = window.fetch.bind(window);
+  window.fetch = (url, options) => {
+    const goal = new URL(url, location.href);
+    if (goal.origin !== location.origin || goal.pathname.includes('/component/')) return load(url, options);
+    visit++;
+    return ask(goal).then(page => new Response(page.html, { status: page.status, headers: { 'Content-Type': 'text/html' } }));
+  };
+
+  // Dipasang di window, jadi berjalan setelah app.js dan hanya menangani yang belum ditangani.
+  addEventListener('click', e => {
+    const link = e.target.closest?.('a[href]');
+    if (!link || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || link.target || link.origin !== location.origin || link.getAttribute('href').startsWith('#')) return;
+    e.preventDefault();
+    visitPage(link.href);
+  });
+  addEventListener('submit', e => {
+    if (e.defaultPrevented) return;
+    e.preventDefault();
+    const url = new URL(e.target.getAttribute('action') || '/', location.origin);
+    url.search = new URLSearchParams(new FormData(e.target));
+    visitPage(url.href);
+  });
+
+  addEventListener('message', e => {
+    if (e.source !== parent || e.data?.type !== 'streamlit:render') return;
+    const page = e.data.args;
+    const answer = waiting.get(page.id);
+    if (answer) {
+      waiting.delete(page.id);
+      root.classList.remove('menunggu');
+      answer(page);
+    } else if (!shown && !count) {
+      shown = true;
+      history.replaceState({ url: page.url }, '');
+      show(page.html).then(() => { shown = true; });
+    }
+  });
+
+  for (const target of [window, document]) {
+    const add = target.addEventListener.bind(target);
+    target.addEventListener = (type, listener, options) =>
+      add(type, listener, { ...(typeof options === 'object' ? options : { capture: !!options }), signal: life.signal });
+  }
+  send('streamlit:componentReady', { apiVersion: 1 });
+})();
+</script>
+</body>
+</html>
