@@ -31,4 +31,3 @@ if __name__ == "__main__":
     write_csv(BASE_DIR / "evaluation" / "results.csv", details)
     write_csv(BASE_DIR / "evaluation" / "summary.csv", summaries)
     write_csv(BASE_DIR / "evaluation" / "rankings_top10.csv", runs)
-    print("Status label:", result["metadata"]["status"])

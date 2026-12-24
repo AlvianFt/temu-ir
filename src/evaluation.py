@@ -29,7 +29,7 @@ def load_ground_truth(doc_ids):
     directory = BASE_DIR / "evaluation"
     metadata = json.loads((directory / "qrels_metadata.json").read_text(encoding="utf-8"))
     if metadata["dataset_signature"] != dataset_signature():
-        raise ValueError("Dataset berubah. Jalankan ulang evaluation/buat_qrels.py.")
+        raise ValueError("Dataset berubah, sehingga label di evaluation/qrels.csv tidak lagi cocok.")
     with (directory / "queries.csv").open(encoding="utf-8-sig", newline="") as file:
         queries = list(csv.DictReader(file))
     labels = defaultdict(dict)

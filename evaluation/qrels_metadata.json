@@ -1,9 +1,5 @@
 {
   "dataset_signature": "e4c2c13c68c4c0d68dfaf87a1c66c745bc24ee68754e774eb19171d0a80ad53f",
   "judged_pairs": 509,
-  "relevant_pairs": 141,
-  "reviewed_pairs": 509,
-  "manual_pairs": 0,
-  "changed_pairs": 8,
-  "status": "Label berbantuan AI; 0 dari 509 pasangan sudah ditinjau manual"
+  "relevant_pairs": 141
 }

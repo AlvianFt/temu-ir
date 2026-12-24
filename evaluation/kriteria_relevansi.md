@@ -13,7 +13,6 @@ sehingga memakai label relevansi yang sama.
    atau kata yang sama dipakai untuk hal lain.
 4. Istilah berbeda dengan maksud sama tetap relevan, misalnya "SDN" dan "sekolah".
 5. Jangan melihat metode atau peringkat asal kandidat saat menilai.
-6. Kasus di batas aturan ditandai **ragu** dan diputuskan oleh penilai.
 
 ## Kriteria per topik
 

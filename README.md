@@ -113,7 +113,6 @@ streamlit run streamlit_app.py
 | Perintah | Kegunaan |
 |---|---|
 | `python evaluate.py` | Menghitung ulang evaluasi untuk K = 5 dan K = 10 |
-| `python evaluation/buat_qrels.py` | Membuat ulang `qrels.csv` setelah kolom "label final" di `tinjauan_label.xlsx` diubah |
 | `python -m unittest discover tests` | Menjalankan tes |
 
 Penjelasan langkah demi langkah beserta keluarannya ada di [`Tugas_3_Semantic_Hybrid_Search.ipynb`](Tugas_3_Semantic_Hybrid_Search.ipynb).
