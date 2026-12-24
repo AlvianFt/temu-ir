@@ -1,0 +1,161 @@
+﻿query_id,topic_id,query,jenis,method,k,relevant_count,hits,precision,recall,mrr,map,retrieved_ids
+Q01,T01,sekolah rakyat,kata_kunci,tfidf,5,21,5,1.0,0.23809523809523808,1.0,1.0,D290 D193 D139 D252 D194
+Q01,T01,sekolah rakyat,kata_kunci,bm25,5,21,5,1.0,0.23809523809523808,1.0,1.0,D290 D182 D139 D252 D193
+Q01,T01,sekolah rakyat,kata_kunci,semantic,5,21,5,1.0,0.23809523809523808,1.0,1.0,D49 D252 D193 D5 D295
+Q01,T01,sekolah rakyat,kata_kunci,hybrid,5,21,5,1.0,0.23809523809523808,1.0,1.0,D252 D193 D295 D182 D139
+Q02,T02,anggaran MBG pendidikan,kata_kunci,tfidf,5,26,5,1.0,0.19230769230769232,1.0,1.0,D108 D207 D104 D101 D115
+Q02,T02,anggaran MBG pendidikan,kata_kunci,bm25,5,26,5,1.0,0.19230769230769232,1.0,1.0,D93 D104 D105 D108 D298
+Q02,T02,anggaran MBG pendidikan,kata_kunci,semantic,5,26,5,1.0,0.19230769230769232,1.0,1.0,D300 D207 D106 D298 D114
+Q02,T02,anggaran MBG pendidikan,kata_kunci,hybrid,5,26,5,1.0,0.19230769230769232,1.0,1.0,D300 D298 D104 D207 D93
+Q03,T03,ijazah Gibran,kata_kunci,tfidf,5,19,5,1.0,0.2631578947368421,1.0,1.0,D12 D13 D20 D25 D27
+Q03,T03,ijazah Gibran,kata_kunci,bm25,5,19,5,1.0,0.2631578947368421,1.0,1.0,D13 D20 D12 D25 D2
+Q03,T03,ijazah Gibran,kata_kunci,semantic,5,19,5,1.0,0.2631578947368421,1.0,1.0,D9 D16 D36 D27 D12
+Q03,T03,ijazah Gibran,kata_kunci,hybrid,5,19,5,1.0,0.2631578947368421,1.0,1.0,D9 D13 D12 D20 D16
+Q04,T04,gaji guru,kata_kunci,tfidf,5,9,3,0.6,0.3333333333333333,1.0,0.6,D77 D177 D79 D52 D143
+Q04,T04,gaji guru,kata_kunci,bm25,5,9,4,0.8,0.4444444444444444,1.0,0.8,D177 D77 D79 D297 D143
+Q04,T04,gaji guru,kata_kunci,semantic,5,9,5,1.0,0.5555555555555556,1.0,1.0,D177 D297 D77 D79 D178
+Q04,T04,gaji guru,kata_kunci,hybrid,5,9,5,1.0,0.5555555555555556,1.0,1.0,D177 D77 D297 D79 D178
+Q05,T05,keracunan MBG,kata_kunci,tfidf,5,2,1,0.2,0.5,1.0,0.5,D58 D48 D187 D51 D108
+Q05,T05,keracunan MBG,kata_kunci,bm25,5,2,1,0.2,0.5,1.0,0.5,D58 D187 D48 D51 D105
+Q05,T05,keracunan MBG,kata_kunci,semantic,5,2,1,0.2,0.5,0.5,0.25,D48 D58 D51 D105 D206
+Q05,T05,keracunan MBG,kata_kunci,hybrid,5,2,1,0.2,0.5,1.0,0.5,D58 D48 D51 D105 D187
+Q06,T06,sekolah swasta gratis,kata_kunci,tfidf,5,8,4,0.8,0.5,1.0,0.76,D269 D299 D30 D43 D262
+Q06,T06,sekolah swasta gratis,kata_kunci,bm25,5,8,4,0.8,0.5,1.0,0.76,D299 D30 D269 D43 D262
+Q06,T06,sekolah swasta gratis,kata_kunci,semantic,5,8,4,0.8,0.5,1.0,0.71,D269 D30 D43 D262 D299
+Q06,T06,sekolah swasta gratis,kata_kunci,hybrid,5,8,4,0.8,0.5,1.0,0.76,D269 D30 D299 D43 D262
+Q07,T07,pembatasan AI siswa,kata_kunci,tfidf,5,2,2,0.4,1.0,1.0,1.0,D282 D287 D64 D8 D182
+Q07,T07,pembatasan AI siswa,kata_kunci,bm25,5,2,2,0.4,1.0,1.0,1.0,D282 D287 D64 D8 D182
+Q07,T07,pembatasan AI siswa,kata_kunci,semantic,5,2,2,0.4,1.0,1.0,1.0,D282 D287 D8 D270 D167
+Q07,T07,pembatasan AI siswa,kata_kunci,hybrid,5,2,2,0.4,1.0,1.0,1.0,D282 D287 D8 D64 D270
+Q08,T08,beasiswa,kata_kunci,tfidf,5,19,5,1.0,0.2631578947368421,1.0,1.0,D56 D57 D172 D230 D150
+Q08,T08,beasiswa,kata_kunci,bm25,5,19,5,1.0,0.2631578947368421,1.0,1.0,D56 D172 D57 D150 D128
+Q08,T08,beasiswa,kata_kunci,semantic,5,19,5,1.0,0.2631578947368421,1.0,1.0,D56 D128 D161 D172 D182
+Q08,T08,beasiswa,kata_kunci,hybrid,5,19,5,1.0,0.2631578947368421,1.0,1.0,D56 D172 D128 D161 D57
+Q09,T09,sekolah rusak,kata_kunci,tfidf,5,20,3,0.6,0.15,1.0,0.6,D116 D259 D60 D207 D50
+Q09,T09,sekolah rusak,kata_kunci,bm25,5,20,4,0.8,0.2,1.0,0.8,D116 D293 D60 D259 D207
+Q09,T09,sekolah rusak,kata_kunci,semantic,5,20,5,1.0,0.25,1.0,1.0,D135 D60 D293 D259 D196
+Q09,T09,sekolah rusak,kata_kunci,hybrid,5,20,5,1.0,0.25,1.0,1.0,D293 D60 D259 D135 D116
+Q10,T10,Hardiknas 2026,kata_kunci,tfidf,5,15,5,1.0,0.3333333333333333,1.0,1.0,D253 D256 D238 D241 D237
+Q10,T10,Hardiknas 2026,kata_kunci,bm25,5,15,5,1.0,0.3333333333333333,1.0,1.0,D237 D256 D253 D241 D238
+Q10,T10,Hardiknas 2026,kata_kunci,semantic,5,15,5,1.0,0.3333333333333333,1.0,1.0,D237 D256 D255 D238 D241
+Q10,T10,Hardiknas 2026,kata_kunci,hybrid,5,15,5,1.0,0.3333333333333333,1.0,1.0,D237 D256 D255 D238 D241
+Q11,T01,program pendidikan berasrama untuk anak keluarga miskin,parafrase,tfidf,5,21,4,0.8,0.19047619047619047,1.0,0.76,D5 D49 D252 D57 D139
+Q11,T01,program pendidikan berasrama untuk anak keluarga miskin,parafrase,bm25,5,21,5,1.0,0.23809523809523808,1.0,1.0,D5 D252 D266 D295 D246
+Q11,T01,program pendidikan berasrama untuk anak keluarga miskin,parafrase,semantic,5,21,5,1.0,0.23809523809523808,1.0,1.0,D5 D49 D266 D139 D252
+Q11,T01,program pendidikan berasrama untuk anak keluarga miskin,parafrase,hybrid,5,21,5,1.0,0.23809523809523808,1.0,1.0,D5 D266 D252 D49 D139
+Q12,T02,program makan siswa yang memakai jatah dana pendidikan,parafrase,tfidf,5,26,5,1.0,0.19230769230769232,1.0,1.0,D111 D94 D207 D115 D93
+Q12,T02,program makan siswa yang memakai jatah dana pendidikan,parafrase,bm25,5,26,5,1.0,0.19230769230769232,1.0,1.0,D94 D111 D207 D187 D115
+Q12,T02,program makan siswa yang memakai jatah dana pendidikan,parafrase,semantic,5,26,5,1.0,0.19230769230769232,1.0,1.0,D208 D115 D188 D93 D207
+Q12,T02,program makan siswa yang memakai jatah dana pendidikan,parafrase,hybrid,5,26,5,1.0,0.19230769230769232,1.0,1.0,D208 D115 D207 D93 D94
+Q13,T03,keabsahan bukti kelulusan SMA wakil presiden,parafrase,tfidf,5,19,5,1.0,0.2631578947368421,1.0,1.0,D1 D12 D13 D46 D27
+Q13,T03,keabsahan bukti kelulusan SMA wakil presiden,parafrase,bm25,5,19,5,1.0,0.2631578947368421,1.0,1.0,D1 D46 D12 D13 D9
+Q13,T03,keabsahan bukti kelulusan SMA wakil presiden,parafrase,semantic,5,19,5,1.0,0.2631578947368421,1.0,1.0,D16 D9 D4 D12 D41
+Q13,T03,keabsahan bukti kelulusan SMA wakil presiden,parafrase,hybrid,5,19,5,1.0,0.2631578947368421,1.0,1.0,D9 D12 D1 D16 D46
+Q14,T04,upah dan kesejahteraan pengajar sekolah,parafrase,tfidf,5,9,2,0.4,0.2222222222222222,1.0,0.27999999999999997,D216 D50 D67 D193 D190
+Q14,T04,upah dan kesejahteraan pengajar sekolah,parafrase,bm25,5,9,1,0.2,0.1111111111111111,1.0,0.2,D216 D67 D278 D8 D95
+Q14,T04,upah dan kesejahteraan pengajar sekolah,parafrase,semantic,5,9,2,0.4,0.2222222222222222,1.0,0.27999999999999997,D216 D142 D281 D258 D232
+Q14,T04,upah dan kesejahteraan pengajar sekolah,parafrase,hybrid,5,9,2,0.4,0.2222222222222222,1.0,0.3333333333333333,D216 D8 D232 D142 D226
+Q15,T05,siswa jatuh sakit akibat makanan gratis dari pemerintah,parafrase,tfidf,5,2,2,0.4,1.0,0.5,0.45,D207 D44 D216 D87 D58
+Q15,T05,siswa jatuh sakit akibat makanan gratis dari pemerintah,parafrase,bm25,5,2,2,0.4,1.0,1.0,0.75,D44 D208 D216 D58 D106
+Q15,T05,siswa jatuh sakit akibat makanan gratis dari pemerintah,parafrase,semantic,5,2,1,0.2,0.5,1.0,0.5,D44 D208 D187 D48 D233
+Q15,T05,siswa jatuh sakit akibat makanan gratis dari pemerintah,parafrase,hybrid,5,2,2,0.4,1.0,1.0,0.7,D44 D208 D216 D233 D58
+Q16,T06,belajar di sekolah non-negeri tanpa membayar SPP,parafrase,tfidf,5,8,1,0.2,0.125,0.25,0.05,D217 D216 D257 D189 D39
+Q16,T06,belajar di sekolah non-negeri tanpa membayar SPP,parafrase,bm25,5,8,1,0.2,0.125,0.25,0.05,D257 D217 D216 D189 D167
+Q16,T06,belajar di sekolah non-negeri tanpa membayar SPP,parafrase,semantic,5,8,2,0.4,0.25,1.0,0.3,D262 D1 D203 D171 D39
+Q16,T06,belajar di sekolah non-negeri tanpa membayar SPP,parafrase,hybrid,5,8,2,0.4,0.25,0.25,0.13,D39 D216 D257 D156 D189
+Q17,T07,aturan penggunaan kecerdasan buatan oleh pelajar,parafrase,tfidf,5,2,2,0.4,1.0,1.0,1.0,D287 D282 D227 D64 D214
+Q17,T07,aturan penggunaan kecerdasan buatan oleh pelajar,parafrase,bm25,5,2,2,0.4,1.0,1.0,1.0,D287 D282 D214 D267 D64
+Q17,T07,aturan penggunaan kecerdasan buatan oleh pelajar,parafrase,semantic,5,2,2,0.4,1.0,1.0,1.0,D287 D282 D198 D267 D142
+Q17,T07,aturan penggunaan kecerdasan buatan oleh pelajar,parafrase,hybrid,5,2,2,0.4,1.0,1.0,1.0,D287 D282 D267 D198 D86
+Q18,T08,bantuan biaya pendidikan bagi siswa dan mahasiswa,parafrase,tfidf,5,19,4,0.8,0.21052631578947367,1.0,0.6433333333333333,D128 D70 D26 D174 D56
+Q18,T08,bantuan biaya pendidikan bagi siswa dan mahasiswa,parafrase,bm25,5,19,3,0.6,0.15789473684210525,1.0,0.52,D174 D128 D70 D7 D26
+Q18,T08,bantuan biaya pendidikan bagi siswa dan mahasiswa,parafrase,semantic,5,19,1,0.2,0.05263157894736842,0.2,0.04,D152 D209 D33 D30 D122
+Q18,T08,bantuan biaya pendidikan bagi siswa dan mahasiswa,parafrase,hybrid,5,19,2,0.4,0.10526315789473684,1.0,0.27999999999999997,D174 D7 D152 D30 D128
+Q19,T09,bangunan kelas tidak layak dipakai belajar,parafrase,tfidf,5,20,4,0.8,0.2,1.0,0.6433333333333333,D135 D5 D130 D121 D259
+Q19,T09,bangunan kelas tidak layak dipakai belajar,parafrase,bm25,5,20,4,0.8,0.2,1.0,0.71,D135 D130 D5 D292 D121
+Q19,T09,bangunan kelas tidak layak dipakai belajar,parafrase,semantic,5,20,2,0.4,0.1,0.5,0.2333333333333333,D1 D116 D135 D34 D9
+Q19,T09,bangunan kelas tidak layak dipakai belajar,parafrase,hybrid,5,20,3,0.6,0.15,1.0,0.6,D135 D130 D292 D80 D142
+Q20,T10,peringatan hari pendidikan tanggal 2 Mei,parafrase,tfidf,5,15,5,1.0,0.3333333333333333,1.0,1.0,D253 D247 D256 D240 D255
+Q20,T10,peringatan hari pendidikan tanggal 2 Mei,parafrase,bm25,5,15,5,1.0,0.3333333333333333,1.0,1.0,D253 D247 D237 D255 D256
+Q20,T10,peringatan hari pendidikan tanggal 2 Mei,parafrase,semantic,5,15,5,1.0,0.3333333333333333,1.0,1.0,D247 D253 D240 D241 D256
+Q20,T10,peringatan hari pendidikan tanggal 2 Mei,parafrase,hybrid,5,15,5,1.0,0.3333333333333333,1.0,1.0,D247 D253 D237 D240 D256
+Q01,T01,sekolah rakyat,kata_kunci,tfidf,10,21,10,1.0,0.47619047619047616,1.0,1.0,D290 D193 D139 D252 D194 D5 D49 D213 D182 D3
+Q01,T01,sekolah rakyat,kata_kunci,bm25,10,21,10,1.0,0.47619047619047616,1.0,1.0,D290 D182 D139 D252 D193 D184 D295 D250 D176 D78
+Q01,T01,sekolah rakyat,kata_kunci,semantic,10,21,10,1.0,0.47619047619047616,1.0,1.0,D49 D252 D193 D5 D295 D80 D213 D78 D184 D176
+Q01,T01,sekolah rakyat,kata_kunci,hybrid,10,21,10,1.0,0.47619047619047616,1.0,1.0,D252 D193 D295 D182 D139 D184 D5 D290 D78 D213
+Q02,T02,anggaran MBG pendidikan,kata_kunci,tfidf,10,26,10,1.0,0.38461538461538464,1.0,1.0,D108 D207 D104 D101 D115 D93 D300 D106 D66 D107
+Q02,T02,anggaran MBG pendidikan,kata_kunci,bm25,10,26,10,1.0,0.38461538461538464,1.0,1.0,D93 D104 D105 D108 D298 D300 D66 D206 D114 D113
+Q02,T02,anggaran MBG pendidikan,kata_kunci,semantic,10,26,10,1.0,0.38461538461538464,1.0,1.0,D300 D207 D106 D298 D114 D107 D115 D104 D94 D101
+Q02,T02,anggaran MBG pendidikan,kata_kunci,hybrid,10,26,10,1.0,0.38461538461538464,1.0,1.0,D300 D298 D104 D207 D93 D114 D106 D105 D108 D107
+Q03,T03,ijazah Gibran,kata_kunci,tfidf,10,19,10,1.0,0.5263157894736842,1.0,1.0,D12 D13 D20 D25 D27 D1 D14 D2 D17 D16
+Q03,T03,ijazah Gibran,kata_kunci,bm25,10,19,10,1.0,0.5263157894736842,1.0,1.0,D13 D20 D12 D25 D2 D9 D1 D14 D27 D17
+Q03,T03,ijazah Gibran,kata_kunci,semantic,10,19,10,1.0,0.5263157894736842,1.0,1.0,D9 D16 D36 D27 D12 D46 D13 D17 D20 D2
+Q03,T03,ijazah Gibran,kata_kunci,hybrid,10,19,10,1.0,0.5263157894736842,1.0,1.0,D9 D13 D12 D20 D16 D27 D36 D2 D17 D46
+Q04,T04,gaji guru,kata_kunci,tfidf,10,9,5,0.5,0.5555555555555556,1.0,0.4662698412698412,D77 D177 D79 D52 D143 D104 D178 D297 D42 D72
+Q04,T04,gaji guru,kata_kunci,bm25,10,9,5,0.5,0.5555555555555556,1.0,0.5238095238095238,D177 D77 D79 D297 D143 D52 D178 D104 D72 D42
+Q04,T04,gaji guru,kata_kunci,semantic,10,9,6,0.6,0.6666666666666666,1.0,0.6222222222222222,D177 D297 D77 D79 D178 D209 D7 D54 D104 D190
+Q04,T04,gaji guru,kata_kunci,hybrid,10,9,6,0.6,0.6666666666666666,1.0,0.6222222222222222,D177 D77 D297 D79 D178 D104 D7 D54 D53 D216
+Q05,T05,keracunan MBG,kata_kunci,tfidf,10,2,1,0.1,0.5,1.0,0.5,D58 D48 D187 D51 D108 D207 D104 D93 D185 D116
+Q05,T05,keracunan MBG,kata_kunci,bm25,10,2,1,0.1,0.5,1.0,0.5,D58 D187 D48 D51 D105 D116 D93 D104 D108 D113
+Q05,T05,keracunan MBG,kata_kunci,semantic,10,2,1,0.1,0.5,0.5,0.25,D48 D58 D51 D105 D206 D188 D112 D187 D107 D113
+Q05,T05,keracunan MBG,kata_kunci,hybrid,10,2,1,0.1,0.5,1.0,0.5,D58 D48 D51 D105 D187 D206 D93 D113 D104 D116
+Q06,T06,sekolah swasta gratis,kata_kunci,tfidf,10,8,6,0.6,0.75,1.0,0.6281249999999999,D269 D299 D30 D43 D262 D39 D50 D200 D216 D171
+Q06,T06,sekolah swasta gratis,kata_kunci,bm25,10,8,6,0.6,0.75,1.0,0.6729166666666666,D299 D30 D269 D43 D262 D200 D39 D171 D216 D257
+Q06,T06,sekolah swasta gratis,kata_kunci,semantic,10,8,4,0.4,0.5,1.0,0.44375,D269 D30 D43 D262 D299 D32 D39 D24 D33 D35
+Q06,T06,sekolah swasta gratis,kata_kunci,hybrid,10,8,5,0.5,0.625,1.0,0.5642857142857143,D269 D30 D299 D43 D262 D39 D171 D24 D257 D32
+Q07,T07,pembatasan AI siswa,kata_kunci,tfidf,10,2,2,0.2,1.0,1.0,1.0,D282 D287 D64 D8 D182 D267 D123 D65 D270 D86
+Q07,T07,pembatasan AI siswa,kata_kunci,bm25,10,2,2,0.2,1.0,1.0,1.0,D282 D287 D64 D8 D182 D65 D267 D270 D123 D86
+Q07,T07,pembatasan AI siswa,kata_kunci,semantic,10,2,2,0.2,1.0,1.0,1.0,D282 D287 D8 D270 D167 D198 D182 D64 D24 D258
+Q07,T07,pembatasan AI siswa,kata_kunci,hybrid,10,2,2,0.2,1.0,1.0,1.0,D282 D287 D8 D64 D270 D182 D198 D267 D65 D123
+Q08,T08,beasiswa,kata_kunci,tfidf,10,19,10,1.0,0.5263157894736842,1.0,1.0,D56 D57 D172 D230 D150 D161 D228 D128 D180 D164
+Q08,T08,beasiswa,kata_kunci,bm25,10,19,10,1.0,0.5263157894736842,1.0,1.0,D56 D172 D57 D150 D128 D161 D164 D180 D230 D228
+Q08,T08,beasiswa,kata_kunci,semantic,10,19,10,1.0,0.5263157894736842,1.0,1.0,D56 D128 D161 D172 D182 D26 D180 D230 D228 D174
+Q08,T08,beasiswa,kata_kunci,hybrid,10,19,10,1.0,0.5263157894736842,1.0,1.0,D56 D172 D128 D161 D57 D180 D230 D182 D228 D164
+Q09,T09,sekolah rusak,kata_kunci,tfidf,10,20,7,0.7,0.35,1.0,0.5747619047619048,D116 D259 D60 D207 D50 D293 D235 D137 D135 D292
+Q09,T09,sekolah rusak,kata_kunci,bm25,10,20,7,0.7,0.35,1.0,0.6164285714285714,D116 D293 D60 D259 D207 D137 D235 D292 D50 D196
+Q09,T09,sekolah rusak,kata_kunci,semantic,10,20,8,0.8,0.4,1.0,0.7532142857142856,D135 D60 D293 D259 D196 D142 D121 D130 D29 D292
+Q09,T09,sekolah rusak,kata_kunci,hybrid,10,20,9,0.9,0.45,1.0,0.9,D293 D60 D259 D135 D116 D196 D292 D121 D130 D142
+Q10,T10,Hardiknas 2026,kata_kunci,tfidf,10,15,8,0.8,0.5333333333333333,1.0,0.7434920634920634,D253 D256 D238 D241 D237 D227 D255 D230 D244 D233
+Q10,T10,Hardiknas 2026,kata_kunci,bm25,10,15,8,0.8,0.5333333333333333,1.0,0.7675,D237 D256 D253 D241 D238 D255 D227 D244 D230 D233
+Q10,T10,Hardiknas 2026,kata_kunci,semantic,10,15,9,0.9,0.6,1.0,0.8788888888888889,D237 D256 D255 D238 D241 D244 D253 D227 D243 D231
+Q10,T10,Hardiknas 2026,kata_kunci,hybrid,10,15,9,0.9,0.6,1.0,0.8788888888888889,D237 D256 D255 D238 D241 D253 D244 D227 D231 D243
+Q11,T01,program pendidikan berasrama untuk anak keluarga miskin,parafrase,tfidf,10,21,8,0.8,0.38095238095238093,1.0,0.7254365079365078,D5 D49 D252 D57 D139 D80 D295 D246 D266 D228
+Q11,T01,program pendidikan berasrama untuk anak keluarga miskin,parafrase,bm25,10,21,9,0.9,0.42857142857142855,1.0,0.89,D5 D252 D266 D295 D246 D80 D49 D139 D57 D211
+Q11,T01,program pendidikan berasrama untuk anak keluarga miskin,parafrase,semantic,10,21,7,0.7,0.3333333333333333,1.0,0.7,D5 D49 D266 D139 D252 D80 D182 D161 D152 D208
+Q11,T01,program pendidikan berasrama untuk anak keluarga miskin,parafrase,hybrid,10,21,8,0.8,0.38095238095238093,1.0,0.8,D5 D266 D252 D49 D139 D80 D182 D295 D57 D161
+Q12,T02,program makan siswa yang memakai jatah dana pendidikan,parafrase,tfidf,10,26,10,1.0,0.38461538461538464,1.0,1.0,D111 D94 D207 D115 D93 D187 D208 D107 D66 D79
+Q12,T02,program makan siswa yang memakai jatah dana pendidikan,parafrase,bm25,10,26,9,0.9,0.34615384615384615,1.0,0.9,D94 D111 D207 D187 D115 D208 D109 D93 D206 D258
+Q12,T02,program makan siswa yang memakai jatah dana pendidikan,parafrase,semantic,10,26,9,0.9,0.34615384615384615,1.0,0.8788888888888889,D208 D115 D188 D93 D207 D300 D107 D48 D66 D109
+Q12,T02,program makan siswa yang memakai jatah dana pendidikan,parafrase,hybrid,10,26,10,1.0,0.38461538461538464,1.0,1.0,D208 D115 D207 D93 D94 D109 D111 D107 D66 D187
+Q13,T03,keabsahan bukti kelulusan SMA wakil presiden,parafrase,tfidf,10,19,10,1.0,0.5263157894736842,1.0,1.0,D1 D12 D13 D46 D27 D20 D16 D9 D41 D4
+Q13,T03,keabsahan bukti kelulusan SMA wakil presiden,parafrase,bm25,10,19,10,1.0,0.5263157894736842,1.0,1.0,D1 D46 D12 D13 D9 D27 D16 D20 D41 D4
+Q13,T03,keabsahan bukti kelulusan SMA wakil presiden,parafrase,semantic,10,19,10,1.0,0.5263157894736842,1.0,1.0,D16 D9 D4 D12 D41 D11 D1 D46 D20 D27
+Q13,T03,keabsahan bukti kelulusan SMA wakil presiden,parafrase,hybrid,10,19,10,1.0,0.5263157894736842,1.0,1.0,D9 D12 D1 D16 D46 D4 D41 D27 D20 D11
+Q14,T04,upah dan kesejahteraan pengajar sekolah,parafrase,tfidf,10,9,2,0.2,0.2222222222222222,1.0,0.15555555555555556,D216 D50 D67 D193 D190 D207 D234 D278 D24 D227
+Q14,T04,upah dan kesejahteraan pengajar sekolah,parafrase,bm25,10,9,2,0.2,0.2222222222222222,1.0,0.14814814814814814,D216 D67 D278 D8 D95 D190 D227 D113 D193 D234
+Q14,T04,upah dan kesejahteraan pengajar sekolah,parafrase,semantic,10,9,2,0.2,0.2222222222222222,1.0,0.15555555555555556,D216 D142 D281 D258 D232 D134 D8 D80 D209 D203
+Q14,T04,upah dan kesejahteraan pengajar sekolah,parafrase,hybrid,10,9,3,0.3,0.3333333333333333,1.0,0.24074074074074073,D216 D8 D232 D142 D226 D177 D229 D208 D24 D266
+Q15,T05,siswa jatuh sakit akibat makanan gratis dari pemerintah,parafrase,tfidf,10,2,2,0.2,1.0,0.5,0.45,D207 D44 D216 D87 D58 D111 D106 D208 D261 D21
+Q15,T05,siswa jatuh sakit akibat makanan gratis dari pemerintah,parafrase,bm25,10,2,2,0.2,1.0,1.0,0.75,D44 D208 D216 D58 D106 D87 D21 D233 D167 D206
+Q15,T05,siswa jatuh sakit akibat makanan gratis dari pemerintah,parafrase,semantic,10,2,2,0.2,1.0,1.0,0.6,D44 D208 D187 D48 D233 D185 D33 D216 D51 D58
+Q15,T05,siswa jatuh sakit akibat makanan gratis dari pemerintah,parafrase,hybrid,10,2,2,0.2,1.0,1.0,0.7,D44 D208 D216 D233 D58 D187 D48 D51 D87 D106
+Q16,T06,belajar di sekolah non-negeri tanpa membayar SPP,parafrase,tfidf,10,8,2,0.2,0.25,0.25,0.07291666666666666,D217 D216 D257 D189 D39 D269 D167 D287 D163 D28
+Q16,T06,belajar di sekolah non-negeri tanpa membayar SPP,parafrase,bm25,10,8,1,0.1,0.125,0.25,0.03125,D257 D217 D216 D189 D167 D39 D287 D28 D10 D143
+Q16,T06,belajar di sekolah non-negeri tanpa membayar SPP,parafrase,semantic,10,8,4,0.4,0.5,1.0,0.3,D262 D1 D203 D171 D39 D156 D43 D35 D47 D30
+Q16,T06,belajar di sekolah non-negeri tanpa membayar SPP,parafrase,hybrid,10,8,3,0.3,0.375,0.25,0.14375,D39 D216 D257 D156 D189 D262 D1 D167 D142 D47
+Q17,T07,aturan penggunaan kecerdasan buatan oleh pelajar,parafrase,tfidf,10,2,2,0.2,1.0,1.0,1.0,D287 D282 D227 D64 D214 D150 D241 D86 D232 D240
+Q17,T07,aturan penggunaan kecerdasan buatan oleh pelajar,parafrase,bm25,10,2,2,0.2,1.0,1.0,1.0,D287 D282 D214 D267 D64 D227 D198 D237 D297 D256
+Q17,T07,aturan penggunaan kecerdasan buatan oleh pelajar,parafrase,semantic,10,2,2,0.2,1.0,1.0,1.0,D287 D282 D198 D267 D142 D238 D275 D8 D81 D221
+Q17,T07,aturan penggunaan kecerdasan buatan oleh pelajar,parafrase,hybrid,10,2,2,0.2,1.0,1.0,1.0,D287 D282 D267 D198 D86 D274 D123 D142 D227 D237
+Q18,T08,bantuan biaya pendidikan bagi siswa dan mahasiswa,parafrase,tfidf,10,19,5,0.5,0.2631578947368421,1.0,0.40499999999999997,D128 D70 D26 D174 D56 D57 D7 D189 D28 D30
+Q18,T08,bantuan biaya pendidikan bagi siswa dan mahasiswa,parafrase,bm25,10,19,6,0.6,0.3157894736842105,1.0,0.4326984126984127,D174 D128 D70 D7 D26 D28 D57 D68 D56 D161
+Q18,T08,bantuan biaya pendidikan bagi siswa dan mahasiswa,parafrase,semantic,10,19,2,0.2,0.10526315789473684,0.2,0.05333333333333333,D152 D209 D33 D30 D122 D174 D7 D29 D32 D35
+Q18,T08,bantuan biaya pendidikan bagi siswa dan mahasiswa,parafrase,hybrid,10,19,5,0.5,0.2631578947368421,1.0,0.3026984126984127,D174 D7 D152 D30 D128 D57 D39 D28 D56 D209
+Q19,T09,bangunan kelas tidak layak dipakai belajar,parafrase,tfidf,10,20,7,0.7,0.35,1.0,0.5458730158730158,D135 D5 D130 D121 D259 D80 D132 D275 D292 D201
+Q19,T09,bangunan kelas tidak layak dipakai belajar,parafrase,bm25,10,20,7,0.7,0.35,1.0,0.5940476190476189,D135 D130 D5 D292 D121 D132 D275 D80 D201 D281
+Q19,T09,bangunan kelas tidak layak dipakai belajar,parafrase,semantic,10,20,4,0.4,0.2,0.5,0.19952380952380952,D1 D116 D135 D34 D9 D12 D130 D198 D229 D113
+Q19,T09,bangunan kelas tidak layak dipakai belajar,parafrase,hybrid,10,20,5,0.5,0.25,1.0,0.4,D135 D130 D292 D80 D142 D106 D216 D259 D81 D60
+Q20,T10,peringatan hari pendidikan tanggal 2 Mei,parafrase,tfidf,10,15,9,0.9,0.6,1.0,0.9,D253 D247 D256 D240 D255 D241 D237 D243 D238 D236
+Q20,T10,peringatan hari pendidikan tanggal 2 Mei,parafrase,bm25,10,15,8,0.8,0.5333333333333333,1.0,0.788888888888889,D253 D247 D237 D255 D256 D240 D241 D236 D238 D37
+Q20,T10,peringatan hari pendidikan tanggal 2 Mei,parafrase,semantic,10,15,8,0.8,0.5333333333333333,1.0,0.8,D247 D253 D240 D241 D256 D237 D255 D239 D24 D227
+Q20,T10,peringatan hari pendidikan tanggal 2 Mei,parafrase,hybrid,10,15,9,0.9,0.6,1.0,0.8788888888888889,D247 D253 D237 D240 D256 D241 D255 D227 D243 D239

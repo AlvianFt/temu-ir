@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% from '_ui.html' import icon, mascot, wave, cloud %}
+{% block title %}Cara Kerja | Temu{% endblock %}
+{% block content %}
+<div class="band band-green band-top">{{ cloud(76, 34, 100) }}{{ cloud(87, 96, 130, 4) }}<div class="container page-heading"><div id="mascot">{{ mascot() }}</div><div><h1>Perjalanan sebuah query</h1><p>BM25 mencari kata yang sama. Semantic Search mencari kalimat yang vektornya berdekatan. Hybrid menggabungkan urutan keduanya.</p></div></div></div>
+<div class="band band-white">{{ wave(2) }}<ol class="container path" aria-label="Enam langkah sistem">
+  {% for symbol, colour, title, text in [
+    ('news', 'compare', 'Kumpulkan artikel', stats.document_count|string + ' artikel dari Tugas 1, judul dan isi.'),
+    ('text', 'bm25', 'Buat index kata', 'Teks dirapikan dan diubah ke kata dasar untuk TF-IDF dan BM25.'),
+    ('cut', 'semantic', 'Pecah artikel', 'Isi dibagi per ' + config.chunk|string + ' kata, tumpang tindih ' + config.overlap|string + ' kata, supaya muat di model.'),
+    ('semantic', 'semantic', 'Ubah jadi vektor', stats.chunk_count|string + ' bagian diubah menjadi vektor 384 dimensi.'),
+    ('search', 'semantic', 'Hitung kemiripan', 'Skor cosine artikel diambil dari bagian yang paling mirip dengan query.'),
+    ('hybrid', 'hybrid', 'Gabungkan peringkat', 'Peringkat BM25 dan Semantic digabung dengan RRF.')] %}
+  <li class="method-{{ colour }} is-on"><span class="node">{{ icon(symbol) }}</span><div><h3>{{ loop.index }}. {{ title }}</h3><p>{{ text }}</p></div></li>
+  {% endfor %}
+</ol></div>
+<div class="band band-night">{{ wave(1) }}<div class="container"><section class="panel" aria-labelledby="demo-title">
+  <h2 id="demo-title">Coba hitung peringkatnya</h2>
+  <form class="inline-form" action="{{ url_for('how_it_works') }}#demo-title" method="get"><label>Query<input type="text" name="q" value="{{ query }}" maxlength="300"></label><button class="button" type="submit">Hitung</button></form>
+  <p class="formula">Skor = 1 / ({{ config.rrf_k }} + peringkat BM25) + 1 / ({{ config.rrf_k }} + peringkat Semantic)</p>
+  <ol class="sum">{% for item in result.results %}{% set b, s, k = item.bm25_rank, item.semantic_rank, config.rrf_k %}
+    <li class="reveal"><strong>{{ item.rank }}. {{ item.title }}</strong><div class="sum-row"><span class="{{ 'method-bm25' if b and b <= config.rrf_depth else 'out' }}">BM25 {% if not b %}tidak ditemukan{% elif b > config.rrf_depth %}#{{ b }}, tidak dihitung{% else %}#{{ b }}: 1/{{ k + b }}{% endif %}</span>+<span class="{{ 'method-semantic' if s <= config.rrf_depth else 'out' }}">Semantic {% if s > config.rrf_depth %}#{{ s }}, tidak dihitung{% else %}#{{ s }}: 1/{{ k + s }}{% endif %}</span>=<span class="method-hybrid">{{ '%.4f'|format(item.score) }}</span></div></li>
+  {% else %}<li>Tidak ada hasil.</li>{% endfor %}</ol>
+  <p class="note">Hanya {{ config.rrf_depth }} artikel teratas dari tiap metode yang dihitung. Kemiripan vektor bukan berarti sistem memahami makna seperti manusia, jadi hasilnya tetap bisa keliru.</p>
+  <p class="note">Model embedding: {{ config.model }}. BM25: k1 = {{ config.k1 }}, b = {{ config.b }}.</p>
+</section>
+</div></div>
+<div class="band band-cream">{{ wave(2) }}<div class="container split">
+<section class="panel" aria-labelledby="data-title">
+  <h2 id="data-title">Pembersihan data</h2>
+  <ul class="facts">
+    <li>Artikel dibuang jika kolom wajibnya kosong, URL-nya tidak valid, atau URL maupun isinya sama dengan artikel lain.</li>
+    <li>Dari {{ stats.raw_count }} artikel, <strong>{{ stats.discarded|length }} dibuang</strong> dan {{ stats.document_count }} dipakai. Setiap artikel punya nomor unik, D1 sampai D{{ stats.document_count }}.</li>
+    <li>Untuk TF-IDF dan BM25, teks dibuat huruf kecil, dibersihkan dari HTML dan tautan, dipecah per kata, dibuang kata umumnya, lalu diubah ke kata dasar. Hasilnya {{ '{:,}'.format(stats.vocabulary_size)|replace(',', '.') }} kata berbeda.</li>
+    <li>Kata seperti “tidak” dan “tanpa” dipertahankan karena mengubah arti.</li>
+    <li>Untuk Semantic Search, hanya tautan yang dibuang. Kalimatnya dibiarkan utuh karena model membaca konteks antarkata.</li>
+  </ul>
+</section>
+<section class="panel" aria-labelledby="model-title">
+  <h2 id="model-title">Kenapa memakai model ini</h2>
+  <p class="muted">{{ config.model }}</p>
+  <ul class="facts">
+    <li><strong>Mendukung bahasa Indonesia.</strong> Pada uji Mr. TyDi berbahasa Indonesia, pembuat model melaporkan MRR@10 63,2, sedangkan BM25 38,2.</li>
+    <li><strong>Dilatih untuk pencarian.</strong> Model membedakan query dan isi dokumen, dan data latihnya mencakup pasangan judul dan isi berita.</li>
+    <li><strong>Ringan.</strong> Sekitar 118 juta parameter dan 470 MB, jadi bisa dijalankan di laptop tanpa internet.</li>
+    <li><strong>Terbuka.</strong> Lisensinya MIT.</li>
+    <li><strong>Batasannya:</strong> hanya membaca 512 token, sebagian besar data latih tahap akhirnya bukan bahasa Indonesia, dan model lain belum dibandingkan di proyek ini.</li>
+  </ul>
+  <p class="links"><a href="https://huggingface.co/{{ config.model }}" target="_blank" rel="noopener noreferrer">Halaman model di Hugging Face</a><a href="https://arxiv.org/abs/2402.05672" target="_blank" rel="noopener noreferrer">Makalah Multilingual E5 (Wang dkk., 2024)</a></p>
+</section>
+</div></div>
+{% endblock %}

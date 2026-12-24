@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c94a05">
+  <meta name="description" content="Cari berita pendidikan dengan TF-IDF, BM25, Semantic Search, dan Hybrid Search.">
+  <title>{% block title %}Temu: Pencarian Berita Pendidikan{% endblock %}</title>
+  <link rel="icon" href="{{ url_for('static', filename='media/logo.svg', v='2') }}" type="image/svg+xml">
+  <link rel="preload" href="{{ url_for('static', filename='fonts/Nunito.ttf') }}" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v='ceria-8') }}">
+  <script>document.documentElement.classList.add('js')</script>
+  {% if page == 'search' %}<script src="{{ url_for('static', filename='koran.js', v='ceria-8') }}" defer></script>{% endif %}
+  <script src="{{ url_for('static', filename='app.js', v='ceria-8') }}" defer></script>
+</head>
+{% from '_ui.html' import icon, logo, wave, mascot %}
+<body class="{{ page }}-page">
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <header class="site-header">
+    <div class="container header-in">
+      <a class="brand" href="{{ url_for('home') }}" aria-label="Temu, beranda">{{ logo() }}</a>
+      <nav class="main-nav" aria-label="Navigasi utama">{% for key, endpoint, symbol, label in [('search', 'home', 'search', 'Cari'), ('how', 'how_it_works', 'flow', 'Cara Kerja'), ('evaluation', 'evaluation', 'chart', 'Evaluasi')] %}<a href="{{ url_for(endpoint) }}" {% if page == key %}aria-current="page"{% endif %}>{{ icon(symbol) }}{{ label }}</a>{% endfor %}</nav>
+    </div>
+  </header>
+  <main id="main">{% block content %}{% endblock %}</main>
+  {% if page == 'search' %}<script type="application/json" id="articles">{{ articles|tojson }}</script>{% endif %}
+  <footer class="site-footer">{{ wave(3) }}
+    <div class="footer-mascot">{{ mascot(glass=False) }}</div>
+    <div class="container footer-in">
+      <div><a class="brand" href="{{ url_for('home') }}" aria-label="Temu, beranda">{{ logo() }}</a><p>Prototipe Tugas 3 Temu Kembali Informasi</p></div>
+      <nav aria-label="Navigasi bawah"><h2>Halaman</h2><a href="{{ url_for('home') }}">Cari</a><a href="{{ url_for('how_it_works') }}">Cara Kerja</a><a href="{{ url_for('evaluation') }}">Evaluasi</a></nav>
+      <div><h2>Koleksi</h2><p>{{ stats.document_count }} artikel Suara.com</p><p>{{ '{:,}'.format(stats.vocabulary_size).replace(',', '.') }} kata dalam index</p><p>{{ stats.chunk_count }} bagian artikel dalam embedding</p></div>
+    </div>
+  </footer>
+</body>
+</html>

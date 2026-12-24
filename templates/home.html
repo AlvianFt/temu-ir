@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% from '_ui.html' import icon, mascot, prop, wave, cloud, search_form %}
+{% block title %}{% if query %}{{ query }} | Temu{% else %}Temu: Pencarian Berita Pendidikan{% endif %}{% endblock %}
+{% block content %}
+{% if not query %}
+<div class="band band-sky">{{ cloud(1, 60, 130) }}{{ cloud(35, 44, 84, 3) }}{{ cloud(90, 42, 120, 5) }}
+<section class="container hero" aria-labelledby="search-title">
+  <div class="scene">
+    <p class="bubble bubble-down" id="bubble" aria-live="polite">Halo! Mau cari berita apa hari ini?</p>
+    <div class="scene-stage">
+      <span class="scene-shadow"></span>
+      <div class="prop" style="--w:21%;--x:0%;--y:14%;--d:0s">{{ prop('news') }}</div>
+      <div class="prop" style="--w:20%;--x:80%;--y:3%;--d:-1.3s">{{ prop('school') }}</div>
+      <div class="prop" style="--w:20%;--x:1%;--y:58%;--d:-2.2s">{{ prop('pencil') }}</div>
+      <div class="prop" style="--w:20%;--x:83%;--y:60%;--d:-.7s">{{ prop('book') }}</div>
+      <button class="mascot-button" type="button" id="mascot" data-flip="maskot" aria-label="Minta fakta dari maskot Temu">{{ mascot(cap=True) }}</button>
+    </div>
+  </div>
+  <div class="hero-copy">
+    <h1 id="search-title">Cari berita pendidikan</h1>
+    <p>Tulis kata kunci atau kalimat biasa, lalu lihat cara tiap metode menemukannya.</p>
+    {{ search_form(url_for('home'), methods, method, top_k, query) }}
+  </div>
+</section>
+</div>
+
+<section class="band band-white method-tfidf" aria-labelledby="l1">{{ wave(1) }}<div class="container lesson lesson-flip reveal">
+  <div class="lesson-copy"><h2 id="l1">kata langka lebih berharga</h2><p>TF-IDF memberi bobot besar pada kata yang jarang muncul di koleksi, lalu membandingkan bobot kata query dengan artikel.</p><a class="button button-method" href="{{ url_for('home', q='sekolah rakyat', method='tfidf') }}">Coba “sekolah rakyat”</a></div>
+  <figure class="demo"><h3>Bobot IDF kata dalam koleksi ini</h3>
+    <div class="bars">{% for row in idf %}<div class="bar-row"><b>{{ row.word }}<small>{{ row.count }} artikel</small></b><span class="bar-track"><i class="bar-fill" data-grow style="--v:{{ '%.3f'|format(row.idf / idf_max) }}"></i></span><span class="val">{{ '%.2f'|format(row.idf)|replace('.', ',') }}</span></div>{% endfor %}</div>
+    <p class="demo-note">Makin sedikit artikel yang memuat sebuah kata, makin besar bobotnya.</p></figure>
+</div></section>
+
+<section class="band band-green method-bm25" aria-labelledby="l2">{{ wave(2) }}<div class="container lesson reveal">
+  <div class="lesson-copy"><h2 id="l2">mengulang kata ada batasnya</h2><p>BM25 juga mencocokkan kata, tetapi tambahan nilainya makin kecil setiap kata itu diulang. Artikel yang panjang ikut disesuaikan.</p><a class="button button-method" href="{{ url_for('home', q='gaji guru', method='bm25') }}">Coba “gaji guru”</a></div>
+  <figure class="demo" id="bm25-demo" data-k1="{{ config.k1 }}"><h3>Ulangi satu kata di dalam artikel</h3>
+    <div class="stack-demo" aria-hidden="true"><span style="--h:{{ 100 / (config.k1 + 1) }}"><b>1,00</b></span></div>
+    <p class="demo-note" aria-live="polite">Kata muncul 1 kali: pengali 1,00.</p>
+    <div class="demo-actions"><button class="button button-method" type="button" data-add>Tambah satu kata</button><button class="button button-line" type="button" data-reset>Ulangi</button></div></figure>
+</div></section>
+
+<section class="band band-night method-semantic" aria-labelledby="l3">{{ wave(1) }}<div class="container lesson lesson-flip reveal">
+  <div class="lesson-copy"><h2 id="l3">katanya boleh berbeda</h2><p>Semantic Search mengubah kalimat menjadi deretan angka, lalu mencari yang arahnya berdekatan. Hasilnya tetap bisa keliru.</p><a class="button button-method" href="{{ url_for('home', q='belajar di sekolah non-negeri tanpa membayar SPP', method='semantic') }}">Coba kalimat ini</a></div>
+  <figure class="demo"><h3>Apa yang dibandingkan?</h3>
+    <div class="segment" id="semantic-demo"><button class="tile is-picked" type="button" data-mode="kata" aria-pressed="true">Kata yang sama</button><button class="tile" type="button" data-mode="kalimat" aria-pressed="false">Seluruh kalimat</button></div>
+    <div class="sentences" data-mode="kata"><p><small>Query</small>belajar di <mark>sekolah</mark> non-negeri tanpa membayar SPP</p><p><small>Contoh judul</small><mark>sekolah</mark> swasta gratis</p></div>
+    <p class="demo-note" id="semantic-note" aria-live="polite">Hanya kata “sekolah” yang sama, dan kata itu muncul di {{ school_count }} artikel.</p></figure>
+</div></section>
+
+<section class="band band-cream method-hybrid" aria-labelledby="l4">{{ wave(2) }}<div class="container lesson reveal">
+  <div class="lesson-copy"><h2 id="l4">dua urutan jadi satu</h2><p>Hybrid Search menggabungkan peringkat BM25 dan Semantic Search. Artikel yang tinggi di kedua daftar naik ke atas.</p><a class="button button-method" href="{{ url_for('how_it_works', q='gaji guru') }}">Lihat perhitungannya</a></div>
+  <figure class="demo" id="sort-demo"><h3>Lima hasil Hybrid untuk “gaji guru”</h3>
+    <div class="segment">{% for key, label in [('bm25', 'BM25'), ('semantic', 'Semantic'), ('hybrid', 'Hybrid')] %}<button class="tile method-{{ key }} {{ 'is-picked' if key == 'hybrid' }}" type="button" data-sort="{{ key }}" aria-pressed="{{ 'true' if key == 'hybrid' else 'false' }}">{{ label }}</button>{% endfor %}</div>
+    <ol class="sorter">{% for r in sample %}<li data-hybrid="{{ r.rank }}" data-bm25="{{ r.bm25_rank or 999 }}" data-semantic="{{ r.semantic_rank }}"><span class="place">{{ r.rank }}</span>{{ r.title }}</li>{% endfor %}</ol>
+    <p class="demo-note">Angka menunjukkan peringkat artikel pada metode yang dipilih.</p></figure>
+</div></section>
+
+<section class="band band-white finale" aria-labelledby="cta">{{ wave(1) }}<div class="container reveal"><h2 id="cta">temukan beritamu sekarang</h2><a class="button" href="#query" id="to-search">{{ icon('search') }}Mulai mencari</a>
+  <div class="finale-props" aria-hidden="true"><div class="prop" style="--w:92px;--x:8%;--y:30%;--d:0s">{{ prop('news') }}</div><div class="prop" style="--w:84px;--x:25%;--y:62%;--d:-1.6s">{{ prop('book') }}</div><div class="prop" style="--w:84px;--x:69%;--y:58%;--d:-2.4s">{{ prop('pencil') }}</div><div class="prop" style="--w:96px;--x:84%;--y:22%;--d:-.8s">{{ prop('school') }}</div></div></div></section>
+
+{% else %}
+<div class="band band-sky band-top">{{ cloud(50, 26, 90) }}<div class="container">
+<div class="results-head"><div>
+<div class="results-top"><div id="mascot" data-flip="maskot">{{ mascot(cls='' if first.results or method == 'compare' else 'stay-sad') }}</div><div class="bubble bubble-left"><h1 tabindex="-1">{% if first.results or method == 'compare' %}Ini hasil untuk “{{ query }}”{% else %}Belum ketemu untuk “{{ query }}”{% endif %}</h1><p>Selesai dalam {{ '%.0f'|format(elapsed) }} milidetik</p></div></div>
+{{ search_form(url_for('home'), methods, method, top_k, query) }}
+</div><div class="rack" aria-hidden="true"><div id="rack"></div><p>{{ stats.document_count }} artikel, yang berwarna adalah hasilnya</p></div></div>
+</div></div>
+<div class="band band-white">{{ wave(1) }}<div class="container">
+{% if method == 'compare' %}<p class="notice">{{ icon('info') }}<span>Bandingkan <strong>urutan artikelnya</strong>, bukan angkanya, karena skala skornya berbeda. Tekan “Ada di … metode” untuk melacak satu artikel.</span></p>{% endif %}
+<div class="{% if method == 'compare' %}compare-grid{% endif %}">
+{% for name, search in searches.items() %}
+  <section id="hasil-{{ name }}" class="method-{{ name }}" aria-label="Hasil {{ methods[name] }}">
+    <div class="method-heading"><h2>{{ icon(name) }}{{ methods[name] }}</h2>{% if name in ('tfidf', 'bm25') %}<span class="count">{{ search.total_hits }} cocok</span>{% endif %}</div>
+    <div class="card-list">{% for item in search.results %}
+      <article class="card" data-doc="{{ item.doc_id }}" style="--i:{{ loop.index0 }}">
+        <div class="card-meta"><span class="rank">{{ item.rank }}</span><span>{{ item.doc_id }}</span><span class="score">{{ score_names[name] }} {{ '%.4f'|format(item.score) }}</span></div>
+        <h3><a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a></h3>
+        <p>{% if name in ('semantic', 'hybrid') %}<b class="why">Kalimat paling mirip:</b> {% endif %}{{ item.snippet }}</p>
+        {% if name == 'hybrid' or method == 'compare' %}<div class="chips">{% if name == 'hybrid' %}<span class="chip">BM25: {{ '#%d'|format(item.bm25_rank) if item.bm25_rank else 'tidak ada' }}</span><span class="chip">Semantic: #{{ item.semantic_rank }}</span>{% endif %}{% if method == 'compare' %}<button class="chip" type="button" data-track aria-pressed="false">{% if shared[item.doc_id] == 1 %}Hanya di sini{% else %}Ada di {{ shared[item.doc_id] }} metode{% endif %}</button>{% endif %}</div>{% endif %}
+      </article>
+    {% else %}<div class="card"><p>Tidak ada artikel yang memuat kata dari query ini. Coba Semantic Search atau kata lain.</p></div>{% endfor %}</div>
+  </section>
+{% endfor %}
+</div>
+<details class="fold"><summary>Bagaimana query ini diproses</summary><div><p><strong>TF-IDF dan BM25</strong> memakai kata dasar: {{ first.tokens|join(', ') or 'tidak ada kata tersisa' }}.</p>{% if first.unknown_terms %}<p><strong>Tidak ada dalam koleksi:</strong> {{ first.unknown_terms|join(', ') }}.</p>{% endif %}<p><strong>Semantic Search</strong> memakai kalimat asli dan selalu mengurutkan semua artikel, jadi hasilnya tetap muncul walaupun tidak ada yang relevan.</p><p><a href="{{ url_for('how_it_works', q=query) }}">Lihat perhitungan Hybrid untuk query ini</a></p></div></details>
+</div></div>
+{% endif %}
+{% endblock %}

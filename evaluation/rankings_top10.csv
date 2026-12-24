@@ -1,0 +1,801 @@
+﻿query_id,method,rank,doc_id,score,relevant,bm25_rank,semantic_rank,title
+Q01,tfidf,1,D290,0.20058792081396407,1,,,"Perkuat Pendidikan, Wamensos Dukung Pembangunan Sekolah Rakyat Maybrat"
+Q01,tfidf,2,D193,0.19099258343072845,1,,,"Prabowo Minta Anggaran Dijaga Ketat Demi Sekolah Rakyat: Negara Kaya, Tapi Harus Pandai Mengelola"
+Q01,tfidf,3,D139,0.17718425400426885,1,,,Wamensos Yakinkan Siswa Sekolah Rakyat Bisa Sukses Meski Berasal dari Keluarga Miskin
+Q01,tfidf,4,D252,0.17142041706469965,1,,,"Setahun Sekolah Rakyat 166 Titik 15 Ribu Harapan, Gus Ipul: Ini Gerakan Memutus Kemiskinan"
+Q01,tfidf,5,D194,0.1683211386813315,1,,,"12 Sekolah Rakyat Masuk Zona Hijau, Ditargetkan Rampung Juni 2026"
+Q01,tfidf,6,D5,0.16733231925874859,1,,,"93 Sekolah Rakyat Tahap II Selesai Dibangun, Targetkan Anak dari Keluarga Miskin"
+Q01,tfidf,7,D49,0.16409625416277304,1,,,Sekolah Rakyat Buka Akses Pendidikan Gratis bagi 44 Ribu Lebih Anak Keluarga Miskin
+Q01,tfidf,8,D213,0.1578154962715555,1,,,Wamen PANRB Dorong Kolaborasi Lintas Instansi Perkuat Program Sekolah Rakyat
+Q01,tfidf,9,D182,0.14789988662165632,1,,,Wamensos Apresiasi Dukungan ESQ Group untuk Pendidikan dan Karier Siswa Sekolah Rakyat
+Q01,tfidf,10,D3,0.14746333831294314,1,,,Sekolah Rakyat Tak Boleh Jadi Tempat Terjadinya Tiga Dosa Besar Pendidikan
+Q01,bm25,1,D290,4.1561068835487855,1,,,"Perkuat Pendidikan, Wamensos Dukung Pembangunan Sekolah Rakyat Maybrat"
+Q01,bm25,2,D182,4.1525296427593865,1,,,Wamensos Apresiasi Dukungan ESQ Group untuk Pendidikan dan Karier Siswa Sekolah Rakyat
+Q01,bm25,3,D139,4.151275454117359,1,,,Wamensos Yakinkan Siswa Sekolah Rakyat Bisa Sukses Meski Berasal dari Keluarga Miskin
+Q01,bm25,4,D252,4.141966282302925,1,,,"Setahun Sekolah Rakyat 166 Titik 15 Ribu Harapan, Gus Ipul: Ini Gerakan Memutus Kemiskinan"
+Q01,bm25,5,D193,4.13589281035954,1,,,"Prabowo Minta Anggaran Dijaga Ketat Demi Sekolah Rakyat: Negara Kaya, Tapi Harus Pandai Mengelola"
+Q01,bm25,6,D184,4.0775603630663735,1,,,Dua Sekolah Rakyat Permanen di Pasuruan Siap Gelar Open House pada Juli
+Q01,bm25,7,D295,4.068608028368795,1,,,"Perkuat Akses Pendidikan, Brantas Abipraya Garap Sekolah Rakyat di 7 Wilayah"
+Q01,bm25,8,D250,4.050674261383512,1,,,Wamensos Apresiasi Inisiatif Kudus dan Garut Percepat Pembangunan Sekolah Rakyat Permanen
+Q01,bm25,9,D176,4.032107923754264,1,,,Kemensos Pastikan Sekolah Rakyat Siap Gelar MPLS Serentak Mulai 14 Juli 2026
+Q01,bm25,10,D78,3.9964145508858246,1,,,"Target 150 Ribu Siswa Sekolah Rakyat Disorot, Dinilai Abaikan Akar Ketimpangan"
+Q01,semantic,1,D49,0.8751409649848938,1,,,Sekolah Rakyat Buka Akses Pendidikan Gratis bagi 44 Ribu Lebih Anak Keluarga Miskin
+Q01,semantic,2,D252,0.8696906566619873,1,,,"Setahun Sekolah Rakyat 166 Titik 15 Ribu Harapan, Gus Ipul: Ini Gerakan Memutus Kemiskinan"
+Q01,semantic,3,D193,0.866833508014679,1,,,"Prabowo Minta Anggaran Dijaga Ketat Demi Sekolah Rakyat: Negara Kaya, Tapi Harus Pandai Mengelola"
+Q01,semantic,4,D5,0.8657872080802917,1,,,"93 Sekolah Rakyat Tahap II Selesai Dibangun, Targetkan Anak dari Keluarga Miskin"
+Q01,semantic,5,D295,0.8624012470245361,1,,,"Perkuat Akses Pendidikan, Brantas Abipraya Garap Sekolah Rakyat di 7 Wilayah"
+Q01,semantic,6,D80,0.8623857498168945,1,,,Jangan Cuma Bangun Gedung! Sekolah Rakyat Harus Fokus pada Kualitas dan Akses
+Q01,semantic,7,D213,0.8604564070701599,1,,,Wamen PANRB Dorong Kolaborasi Lintas Instansi Perkuat Program Sekolah Rakyat
+Q01,semantic,8,D78,0.857018232345581,1,,,"Target 150 Ribu Siswa Sekolah Rakyat Disorot, Dinilai Abaikan Akar Ketimpangan"
+Q01,semantic,9,D184,0.8549576997756958,1,,,Dua Sekolah Rakyat Permanen di Pasuruan Siap Gelar Open House pada Juli
+Q01,semantic,10,D176,0.8537688851356506,1,,,Kemensos Pastikan Sekolah Rakyat Siap Gelar MPLS Serentak Mulai 14 Juli 2026
+Q01,hybrid,1,D252,0.031754032258064516,1,4,2,"Setahun Sekolah Rakyat 166 Titik 15 Ribu Harapan, Gus Ipul: Ini Gerakan Memutus Kemiskinan"
+Q01,hybrid,2,D193,0.03125763125763126,1,5,3,"Prabowo Minta Anggaran Dijaga Ketat Demi Sekolah Rakyat: Negara Kaya, Tapi Harus Pandai Mengelola"
+Q01,hybrid,3,D295,0.030309988518943745,1,7,5,"Perkuat Akses Pendidikan, Brantas Abipraya Garap Sekolah Rakyat di 7 Wilayah"
+Q01,hybrid,4,D182,0.030017921146953404,1,2,12,Wamensos Apresiasi Dukungan ESQ Group untuk Pendidikan dan Karier Siswa Sekolah Rakyat
+Q01,hybrid,5,D139,0.029957522915269395,1,3,11,Wamensos Yakinkan Siswa Sekolah Rakyat Bisa Sukses Meski Berasal dari Keluarga Miskin
+Q01,hybrid,6,D184,0.02964426877470356,1,6,9,Dua Sekolah Rakyat Permanen di Pasuruan Siap Gelar Open House pada Juli
+Q01,hybrid,7,D5,0.029138513513513514,1,14,4,"93 Sekolah Rakyat Tahap II Selesai Dibangun, Targetkan Anak dari Keluarga Miskin"
+Q01,hybrid,8,D290,0.029051670471052088,1,1,19,"Perkuat Pendidikan, Wamensos Dukung Pembangunan Sekolah Rakyat Maybrat"
+Q01,hybrid,9,D78,0.028991596638655463,1,10,8,"Target 150 Ribu Siswa Sekolah Rakyat Disorot, Dinilai Abaikan Akar Ketimpangan"
+Q01,hybrid,10,D213,0.028814262023217248,1,12,7,Wamen PANRB Dorong Kolaborasi Lintas Instansi Perkuat Program Sekolah Rakyat
+Q02,tfidf,1,D108,0.26056864902590193,1,,,DPR dan Pemerintah Jangan Akali Konstitusi: Pisahkan Anggaran MBG dari Dana Pendidikan Mulai 2027!
+Q02,tfidf,2,D207,0.2583863637041066,1,,,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q02,tfidf,3,D104,0.2458733095936594,1,,,Kabinet Bayangan: Dana MBG di Pos Pendidikan Korbankan Nasib Guru dan Sekolah
+Q02,tfidf,4,D101,0.23785726087128709,1,,,"Jangan Tunggu 2028, DPR Minta Anggaran MBG Keluar dari Pos Pendidikan Mulai 2027"
+Q02,tfidf,5,D115,0.23535228242860368,1,,,"Resmi, MK Larang Program MBG Pakai 20 Persen Anggaran Pendidikan"
+Q02,tfidf,6,D93,0.23381018923593158,1,,,Selamatkan Uang Pajak Rakyat! Prabowo Didesak Segera Pisahkan Dana MBG dari Anggaran Pendidikan
+Q02,tfidf,7,D300,0.23268735369657145,1,,,"DPR Resmi Masukkan Anggaran Makan Bergizi Gratis ke Pos Pendidikan, Segini Angkanya!"
+Q02,tfidf,8,D106,0.23174625863286674,1,,,Putusan MK Bongkar Pengaburan Dana Pendidikan untuk Program MBG
+Q02,tfidf,9,D66,0.22982099042642834,1,,,"Ikuti Putusan MK, Purbaya Akan Pisahkan MBG dari Dana Pendidikan Mulai 2028"
+Q02,tfidf,10,D107,0.21551387825100574,1,,,Harapan Baru Kesejahteraan Guru Setelah MK Pisahkan Dana MBG dari Pos Pendidikan
+Q02,bm25,1,D93,6.854147392701329,1,,,Selamatkan Uang Pajak Rakyat! Prabowo Didesak Segera Pisahkan Dana MBG dari Anggaran Pendidikan
+Q02,bm25,2,D104,6.850551821326279,1,,,Kabinet Bayangan: Dana MBG di Pos Pendidikan Korbankan Nasib Guru dan Sekolah
+Q02,bm25,3,D105,6.847041207330335,1,,,"Di Balik Kemenangan Gugatan MBG, Putusan MK Dinilai Sarat Kompromi Politik"
+Q02,bm25,4,D108,6.816300474204661,1,,,DPR dan Pemerintah Jangan Akali Konstitusi: Pisahkan Anggaran MBG dari Dana Pendidikan Mulai 2027!
+Q02,bm25,5,D298,6.787100525329723,1,,,Klarifikasi DPR soal Polemik MBG Sedot Anggaran Pendidikan
+Q02,bm25,6,D300,6.786709537012393,1,,,"DPR Resmi Masukkan Anggaran Makan Bergizi Gratis ke Pos Pendidikan, Segini Angkanya!"
+Q02,bm25,7,D66,6.780807922019729,1,,,"Ikuti Putusan MK, Purbaya Akan Pisahkan MBG dari Dana Pendidikan Mulai 2028"
+Q02,bm25,8,D206,6.7323570783840765,1,,,KPK Ungkap Banyak Stakeholder Pendidikan dan Kesehatan Teriak Gegara Anggaran MBG
+Q02,bm25,9,D114,6.722202713418919,1,,,"MK Putuskan Anggaran MBG Harus Dipisah dari Dana Pendidikan, Berlaku Paling Lambat APBN 2028"
+Q02,bm25,10,D113,6.718156767133291,1,,,Putusan MK soal Anggaran MBG Dinilai Masih Sisakan Celah hingga 2027
+Q02,semantic,1,D300,0.9039685130119324,1,,,"DPR Resmi Masukkan Anggaran Makan Bergizi Gratis ke Pos Pendidikan, Segini Angkanya!"
+Q02,semantic,2,D207,0.9011385440826416,1,,,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q02,semantic,3,D106,0.9000544548034668,1,,,Putusan MK Bongkar Pengaburan Dana Pendidikan untuk Program MBG
+Q02,semantic,4,D298,0.897367000579834,1,,,Klarifikasi DPR soal Polemik MBG Sedot Anggaran Pendidikan
+Q02,semantic,5,D114,0.8957130312919617,1,,,"MK Putuskan Anggaran MBG Harus Dipisah dari Dana Pendidikan, Berlaku Paling Lambat APBN 2028"
+Q02,semantic,6,D107,0.8955858945846558,1,,,Harapan Baru Kesejahteraan Guru Setelah MK Pisahkan Dana MBG dari Pos Pendidikan
+Q02,semantic,7,D115,0.8951512575149536,1,,,"Resmi, MK Larang Program MBG Pakai 20 Persen Anggaran Pendidikan"
+Q02,semantic,8,D104,0.8941794633865356,1,,,Kabinet Bayangan: Dana MBG di Pos Pendidikan Korbankan Nasib Guru dan Sekolah
+Q02,semantic,9,D94,0.8929823637008667,1,,,"Jangan Tunggu 2028, MBG dan Anggaran Pendidikan Didesak Pisah Tahun Depan"
+Q02,semantic,10,D101,0.8917906880378723,1,,,"Jangan Tunggu 2028, DPR Minta Anggaran MBG Keluar dari Pos Pendidikan Mulai 2027"
+Q02,hybrid,1,D300,0.031544957774465976,1,6,1,"DPR Resmi Masukkan Anggaran Makan Bergizi Gratis ke Pos Pendidikan, Segini Angkanya!"
+Q02,hybrid,2,D298,0.031009615384615385,1,5,4,Klarifikasi DPR soal Polemik MBG Sedot Anggaran Pendidikan
+Q02,hybrid,3,D104,0.030834914611005692,1,2,8,Kabinet Bayangan: Dana MBG di Pos Pendidikan Korbankan Nasib Guru dan Sekolah
+Q02,hybrid,4,D207,0.03021353930031804,1,11,2,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q02,hybrid,5,D93,0.03009207275993712,1,1,13,Selamatkan Uang Pajak Rakyat! Prabowo Didesak Segera Pisahkan Dana MBG dari Anggaran Pendidikan
+Q02,hybrid,6,D114,0.029877369007803793,1,9,5,"MK Putuskan Anggaran MBG Harus Dipisah dari Dana Pendidikan, Berlaku Paling Lambat APBN 2028"
+Q02,hybrid,7,D106,0.02976190476190476,1,12,3,Putusan MK Bongkar Pengaburan Dana Pendidikan untuk Program MBG
+Q02,hybrid,8,D105,0.029386529386529386,1,3,14,"Di Balik Kemenangan Gugatan MBG, Putusan MK Dinilai Sarat Kompromi Politik"
+Q02,hybrid,9,D108,0.028782894736842105,1,4,16,DPR dan Pemerintah Jangan Akali Konstitusi: Pisahkan Anggaran MBG dari Dana Pendidikan Mulai 2027!
+Q02,hybrid,10,D107,0.028665028665028666,1,14,6,Harapan Baru Kesejahteraan Guru Setelah MK Pisahkan Dana MBG dari Pos Pendidikan
+Q03,tfidf,1,D12,0.27307053712509355,1,,,"Respons Gibran Usai Putusan MK: Kalau Tak Lulus SMA, Tak Mungkin Saya Kuliah S1 di Singapura"
+Q03,tfidf,2,D13,0.26198461594430017,1,,,"Dampak Putusan MK: Peluang Gibran Maju Pilpres 2029 Terkunci, Kecuali Ikut Paket C"
+Q03,tfidf,3,D20,0.2601450219796447,1,,,MK Jawab Gugatan Ijazah Gibran Besok? Kuasa Hukum Denny Indrayana cs Belum diundang
+Q03,tfidf,4,D25,0.22756890875957975,1,,,Margarito soal Gugatan Ijazah Gibran di MK: Saya Tak Mengerti Kenapa Disidangkan
+Q03,tfidf,5,D27,0.18834241882049665,1,,,MK Tolak Hadirkan Wapres Gibran dalam Sidang Pembuktian Gugatan Syarat Pendidikan
+Q03,tfidf,6,D1,0.17168006185609333,1,,,"Respons Gibran Terkait Ijazah Dinilai Menyesatkan, Kuliah S1 Tak Otomatis Buktikan Tamat SMA"
+Q03,tfidf,7,D14,0.1704125041606529,1,,,Ada Dugaan Pertemuan Prabowo-Jokowi Ikut Memengaruhi Putusan MK Soal Ijazah Gibran
+Q03,tfidf,8,D2,0.15453670163361938,1,,,"Bantah Selundupkan Pasal Demi Loloskan Gibran, Hasyim: PKPU Berlaku untuk Semua!"
+Q03,tfidf,9,D17,0.14852927247837894,1,,,Denny Indrayana Yakin Putusan Hakim MK Soal Ijazah Gibran Tak Akan Bulat
+Q03,tfidf,10,D16,0.14717727372977576,1,,,"Meski Tak Temukan Bukti Gibran Lulus Setara SMA, MK Tak Berwenang Copot Wapres"
+Q03,bm25,1,D13,10.495564579676035,1,,,"Dampak Putusan MK: Peluang Gibran Maju Pilpres 2029 Terkunci, Kecuali Ikut Paket C"
+Q03,bm25,2,D20,10.368171437673437,1,,,MK Jawab Gugatan Ijazah Gibran Besok? Kuasa Hukum Denny Indrayana cs Belum diundang
+Q03,bm25,3,D12,9.867787720874945,1,,,"Respons Gibran Usai Putusan MK: Kalau Tak Lulus SMA, Tak Mungkin Saya Kuliah S1 di Singapura"
+Q03,bm25,4,D25,9.819357800809279,1,,,Margarito soal Gugatan Ijazah Gibran di MK: Saya Tak Mengerti Kenapa Disidangkan
+Q03,bm25,5,D2,8.841136145492289,1,,,"Bantah Selundupkan Pasal Demi Loloskan Gibran, Hasyim: PKPU Berlaku untuk Semua!"
+Q03,bm25,6,D9,8.826425594875765,1,,,"MK Tak Temukan Bukti Pendidikan yang Memadai, Mengapa KPU Bisa Meloloskan Gibran?"
+Q03,bm25,7,D1,8.718970359407473,1,,,"Respons Gibran Terkait Ijazah Dinilai Menyesatkan, Kuliah S1 Tak Otomatis Buktikan Tamat SMA"
+Q03,bm25,8,D14,8.244153849114515,1,,,Ada Dugaan Pertemuan Prabowo-Jokowi Ikut Memengaruhi Putusan MK Soal Ijazah Gibran
+Q03,bm25,9,D27,8.086774470814179,1,,,MK Tolak Hadirkan Wapres Gibran dalam Sidang Pembuktian Gugatan Syarat Pendidikan
+Q03,bm25,10,D17,7.427951485529002,1,,,Denny Indrayana Yakin Putusan Hakim MK Soal Ijazah Gibran Tak Akan Bulat
+Q03,semantic,1,D9,0.8772678375244141,1,,,"MK Tak Temukan Bukti Pendidikan yang Memadai, Mengapa KPU Bisa Meloloskan Gibran?"
+Q03,semantic,2,D16,0.8759304285049438,1,,,"Meski Tak Temukan Bukti Gibran Lulus Setara SMA, MK Tak Berwenang Copot Wapres"
+Q03,semantic,3,D36,0.8748143315315247,1,,,Gugatan Soal Ijazah Gibran ke MK Disebut Masuk Kategori Permohonan Pemakzulan
+Q03,semantic,4,D27,0.8731069564819336,1,,,MK Tolak Hadirkan Wapres Gibran dalam Sidang Pembuktian Gugatan Syarat Pendidikan
+Q03,semantic,5,D12,0.8725636005401611,1,,,"Respons Gibran Usai Putusan MK: Kalau Tak Lulus SMA, Tak Mungkin Saya Kuliah S1 di Singapura"
+Q03,semantic,6,D46,0.8724393248558044,1,,,"Gibran Digugat soal Keabsahan Cawapres, Apa yang Sebenarnya Dipersoalkan di MK?"
+Q03,semantic,7,D13,0.8722105026245117,1,,,"Dampak Putusan MK: Peluang Gibran Maju Pilpres 2029 Terkunci, Kecuali Ikut Paket C"
+Q03,semantic,8,D17,0.8719847202301025,1,,,Denny Indrayana Yakin Putusan Hakim MK Soal Ijazah Gibran Tak Akan Bulat
+Q03,semantic,9,D20,0.8717355132102966,1,,,MK Jawab Gugatan Ijazah Gibran Besok? Kuasa Hukum Denny Indrayana cs Belum diundang
+Q03,semantic,10,D2,0.8701629638671875,1,,,"Bantah Selundupkan Pasal Demi Loloskan Gibran, Hasyim: PKPU Berlaku untuk Semua!"
+Q03,hybrid,1,D9,0.031544957774465976,1,6,1,"MK Tak Temukan Bukti Pendidikan yang Memadai, Mengapa KPU Bisa Meloloskan Gibran?"
+Q03,hybrid,2,D13,0.03131881575727918,1,1,7,"Dampak Putusan MK: Peluang Gibran Maju Pilpres 2029 Terkunci, Kecuali Ikut Paket C"
+Q03,hybrid,3,D12,0.03125763125763126,1,3,5,"Respons Gibran Usai Putusan MK: Kalau Tak Lulus SMA, Tak Mungkin Saya Kuliah S1 di Singapura"
+Q03,hybrid,4,D20,0.030621785881252923,1,2,9,MK Jawab Gugatan Ijazah Gibran Besok? Kuasa Hukum Denny Indrayana cs Belum diundang
+Q03,hybrid,5,D16,0.03021353930031804,1,11,2,"Meski Tak Temukan Bukti Gibran Lulus Setara SMA, MK Tak Berwenang Copot Wapres"
+Q03,hybrid,6,D27,0.030117753623188408,1,9,4,MK Tolak Hadirkan Wapres Gibran dalam Sidang Pembuktian Gugatan Syarat Pendidikan
+Q03,hybrid,7,D36,0.02976190476190476,1,12,3,Gugatan Soal Ijazah Gibran ke MK Disebut Masuk Kategori Permohonan Pemakzulan
+Q03,hybrid,8,D2,0.02967032967032967,1,5,10,"Bantah Selundupkan Pasal Demi Loloskan Gibran, Hasyim: PKPU Berlaku untuk Semua!"
+Q03,hybrid,9,D17,0.028991596638655463,1,10,8,Denny Indrayana Yakin Putusan Hakim MK Soal Ijazah Gibran Tak Akan Bulat
+Q03,hybrid,10,D46,0.028850145288501453,1,13,6,"Gibran Digugat soal Keabsahan Cawapres, Apa yang Sebenarnya Dipersoalkan di MK?"
+Q04,tfidf,1,D77,0.2765465785133423,1,,,Tegas! Menkeu Purbaya Ungkap Tak Ada Kenaikan Gaji Guru di 2027
+Q04,tfidf,2,D177,0.23835792118861165,1,,,Wacana Gaji Guru Rp5 Juta Tuai Kritik: Apa Sudah Bisa Hidup Layak?
+Q04,tfidf,3,D79,0.21531802023624388,1,,,"Pasca Putusan MK, DPR Titip Pemerintah Naikkan Gaji Guru dari Anggaran Pendidikan"
+Q04,tfidf,4,D52,0.18431004615135985,0,,,"Prabowo Mau Gratiskan Pendidikan SD hingga Universitas Negeri, Dananya dari Uang Korupsi"
+Q04,tfidf,5,D143,0.1647792980384696,0,,,Peluang Cuan di Blok Masela Demi Gaji Guru dan Sekolah Kelas Dunia
+Q04,tfidf,6,D104,0.1341824738075716,0,,,Kabinet Bayangan: Dana MBG di Pos Pendidikan Korbankan Nasib Guru dan Sekolah
+Q04,tfidf,7,D178,0.13114692554520607,1,,,"FPTHSI Tepis Pidato Prabowo Sebut Gaji Guru Terkendala Anggaran: Dana Cukup, Tapi Salah Distribusi"
+Q04,tfidf,8,D297,0.12345928671179969,1,,,"Gaji Tak Cukup, Kebutuhan Hidup Menumpuk: Guru Honorer Nekat Rangkap Jabatan Meski Dilarang Aturan"
+Q04,tfidf,9,D42,0.11413066377594666,0,,,"Kumpulkan Para Menteri, Prabowo Matangkan Rencana Gratiskan Sekolah hingga PTN"
+Q04,tfidf,10,D72,0.09666289701025221,0,,,"Pidato Prabowo Tak Beri Kepastian, 20 Ribu PPPK Paruh Waktu Siap Geruduk Istana"
+Q04,bm25,1,D177,7.430994210075916,1,,,Wacana Gaji Guru Rp5 Juta Tuai Kritik: Apa Sudah Bisa Hidup Layak?
+Q04,bm25,2,D77,7.269706144700056,1,,,Tegas! Menkeu Purbaya Ungkap Tak Ada Kenaikan Gaji Guru di 2027
+Q04,bm25,3,D79,6.874262290694147,1,,,"Pasca Putusan MK, DPR Titip Pemerintah Naikkan Gaji Guru dari Anggaran Pendidikan"
+Q04,bm25,4,D297,6.647607618864333,1,,,"Gaji Tak Cukup, Kebutuhan Hidup Menumpuk: Guru Honorer Nekat Rangkap Jabatan Meski Dilarang Aturan"
+Q04,bm25,5,D143,6.597217155059873,0,,,Peluang Cuan di Blok Masela Demi Gaji Guru dan Sekolah Kelas Dunia
+Q04,bm25,6,D52,6.407791721984244,0,,,"Prabowo Mau Gratiskan Pendidikan SD hingga Universitas Negeri, Dananya dari Uang Korupsi"
+Q04,bm25,7,D178,5.444333073125616,1,,,"FPTHSI Tepis Pidato Prabowo Sebut Gaji Guru Terkendala Anggaran: Dana Cukup, Tapi Salah Distribusi"
+Q04,bm25,8,D104,5.318294606897706,0,,,Kabinet Bayangan: Dana MBG di Pos Pendidikan Korbankan Nasib Guru dan Sekolah
+Q04,bm25,9,D72,4.769372494841087,0,,,"Pidato Prabowo Tak Beri Kepastian, 20 Ribu PPPK Paruh Waktu Siap Geruduk Istana"
+Q04,bm25,10,D42,4.733453794473882,0,,,"Kumpulkan Para Menteri, Prabowo Matangkan Rencana Gratiskan Sekolah hingga PTN"
+Q04,semantic,1,D177,0.8850031495094299,1,,,Wacana Gaji Guru Rp5 Juta Tuai Kritik: Apa Sudah Bisa Hidup Layak?
+Q04,semantic,2,D297,0.8689279556274414,1,,,"Gaji Tak Cukup, Kebutuhan Hidup Menumpuk: Guru Honorer Nekat Rangkap Jabatan Meski Dilarang Aturan"
+Q04,semantic,3,D77,0.8670598268508911,1,,,Tegas! Menkeu Purbaya Ungkap Tak Ada Kenaikan Gaji Guru di 2027
+Q04,semantic,4,D79,0.8494521379470825,1,,,"Pasca Putusan MK, DPR Titip Pemerintah Naikkan Gaji Guru dari Anggaran Pendidikan"
+Q04,semantic,5,D178,0.8451946973800659,1,,,"FPTHSI Tepis Pidato Prabowo Sebut Gaji Guru Terkendala Anggaran: Dana Cukup, Tapi Salah Distribusi"
+Q04,semantic,6,D209,0.8437354564666748,0,,,"Biaya Sekolah Naik Gila-gilaan, Orang Tua Dipaksa Putar Otak Siapkan Dana Pendidikan"
+Q04,semantic,7,D7,0.843346118927002,0,,,"Realisasi Anggaran Pendidikan Rp 574,2 T di September 2026, MBG Sedot Rp 134,4 T"
+Q04,semantic,8,D54,0.8415267467498779,0,,,"Guru PPPK Jadi Penuh Waktu, DPR: Jangan Cuma Ubah Status, Tingkatkan Juga Mutu Pendidikan!"
+Q04,semantic,9,D104,0.8392391204833984,0,,,Kabinet Bayangan: Dana MBG di Pos Pendidikan Korbankan Nasib Guru dan Sekolah
+Q04,semantic,10,D190,0.8374415040016174,1,,,"Kritik Keras DPR Soal Anggaran Pendidikan 2027: Jangan Cuma Fokus Fisik, Guru Juga Butuh Sejahtera!"
+Q04,hybrid,1,D177,0.03278688524590164,1,1,1,Wacana Gaji Guru Rp5 Juta Tuai Kritik: Apa Sudah Bisa Hidup Layak?
+Q04,hybrid,2,D77,0.03200204813108039,1,2,3,Tegas! Menkeu Purbaya Ungkap Tak Ada Kenaikan Gaji Guru di 2027
+Q04,hybrid,3,D297,0.031754032258064516,1,4,2,"Gaji Tak Cukup, Kebutuhan Hidup Menumpuk: Guru Honorer Nekat Rangkap Jabatan Meski Dilarang Aturan"
+Q04,hybrid,4,D79,0.03149801587301587,1,3,4,"Pasca Putusan MK, DPR Titip Pemerintah Naikkan Gaji Guru dari Anggaran Pendidikan"
+Q04,hybrid,5,D178,0.030309988518943745,1,7,5,"FPTHSI Tepis Pidato Prabowo Sebut Gaji Guru Terkendala Anggaran: Dana Cukup, Tapi Salah Distribusi"
+Q04,hybrid,6,D104,0.02919863597612958,0,8,9,Kabinet Bayangan: Dana MBG di Pos Pendidikan Korbankan Nasib Guru dan Sekolah
+Q04,hybrid,7,D7,0.028814262023217248,0,12,7,"Realisasi Anggaran Pendidikan Rp 574,2 T di September 2026, MBG Sedot Rp 134,4 T"
+Q04,hybrid,8,D54,0.02690100430416069,0,22,8,"Guru PPPK Jadi Penuh Waktu, DPR: Jangan Cuma Ubah Status, Tingkatkan Juga Mutu Pendidikan!"
+Q04,hybrid,9,D53,0.02651914295749912,0,18,13,"230 Ribu Guru PPPK Bakal Jadi Penuh Waktu, DPR: Jangan Cuma Ganti Status!"
+Q04,hybrid,10,D216,0.026500526500526502,1,17,14,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q05,tfidf,1,D58,0.2862931647061187,1,,,"43 Ribu Orang Keracunan MBG, Koalisi Sipil Somasi Prabowo"
+Q05,tfidf,2,D48,0.21032975834694487,0,,,"Rentetan Kasus Keracunan Jadi Sorotan, Program MBG Tuai Penolakan di Sejumlah Daerah"
+Q05,tfidf,3,D187,0.19386306869671363,0,,,"Tolak Kelola Dapur MBG Demi Etika, Wali Murid di Sleman Bongkar Sisi Buruk Makan Bergizi Gratis"
+Q05,tfidf,4,D51,0.15531801797031716,0,,,"Kasus Keracunan Massal Meluas, Daerah Ramai-ramai Mulai Berani Tolak MBG"
+Q05,tfidf,5,D108,0.10402249916015809,0,,,DPR dan Pemerintah Jangan Akali Konstitusi: Pisahkan Anggaran MBG dari Dana Pendidikan Mulai 2027!
+Q05,tfidf,6,D207,0.1020941743344817,0,,,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q05,tfidf,7,D104,0.09941623930550242,0,,,Kabinet Bayangan: Dana MBG di Pos Pendidikan Korbankan Nasib Guru dan Sekolah
+Q05,tfidf,8,D93,0.09774813755746843,0,,,Selamatkan Uang Pajak Rakyat! Prabowo Didesak Segera Pisahkan Dana MBG dari Anggaran Pendidikan
+Q05,tfidf,9,D185,0.093184301439933,0,,,Ahli Pendidikan Tolak Adanya MBG: Lebih dari 2 Juta Pegawai Kantin Tergusur karena Program Ini
+Q05,tfidf,10,D116,0.0918725007558695,0,,,BGN Enggan MBG Dibenturkan dengan Sekolah Roboh: Enggak Nyambung
+Q05,bm25,1,D58,11.838961214677486,1,,,"43 Ribu Orang Keracunan MBG, Koalisi Sipil Somasi Prabowo"
+Q05,bm25,2,D187,10.377817627733583,0,,,"Tolak Kelola Dapur MBG Demi Etika, Wali Murid di Sleman Bongkar Sisi Buruk Makan Bergizi Gratis"
+Q05,bm25,3,D48,9.349399949055336,0,,,"Rentetan Kasus Keracunan Jadi Sorotan, Program MBG Tuai Penolakan di Sejumlah Daerah"
+Q05,bm25,4,D51,8.337343395729867,0,,,"Kasus Keracunan Massal Meluas, Daerah Ramai-ramai Mulai Berani Tolak MBG"
+Q05,bm25,5,D105,4.2978218055477395,0,,,"Di Balik Kemenangan Gugatan MBG, Putusan MK Dinilai Sarat Kompromi Politik"
+Q05,bm25,6,D116,4.2743111940637615,0,,,BGN Enggan MBG Dibenturkan dengan Sekolah Roboh: Enggak Nyambung
+Q05,bm25,7,D93,4.262831464328003,0,,,Selamatkan Uang Pajak Rakyat! Prabowo Didesak Segera Pisahkan Dana MBG dari Anggaran Pendidikan
+Q05,bm25,8,D104,4.228212951884943,0,,,Kabinet Bayangan: Dana MBG di Pos Pendidikan Korbankan Nasib Guru dan Sekolah
+Q05,bm25,9,D108,4.188454449199628,0,,,DPR dan Pemerintah Jangan Akali Konstitusi: Pisahkan Anggaran MBG dari Dana Pendidikan Mulai 2027!
+Q05,bm25,10,D113,4.140502973440073,0,,,Putusan MK soal Anggaran MBG Dinilai Masih Sisakan Celah hingga 2027
+Q05,semantic,1,D48,0.864044725894928,0,,,"Rentetan Kasus Keracunan Jadi Sorotan, Program MBG Tuai Penolakan di Sejumlah Daerah"
+Q05,semantic,2,D58,0.855915367603302,1,,,"43 Ribu Orang Keracunan MBG, Koalisi Sipil Somasi Prabowo"
+Q05,semantic,3,D51,0.8513529300689697,0,,,"Kasus Keracunan Massal Meluas, Daerah Ramai-ramai Mulai Berani Tolak MBG"
+Q05,semantic,4,D105,0.8507986068725586,0,,,"Di Balik Kemenangan Gugatan MBG, Putusan MK Dinilai Sarat Kompromi Politik"
+Q05,semantic,5,D206,0.8471723794937134,0,,,KPK Ungkap Banyak Stakeholder Pendidikan dan Kesehatan Teriak Gegara Anggaran MBG
+Q05,semantic,6,D188,0.8461829423904419,0,,,"Dana Pendidikan Dikuras Buat MBG, Pemerintah Terancam Gugatan Ganti Rugi Triliunan!"
+Q05,semantic,7,D112,0.8442832231521606,0,,,"Tak Perlu Tunggu 2028, Pemerintah Didesak Segera Keluarkan MBG dari Anggaran Pendidikan"
+Q05,semantic,8,D187,0.8422267436981201,0,,,"Tolak Kelola Dapur MBG Demi Etika, Wali Murid di Sleman Bongkar Sisi Buruk Makan Bergizi Gratis"
+Q05,semantic,9,D107,0.8420410752296448,0,,,Harapan Baru Kesejahteraan Guru Setelah MK Pisahkan Dana MBG dari Pos Pendidikan
+Q05,semantic,10,D113,0.8410937190055847,0,,,Putusan MK soal Anggaran MBG Dinilai Masih Sisakan Celah hingga 2027
+Q05,hybrid,1,D58,0.03252247488101534,1,1,2,"43 Ribu Orang Keracunan MBG, Koalisi Sipil Somasi Prabowo"
+Q05,hybrid,2,D48,0.032266458495966696,0,3,1,"Rentetan Kasus Keracunan Jadi Sorotan, Program MBG Tuai Penolakan di Sejumlah Daerah"
+Q05,hybrid,3,D51,0.03149801587301587,0,4,3,"Kasus Keracunan Massal Meluas, Daerah Ramai-ramai Mulai Berani Tolak MBG"
+Q05,hybrid,4,D105,0.031009615384615385,0,5,4,"Di Balik Kemenangan Gugatan MBG, Putusan MK Dinilai Sarat Kompromi Politik"
+Q05,hybrid,5,D187,0.030834914611005692,0,2,8,"Tolak Kelola Dapur MBG Demi Etika, Wali Murid di Sleman Bongkar Sisi Buruk Makan Bergizi Gratis"
+Q05,hybrid,6,D206,0.029083245521601686,0,13,5,KPK Ungkap Banyak Stakeholder Pendidikan dan Kesehatan Teriak Gegara Anggaran MBG
+Q05,hybrid,7,D93,0.02900988017658188,0,7,11,Selamatkan Uang Pajak Rakyat! Prabowo Didesak Segera Pisahkan Dana MBG dari Anggaran Pendidikan
+Q05,hybrid,8,D113,0.02857142857142857,0,10,10,Putusan MK soal Anggaran MBG Dinilai Masih Sisakan Celah hingga 2027
+Q05,hybrid,9,D104,0.02821939586645469,0,8,14,Kabinet Bayangan: Dana MBG di Pos Pendidikan Korbankan Nasib Guru dan Sekolah
+Q05,hybrid,10,D116,0.027809742999616416,0,6,19,BGN Enggan MBG Dibenturkan dengan Sekolah Roboh: Enggak Nyambung
+Q06,tfidf,1,D269,0.26372915840256067,1,,,103 Sekolah Swasta Gratis di Jakarta Resmi Diluncurkan
+Q06,tfidf,2,D299,0.23255808999784944,1,,,"Sekolah Swasta Gratis di Semarang Bertambah Jadi 133, Jangkau Lebih Banyak Siswa"
+Q06,tfidf,3,D30,0.23225057859186565,1,,,DPR Minta Pendidikan Gratis Prabowo Juga Berlaku untuk Sekolah Swasta
+Q06,tfidf,4,D43,0.1990447736586084,0,,,"Pendidikan Gratis SD Hingga Perguruan Tinggi Mulai Digodok, Kampus Swasta Masuk Skema?"
+Q06,tfidf,5,D262,0.186803662797362,1,,,"Sasar Wilayah Tanpa Negeri, 103 Sekolah Swasta di Jakarta Resmi Gratis Mulai Juli Ini!"
+Q06,tfidf,6,D39,0.15149137004523316,0,,,Sekolah Gratis Hanya untuk SPP? Ini Penjelasan Lengkap Mendikdasmen Soal Seragam dan Ekskul
+Q06,tfidf,7,D50,0.15122680785724482,0,,,Gebrakan Prabowo: Sekolah-Kuliah Gratis dan Berantas Korupsi Lewat Kesejahteraan
+Q06,tfidf,8,D200,0.14990756893440868,1,,,"Jateng Panen Penghargaan Pendidikan 2026, Buah Kerja Keras Sepanjang 2025"
+Q06,tfidf,9,D216,0.14903003359518846,0,,,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q06,tfidf,10,D171,0.14542097122115474,1,,,"Rp1,1 Triliun Anggaran Pendidikan Jakarta Tak Terserap, DPRD: Harusnya Bisa untuk Sekolah Gratis"
+Q06,bm25,1,D299,7.645174492529062,1,,,"Sekolah Swasta Gratis di Semarang Bertambah Jadi 133, Jangkau Lebih Banyak Siswa"
+Q06,bm25,2,D30,7.52182610278129,1,,,DPR Minta Pendidikan Gratis Prabowo Juga Berlaku untuk Sekolah Swasta
+Q06,bm25,3,D269,7.21499993292789,1,,,103 Sekolah Swasta Gratis di Jakarta Resmi Diluncurkan
+Q06,bm25,4,D43,7.17905007681115,0,,,"Pendidikan Gratis SD Hingga Perguruan Tinggi Mulai Digodok, Kampus Swasta Masuk Skema?"
+Q06,bm25,5,D262,7.036600676017061,1,,,"Sasar Wilayah Tanpa Negeri, 103 Sekolah Swasta di Jakarta Resmi Gratis Mulai Juli Ini!"
+Q06,bm25,6,D200,6.320435536855405,1,,,"Jateng Panen Penghargaan Pendidikan 2026, Buah Kerja Keras Sepanjang 2025"
+Q06,bm25,7,D39,6.291078532281764,0,,,Sekolah Gratis Hanya untuk SPP? Ini Penjelasan Lengkap Mendikdasmen Soal Seragam dan Ekskul
+Q06,bm25,8,D171,6.281265840666209,1,,,"Rp1,1 Triliun Anggaran Pendidikan Jakarta Tak Terserap, DPRD: Harusnya Bisa untuk Sekolah Gratis"
+Q06,bm25,9,D216,5.9936531244916225,0,,,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q06,bm25,10,D257,5.990434289747817,0,,,Mending Negeri atau Swasta? Viral Pria Ini Bongkar Selisih Biaya Rp360 Juta yang Bisa Jadi Aset Anak
+Q06,semantic,1,D269,0.8920902013778687,1,,,103 Sekolah Swasta Gratis di Jakarta Resmi Diluncurkan
+Q06,semantic,2,D30,0.8826472163200378,1,,,DPR Minta Pendidikan Gratis Prabowo Juga Berlaku untuk Sekolah Swasta
+Q06,semantic,3,D43,0.8774968981742859,0,,,"Pendidikan Gratis SD Hingga Perguruan Tinggi Mulai Digodok, Kampus Swasta Masuk Skema?"
+Q06,semantic,4,D262,0.8769035935401917,1,,,"Sasar Wilayah Tanpa Negeri, 103 Sekolah Swasta di Jakarta Resmi Gratis Mulai Juli Ini!"
+Q06,semantic,5,D299,0.8762494325637817,1,,,"Sekolah Swasta Gratis di Semarang Bertambah Jadi 133, Jangkau Lebih Banyak Siswa"
+Q06,semantic,6,D32,0.8758408427238464,0,,,"MPR Dukung Pendidikan Gratis hingga Perguruan Tinggi: Gagasan Luhur, Tapi Biayanya Tak Kecil"
+Q06,semantic,7,D39,0.8705686330795288,0,,,Sekolah Gratis Hanya untuk SPP? Ini Penjelasan Lengkap Mendikdasmen Soal Seragam dan Ekskul
+Q06,semantic,8,D24,0.8669769167900085,0,,,"Geruduk DPR Siang Ini, BEM SI Bawa 4 Tuntutan: Realisasikan Pendidikan Gratis Sekarang!"
+Q06,semantic,9,D33,0.866847038269043,0,,,Suahasil Ungkap Anggaran Sekolah Gratis Diambil dari Dana Pendidikan Rp 824 Triliun
+Q06,semantic,10,D35,0.8652228713035583,0,,,"Pendidikan Gratis di PTN Makin Serius Dikaji, Prabowo Bentuk Tim Khusus"
+Q06,hybrid,1,D269,0.032266458495966696,1,3,1,103 Sekolah Swasta Gratis di Jakarta Resmi Diluncurkan
+Q06,hybrid,2,D30,0.03225806451612903,1,2,2,DPR Minta Pendidikan Gratis Prabowo Juga Berlaku untuk Sekolah Swasta
+Q06,hybrid,3,D299,0.03177805800756621,1,1,5,"Sekolah Swasta Gratis di Semarang Bertambah Jadi 133, Jangkau Lebih Banyak Siswa"
+Q06,hybrid,4,D43,0.03149801587301587,0,4,3,"Pendidikan Gratis SD Hingga Perguruan Tinggi Mulai Digodok, Kampus Swasta Masuk Skema?"
+Q06,hybrid,5,D262,0.031009615384615385,1,5,4,"Sasar Wilayah Tanpa Negeri, 103 Sekolah Swasta di Jakarta Resmi Gratis Mulai Juli Ini!"
+Q06,hybrid,6,D39,0.029850746268656716,0,7,7,Sekolah Gratis Hanya untuk SPP? Ini Penjelasan Lengkap Mendikdasmen Soal Seragam dan Ekskul
+Q06,hybrid,7,D171,0.028594771241830064,1,8,12,"Rp1,1 Triliun Anggaran Pendidikan Jakarta Tak Terserap, DPRD: Harusnya Bisa untuk Sekolah Gratis"
+Q06,hybrid,8,D24,0.02821939586645469,0,14,8,"Geruduk DPR Siang Ini, BEM SI Bawa 4 Tuntutan: Realisasikan Pendidikan Gratis Sekarang!"
+Q06,hybrid,9,D257,0.027443609022556388,0,10,16,Mending Negeri atau Swasta? Viral Pria Ini Bongkar Selisih Biaya Rp360 Juta yang Bisa Jadi Aset Anak
+Q06,hybrid,10,D32,0.026515151515151516,0,28,6,"MPR Dukung Pendidikan Gratis hingga Perguruan Tinggi: Gagasan Luhur, Tapi Biayanya Tak Kecil"
+Q07,tfidf,1,D282,0.23489727865884463,1,,,Pembatasan AI bagi Siswa SD hingga SMA: Melindungi atau Mengancam Masa Depan Anak Bangsa?
+Q07,tfidf,2,D287,0.19084927327503598,1,,,"Pemerintah Terbitkan SKB 7 Menteri soal Penggunaan AI di Pendidikan, Atur Batasan Berdasarkan Usia"
+Q07,tfidf,3,D64,0.17382956399171115,0,,,EduMind Wellbeing dan AI Camp di Makassar dari Telkom Dihadiri 350 Peserta
+Q07,tfidf,4,D8,0.13648444665685275,0,,,"Teknologi Makin Canggih, Sekolah Dituntut Tetap Jaga Sisi Kemanusiaan Siswa"
+Q07,tfidf,5,D182,0.09867106359337927,0,,,Wamensos Apresiasi Dukungan ESQ Group untuk Pendidikan dan Karier Siswa Sekolah Rakyat
+Q07,tfidf,6,D267,0.09704471744740126,0,,,Mengapa Mahasiswa Perlu Menguasai Robotika Sebelum Lulus?
+Q07,tfidf,7,D123,0.09597847621446698,0,,,"RUU Sisdiknas Dikritik, Wewenang Menteri Pilih Rektor Dinilai Ancam Demokrasi Kampus"
+Q07,tfidf,8,D65,0.09072481884377626,0,,,"Antrean Daftar Bimbel Membludak, Pengamat Ingatkan Anak Bukan Objek Ambisi Orang Tua"
+Q07,tfidf,9,D270,0.08904815210644766,0,,,"AI hingga Sertifikasi Internasional, Kunci Cetak Generasi Unggul di Industri Pariwisata Global"
+Q07,tfidf,10,D86,0.08893781462669749,0,,,"Ganti Buku Pelajaran Tak Cukup, Pengamat Soroti Persoalan Pendidikan yang Lebih Kompleks"
+Q07,bm25,1,D282,10.445674685297181,1,,,Pembatasan AI bagi Siswa SD hingga SMA: Melindungi atau Mengancam Masa Depan Anak Bangsa?
+Q07,bm25,2,D287,8.009916562366895,1,,,"Pemerintah Terbitkan SKB 7 Menteri soal Penggunaan AI di Pendidikan, Atur Batasan Berdasarkan Usia"
+Q07,bm25,3,D64,7.383024723597371,0,,,EduMind Wellbeing dan AI Camp di Makassar dari Telkom Dihadiri 350 Peserta
+Q07,bm25,4,D8,6.897538301118616,0,,,"Teknologi Makin Canggih, Sekolah Dituntut Tetap Jaga Sisi Kemanusiaan Siswa"
+Q07,bm25,5,D182,5.57735014861867,0,,,Wamensos Apresiasi Dukungan ESQ Group untuk Pendidikan dan Karier Siswa Sekolah Rakyat
+Q07,bm25,6,D65,5.251402427461209,0,,,"Antrean Daftar Bimbel Membludak, Pengamat Ingatkan Anak Bukan Objek Ambisi Orang Tua"
+Q07,bm25,7,D267,5.161980559733285,0,,,Mengapa Mahasiswa Perlu Menguasai Robotika Sebelum Lulus?
+Q07,bm25,8,D270,4.896976755851762,0,,,"AI hingga Sertifikasi Internasional, Kunci Cetak Generasi Unggul di Industri Pariwisata Global"
+Q07,bm25,9,D123,4.828125511463983,0,,,"RUU Sisdiknas Dikritik, Wewenang Menteri Pilih Rektor Dinilai Ancam Demokrasi Kampus"
+Q07,bm25,10,D86,4.75004976372938,0,,,"Ganti Buku Pelajaran Tak Cukup, Pengamat Soroti Persoalan Pendidikan yang Lebih Kompleks"
+Q07,semantic,1,D282,0.9049948453903198,1,,,Pembatasan AI bagi Siswa SD hingga SMA: Melindungi atau Mengancam Masa Depan Anak Bangsa?
+Q07,semantic,2,D287,0.8695236444473267,1,,,"Pemerintah Terbitkan SKB 7 Menteri soal Penggunaan AI di Pendidikan, Atur Batasan Berdasarkan Usia"
+Q07,semantic,3,D8,0.8678756356239319,0,,,"Teknologi Makin Canggih, Sekolah Dituntut Tetap Jaga Sisi Kemanusiaan Siswa"
+Q07,semantic,4,D270,0.8621995449066162,0,,,"AI hingga Sertifikasi Internasional, Kunci Cetak Generasi Unggul di Industri Pariwisata Global"
+Q07,semantic,5,D167,0.8561166524887085,0,,,Penahanan Ijazah karena Tunggakan Biaya Sudah Jadi Masalah Nasional
+Q07,semantic,6,D198,0.8542019128799438,0,,,Kampus Mengukur Masa Depan dengan Penggaris Lama
+Q07,semantic,7,D182,0.8530622720718384,0,,,Wamensos Apresiasi Dukungan ESQ Group untuk Pendidikan dan Karier Siswa Sekolah Rakyat
+Q07,semantic,8,D64,0.8529112339019775,0,,,EduMind Wellbeing dan AI Camp di Makassar dari Telkom Dihadiri 350 Peserta
+Q07,semantic,9,D24,0.8522147536277771,0,,,"Geruduk DPR Siang Ini, BEM SI Bawa 4 Tuntutan: Realisasikan Pendidikan Gratis Sekarang!"
+Q07,semantic,10,D258,0.8505895137786865,0,,,Belajar Selamatkan Bumi Sejak Sekolah: Pentingnya Pendidikan Iklim untuk Generasi Muda
+Q07,hybrid,1,D282,0.03278688524590164,1,1,1,Pembatasan AI bagi Siswa SD hingga SMA: Melindungi atau Mengancam Masa Depan Anak Bangsa?
+Q07,hybrid,2,D287,0.03225806451612903,1,2,2,"Pemerintah Terbitkan SKB 7 Menteri soal Penggunaan AI di Pendidikan, Atur Batasan Berdasarkan Usia"
+Q07,hybrid,3,D8,0.03149801587301587,0,4,3,"Teknologi Makin Canggih, Sekolah Dituntut Tetap Jaga Sisi Kemanusiaan Siswa"
+Q07,hybrid,4,D64,0.03057889822595705,0,3,8,EduMind Wellbeing dan AI Camp di Makassar dari Telkom Dihadiri 350 Peserta
+Q07,hybrid,5,D270,0.030330882352941176,0,8,4,"AI hingga Sertifikasi Internasional, Kunci Cetak Generasi Unggul di Industri Pariwisata Global"
+Q07,hybrid,6,D182,0.030309988518943745,0,5,7,Wamensos Apresiasi Dukungan ESQ Group untuk Pendidikan dan Karier Siswa Sekolah Rakyat
+Q07,hybrid,7,D198,0.02904040404040404,0,12,6,Kampus Mengukur Masa Depan dengan Penggaris Lama
+Q07,hybrid,8,D267,0.028814262023217248,0,7,12,Mengapa Mahasiswa Perlu Menguasai Robotika Sebelum Lulus?
+Q07,hybrid,9,D65,0.02719970792259949,0,6,23,"Antrean Daftar Bimbel Membludak, Pengamat Ingatkan Anak Bukan Objek Ambisi Orang Tua"
+Q07,hybrid,10,D123,0.02625745950554135,0,9,25,"RUU Sisdiknas Dikritik, Wewenang Menteri Pilih Rektor Dinilai Ancam Demokrasi Kampus"
+Q08,tfidf,1,D56,0.2206324856671985,1,,,"Sudah Sukses, Jangan Lupa! Alumni Penerima KIP Kuliah Diminta Balas Budi ke Adik Kelas"
+Q08,tfidf,2,D57,0.17906160365860627,1,,,"Menteri Diktisaintek Ungkap Dampak Kemiskinan: Anak Sulit Dapat Pendidikan, Pilihan Kerja Terbatas"
+Q08,tfidf,3,D172,0.17528419325556177,1,,,"Beasiswa yang Bisa Mengubah Masa Depan Anak, Bukan Sekadar Meringankan Biaya Sekolah"
+Q08,tfidf,4,D230,0.1524295294564103,1,,,BNI Konsisten Dorong Pemerataan Pendidikan Lewat Beasiswa Nasional
+Q08,tfidf,5,D150,0.14415155458267262,1,,,"DPRK Puncak Kawal Beasiswa Puncak Cerdas, Peserta Diminta Tinggalkan Kebiasaan Buruk"
+Q08,tfidf,6,D161,0.14095614995380068,1,,,"Empat Siswa dari Wolo Raih Beasiswa ke Sekolah Unggulan, Potret Pentingnya Pemerataan Pendidikan"
+Q08,tfidf,7,D228,0.13902915981726907,1,,,PNM Perluas Akses Pendidikan dari Beasiswa hingga Ruang Pintar PNM di Pelosok Negeri
+Q08,tfidf,8,D128,0.13722096706605127,1,,,Dukungan Pendidikan Jadi Langkah untuk Mempersiapkan Generasi Muda Berintegritas
+Q08,tfidf,9,D180,0.13278117635233982,1,,,Stella Christie Dorong Mahasiswa dan Dosen RI Manfaatkan Beasiswa ke China
+Q08,tfidf,10,D164,0.12820219275155215,1,,,"Purbaya Klaim Anggaran Pendidikan Tetap Rp 769,1 T Meski Subsidi BBM Naik"
+Q08,bm25,1,D56,4.700751483654417,1,,,"Sudah Sukses, Jangan Lupa! Alumni Penerima KIP Kuliah Diminta Balas Budi ke Adik Kelas"
+Q08,bm25,2,D172,4.484866396946318,1,,,"Beasiswa yang Bisa Mengubah Masa Depan Anak, Bukan Sekadar Meringankan Biaya Sekolah"
+Q08,bm25,3,D57,4.391941110630732,1,,,"Menteri Diktisaintek Ungkap Dampak Kemiskinan: Anak Sulit Dapat Pendidikan, Pilihan Kerja Terbatas"
+Q08,bm25,4,D150,4.256583217741396,1,,,"DPRK Puncak Kawal Beasiswa Puncak Cerdas, Peserta Diminta Tinggalkan Kebiasaan Buruk"
+Q08,bm25,5,D128,4.2221218690988405,1,,,Dukungan Pendidikan Jadi Langkah untuk Mempersiapkan Generasi Muda Berintegritas
+Q08,bm25,6,D161,4.140075373126187,1,,,"Empat Siswa dari Wolo Raih Beasiswa ke Sekolah Unggulan, Potret Pentingnya Pemerataan Pendidikan"
+Q08,bm25,7,D164,4.080246827714312,1,,,"Purbaya Klaim Anggaran Pendidikan Tetap Rp 769,1 T Meski Subsidi BBM Naik"
+Q08,bm25,8,D180,4.073309702511638,1,,,Stella Christie Dorong Mahasiswa dan Dosen RI Manfaatkan Beasiswa ke China
+Q08,bm25,9,D230,3.904269800668622,1,,,BNI Konsisten Dorong Pemerataan Pendidikan Lewat Beasiswa Nasional
+Q08,bm25,10,D228,3.7686461360020354,1,,,PNM Perluas Akses Pendidikan dari Beasiswa hingga Ruang Pintar PNM di Pelosok Negeri
+Q08,semantic,1,D56,0.85713791847229,1,,,"Sudah Sukses, Jangan Lupa! Alumni Penerima KIP Kuliah Diminta Balas Budi ke Adik Kelas"
+Q08,semantic,2,D128,0.8477658033370972,1,,,Dukungan Pendidikan Jadi Langkah untuk Mempersiapkan Generasi Muda Berintegritas
+Q08,semantic,3,D161,0.8471013307571411,1,,,"Empat Siswa dari Wolo Raih Beasiswa ke Sekolah Unggulan, Potret Pentingnya Pemerataan Pendidikan"
+Q08,semantic,4,D172,0.8401423692703247,1,,,"Beasiswa yang Bisa Mengubah Masa Depan Anak, Bukan Sekadar Meringankan Biaya Sekolah"
+Q08,semantic,5,D182,0.8380666971206665,1,,,Wamensos Apresiasi Dukungan ESQ Group untuk Pendidikan dan Karier Siswa Sekolah Rakyat
+Q08,semantic,6,D26,0.8357354402542114,1,,,"Pemprov DKI Resmi Buka Pendataan KJMU Tahap II 2026, Cek Syaratnya"
+Q08,semantic,7,D180,0.8349356651306152,1,,,Stella Christie Dorong Mahasiswa dan Dosen RI Manfaatkan Beasiswa ke China
+Q08,semantic,8,D230,0.8347702026367188,1,,,BNI Konsisten Dorong Pemerataan Pendidikan Lewat Beasiswa Nasional
+Q08,semantic,9,D228,0.8304221630096436,1,,,PNM Perluas Akses Pendidikan dari Beasiswa hingga Ruang Pintar PNM di Pelosok Negeri
+Q08,semantic,10,D174,0.8286421895027161,1,,,"Ribuan Siswa Lolos PTN Memilih Tak Daftar Ulang, Sinyal Krisis Biaya Pendidikan?"
+Q08,hybrid,1,D56,0.03278688524590164,1,1,1,"Sudah Sukses, Jangan Lupa! Alumni Penerima KIP Kuliah Diminta Balas Budi ke Adik Kelas"
+Q08,hybrid,2,D172,0.031754032258064516,1,2,4,"Beasiswa yang Bisa Mengubah Masa Depan Anak, Bukan Sekadar Meringankan Biaya Sekolah"
+Q08,hybrid,3,D128,0.0315136476426799,1,5,2,Dukungan Pendidikan Jadi Langkah untuk Mempersiapkan Generasi Muda Berintegritas
+Q08,hybrid,4,D161,0.031024531024531024,1,6,3,"Empat Siswa dari Wolo Raih Beasiswa ke Sekolah Unggulan, Potret Pentingnya Pemerataan Pendidikan"
+Q08,hybrid,5,D57,0.029957522915269395,1,3,11,"Menteri Diktisaintek Ungkap Dampak Kemiskinan: Anak Sulit Dapat Pendidikan, Pilihan Kerja Terbatas"
+Q08,hybrid,6,D180,0.029631255487269532,1,8,7,Stella Christie Dorong Mahasiswa dan Dosen RI Manfaatkan Beasiswa ke China
+Q08,hybrid,7,D230,0.02919863597612958,1,9,8,BNI Konsisten Dorong Pemerataan Pendidikan Lewat Beasiswa Nasional
+Q08,hybrid,8,D182,0.0288981288981289,1,14,5,Wamensos Apresiasi Dukungan ESQ Group untuk Pendidikan dan Karier Siswa Sekolah Rakyat
+Q08,hybrid,9,D228,0.02877846790890269,1,10,9,PNM Perluas Akses Pendidikan dari Beasiswa hingga Ruang Pintar PNM di Pelosok Negeri
+Q08,hybrid,10,D164,0.02862400327131466,1,7,13,"Purbaya Klaim Anggaran Pendidikan Tetap Rp 769,1 T Meski Subsidi BBM Naik"
+Q09,tfidf,1,D116,0.18790463176880448,1,,,BGN Enggan MBG Dibenturkan dengan Sekolah Roboh: Enggak Nyambung
+Q09,tfidf,2,D259,0.17929829901306163,1,,,"Belajar di Kelas Rusak, Puluhan Siswa SD di Tasikmalaya Bertahan dalam Keterbatasan"
+Q09,tfidf,3,D60,0.1747619555834624,1,,,1.931 Sekolah di Flores Kembali Aktif Pascagempa
+Q09,tfidf,4,D207,0.17321831500317186,0,,,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q09,tfidf,5,D50,0.1492331197496417,0,,,Gebrakan Prabowo: Sekolah-Kuliah Gratis dan Berantas Korupsi Lewat Kesejahteraan
+Q09,tfidf,6,D293,0.14131007848429805,1,,,"Satgas PRR Percepat Perbaikan Ribuan Sekolah Terdampak Bencana, Begini Tahapannya"
+Q09,tfidf,7,D235,0.1311703655194041,1,,,Tokoh Muda Kalimantan Minta Presiden Fokus Tingkatkan Mutu Pendidikan di Daerah
+Q09,tfidf,8,D137,0.12722383022181027,0,,,"Potret Akses Pendidikan di Aceh Barat, Guru dan Siswa Seberangi Sungai Lewat Kabel Baja"
+Q09,tfidf,9,D135,0.11697110780391039,1,,,"Atap Kelas Ambruk, Siswa SD di Grobogan Terpaksa Belajar Bergantian"
+Q09,tfidf,10,D292,0.11502784164444736,1,,,"Dari Tenda ke Kelas Darurat, 6 RKD Kini Hadir untuk Pulihkan Pembelajaran di Pidie Jaya Aceh"
+Q09,bm25,1,D116,5.692676195313114,1,,,BGN Enggan MBG Dibenturkan dengan Sekolah Roboh: Enggak Nyambung
+Q09,bm25,2,D293,5.138936439555319,1,,,"Satgas PRR Percepat Perbaikan Ribuan Sekolah Terdampak Bencana, Begini Tahapannya"
+Q09,bm25,3,D60,5.037585125399401,1,,,1.931 Sekolah di Flores Kembali Aktif Pascagempa
+Q09,bm25,4,D259,5.018186114201161,1,,,"Belajar di Kelas Rusak, Puluhan Siswa SD di Tasikmalaya Bertahan dalam Keterbatasan"
+Q09,bm25,5,D207,4.983713792841696,0,,,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q09,bm25,6,D137,4.886473903950323,0,,,"Potret Akses Pendidikan di Aceh Barat, Guru dan Siswa Seberangi Sungai Lewat Kabel Baja"
+Q09,bm25,7,D235,4.824178076401145,1,,,Tokoh Muda Kalimantan Minta Presiden Fokus Tingkatkan Mutu Pendidikan di Daerah
+Q09,bm25,8,D292,4.655222012217905,1,,,"Dari Tenda ke Kelas Darurat, 6 RKD Kini Hadir untuk Pulihkan Pembelajaran di Pidie Jaya Aceh"
+Q09,bm25,9,D50,4.36910564317775,0,,,Gebrakan Prabowo: Sekolah-Kuliah Gratis dan Berantas Korupsi Lewat Kesejahteraan
+Q09,bm25,10,D196,4.243605829313939,1,,,"Sekolah Belum Pulih, Ujian Siswa SDN Alue Lhok Digelar di Tenda Darurat"
+Q09,semantic,1,D135,0.8684592247009277,1,,,"Atap Kelas Ambruk, Siswa SD di Grobogan Terpaksa Belajar Bergantian"
+Q09,semantic,2,D60,0.8607321977615356,1,,,1.931 Sekolah di Flores Kembali Aktif Pascagempa
+Q09,semantic,3,D293,0.8567266464233398,1,,,"Satgas PRR Percepat Perbaikan Ribuan Sekolah Terdampak Bencana, Begini Tahapannya"
+Q09,semantic,4,D259,0.8559675216674805,1,,,"Belajar di Kelas Rusak, Puluhan Siswa SD di Tasikmalaya Bertahan dalam Keterbatasan"
+Q09,semantic,5,D196,0.8522331714630127,1,,,"Sekolah Belum Pulih, Ujian Siswa SDN Alue Lhok Digelar di Tenda Darurat"
+Q09,semantic,6,D142,0.8503314852714539,0,,,Ketika Biaya Pendidikan Memicu Ledakan Emosi Orang Tua Siswa
+Q09,semantic,7,D121,0.8492655158042908,1,,,"Usai Jadi Sorotan Nasional, SDN Tanggirejo Akhirnya Direvitalisasi"
+Q09,semantic,8,D130,0.8486022353172302,1,,,"Delapan Bulan Pasca Bencana, Ratusan Siswa SD di Aceh Masih Belajar Darurat"
+Q09,semantic,9,D29,0.8452990055084229,0,,,Pemerintah & DPR Sepakat Anggaran Sekolah Gratis SD-SMA Rp5 Triliun di APBN 2027
+Q09,semantic,10,D292,0.8433786630630493,1,,,"Dari Tenda ke Kelas Darurat, 6 RKD Kini Hadir untuk Pulihkan Pembelajaran di Pidie Jaya Aceh"
+Q09,hybrid,1,D293,0.03200204813108039,1,2,3,"Satgas PRR Percepat Perbaikan Ribuan Sekolah Terdampak Bencana, Begini Tahapannya"
+Q09,hybrid,2,D60,0.03200204813108039,1,3,2,1.931 Sekolah di Flores Kembali Aktif Pascagempa
+Q09,hybrid,3,D259,0.03125,1,4,4,"Belajar di Kelas Rusak, Puluhan Siswa SD di Tasikmalaya Bertahan dalam Keterbatasan"
+Q09,hybrid,4,D135,0.03047794966520434,1,11,1,"Atap Kelas Ambruk, Siswa SD di Grobogan Terpaksa Belajar Bergantian"
+Q09,hybrid,5,D116,0.029726775956284153,1,1,15,BGN Enggan MBG Dibenturkan dengan Sekolah Roboh: Enggak Nyambung
+Q09,hybrid,6,D196,0.02967032967032967,1,10,5,"Sekolah Belum Pulih, Ujian Siswa SDN Alue Lhok Digelar di Tenda Darurat"
+Q09,hybrid,7,D292,0.028991596638655463,1,8,10,"Dari Tenda ke Kelas Darurat, 6 RKD Kini Hadir untuk Pulihkan Pembelajaran di Pidie Jaya Aceh"
+Q09,hybrid,8,D121,0.02862400327131466,1,13,7,"Usai Jadi Sorotan Nasional, SDN Tanggirejo Akhirnya Direvitalisasi"
+Q09,hybrid,9,D130,0.028594771241830064,1,12,8,"Delapan Bulan Pasca Bencana, Ratusan Siswa SD di Aceh Masih Belajar Darurat"
+Q09,hybrid,10,D142,0.02719970792259949,0,23,6,Ketika Biaya Pendidikan Memicu Ledakan Emosi Orang Tua Siswa
+Q10,tfidf,1,D253,0.210148175265104,1,,,Hari Pendidikan Nasional 2 Mei 2026 Apakah Libur? Ini Penjelasan Resminya
+Q10,tfidf,2,D256,0.2031742525611727,1,,,Link Download Logo Hari Pendidikan Nasional 2026 Kemendikdasmen dan Maknanya
+Q10,tfidf,3,D238,0.18595805372326066,1,,,"Teks Ikrar Pelajar Indonesia, Dibaca saat Upacara Hardiknas 2026"
+Q10,tfidf,4,D241,0.18547246926842145,1,,,Upacara Hari Pendidikan Nasional 2 Mei 2026 Pakai Baju Apa? Ini Pedoman Resminya
+Q10,tfidf,5,D237,0.17791782480477,1,,,"Pedoman Hardiknas 2026: Tema, Logo, dan Susunan Upacara Sesuai Kemendikdasmen"
+Q10,tfidf,6,D227,0.16769936158929805,0,,,Sentilan DPR di Hardiknas 2026: Jangan Sampai Pendidikan Berkualitas Hanya Milik Orang Kota
+Q10,tfidf,7,D255,0.16763309597903925,1,,,Susunan Upacara Bendera Hardiknas 2026 Sesuai Pedoman Kemendikdasmen Lengkap
+Q10,tfidf,8,D230,0.1504953411642808,0,,,BNI Konsisten Dorong Pemerataan Pendidikan Lewat Beasiswa Nasional
+Q10,tfidf,9,D244,0.13064423200309522,1,,,5 Contoh Teks Doa Upacara Hari Pendidikan Nasional 2026 yang Khidmat dan Penuh Makna
+Q10,tfidf,10,D233,0.1161831645242319,1,,,"Momentum Hardiknas, BEM SI Gelar Demo di Patung Kuda Kritisi Soal Pendidikan"
+Q10,bm25,1,D237,6.117586120168443,1,,,"Pedoman Hardiknas 2026: Tema, Logo, dan Susunan Upacara Sesuai Kemendikdasmen"
+Q10,bm25,2,D256,6.079731765666208,1,,,Link Download Logo Hari Pendidikan Nasional 2026 Kemendikdasmen dan Maknanya
+Q10,bm25,3,D253,5.9520846184632585,1,,,Hari Pendidikan Nasional 2 Mei 2026 Apakah Libur? Ini Penjelasan Resminya
+Q10,bm25,4,D241,5.937360785265273,1,,,Upacara Hari Pendidikan Nasional 2 Mei 2026 Pakai Baju Apa? Ini Pedoman Resminya
+Q10,bm25,5,D238,5.85344439883817,1,,,"Teks Ikrar Pelajar Indonesia, Dibaca saat Upacara Hardiknas 2026"
+Q10,bm25,6,D255,5.808328812132247,1,,,Susunan Upacara Bendera Hardiknas 2026 Sesuai Pedoman Kemendikdasmen Lengkap
+Q10,bm25,7,D227,5.39718681012959,0,,,Sentilan DPR di Hardiknas 2026: Jangan Sampai Pendidikan Berkualitas Hanya Milik Orang Kota
+Q10,bm25,8,D244,5.146518163696291,1,,,5 Contoh Teks Doa Upacara Hari Pendidikan Nasional 2026 yang Khidmat dan Penuh Makna
+Q10,bm25,9,D230,4.8106127180658085,0,,,BNI Konsisten Dorong Pemerataan Pendidikan Lewat Beasiswa Nasional
+Q10,bm25,10,D233,4.743484752878468,1,,,"Momentum Hardiknas, BEM SI Gelar Demo di Patung Kuda Kritisi Soal Pendidikan"
+Q10,semantic,1,D237,0.8900861144065857,1,,,"Pedoman Hardiknas 2026: Tema, Logo, dan Susunan Upacara Sesuai Kemendikdasmen"
+Q10,semantic,2,D256,0.8776494860649109,1,,,Link Download Logo Hari Pendidikan Nasional 2026 Kemendikdasmen dan Maknanya
+Q10,semantic,3,D255,0.8765679597854614,1,,,Susunan Upacara Bendera Hardiknas 2026 Sesuai Pedoman Kemendikdasmen Lengkap
+Q10,semantic,4,D238,0.8759348392486572,1,,,"Teks Ikrar Pelajar Indonesia, Dibaca saat Upacara Hardiknas 2026"
+Q10,semantic,5,D241,0.8721126317977905,1,,,Upacara Hari Pendidikan Nasional 2 Mei 2026 Pakai Baju Apa? Ini Pedoman Resminya
+Q10,semantic,6,D244,0.8630644083023071,1,,,5 Contoh Teks Doa Upacara Hari Pendidikan Nasional 2026 yang Khidmat dan Penuh Makna
+Q10,semantic,7,D253,0.8563522100448608,1,,,Hari Pendidikan Nasional 2 Mei 2026 Apakah Libur? Ini Penjelasan Resminya
+Q10,semantic,8,D227,0.8552261590957642,0,,,Sentilan DPR di Hardiknas 2026: Jangan Sampai Pendidikan Berkualitas Hanya Milik Orang Kota
+Q10,semantic,9,D243,0.8500985503196716,1,,,"30 Twibbon Hari Pendidikan Nasional, Kualitas Jernih Siap Pakai!"
+Q10,semantic,10,D231,0.8437768220901489,1,,,"Momentum Hardiknas, BEM SI Demo di Patung Kuda Sampaikan 10 Tuntutan, Ini Isinya"
+Q10,hybrid,1,D237,0.03278688524590164,1,1,1,"Pedoman Hardiknas 2026: Tema, Logo, dan Susunan Upacara Sesuai Kemendikdasmen"
+Q10,hybrid,2,D256,0.03225806451612903,1,2,2,Link Download Logo Hari Pendidikan Nasional 2026 Kemendikdasmen dan Maknanya
+Q10,hybrid,3,D255,0.031024531024531024,1,6,3,Susunan Upacara Bendera Hardiknas 2026 Sesuai Pedoman Kemendikdasmen Lengkap
+Q10,hybrid,4,D238,0.031009615384615385,1,5,4,"Teks Ikrar Pelajar Indonesia, Dibaca saat Upacara Hardiknas 2026"
+Q10,hybrid,5,D241,0.031009615384615385,1,4,5,Upacara Hari Pendidikan Nasional 2 Mei 2026 Pakai Baju Apa? Ini Pedoman Resminya
+Q10,hybrid,6,D253,0.030798389007344232,1,3,7,Hari Pendidikan Nasional 2 Mei 2026 Apakah Libur? Ini Penjelasan Resminya
+Q10,hybrid,7,D244,0.029857397504456328,1,8,6,5 Contoh Teks Doa Upacara Hari Pendidikan Nasional 2026 yang Khidmat dan Penuh Makna
+Q10,hybrid,8,D227,0.029631255487269532,0,7,8,Sentilan DPR di Hardiknas 2026: Jangan Sampai Pendidikan Berkualitas Hanya Milik Orang Kota
+Q10,hybrid,9,D231,0.028370221327967807,1,11,10,"Momentum Hardiknas, BEM SI Demo di Patung Kuda Sampaikan 10 Tuntutan, Ini Isinya"
+Q10,hybrid,10,D243,0.027650648360030512,1,16,9,"30 Twibbon Hari Pendidikan Nasional, Kualitas Jernih Siap Pakai!"
+Q11,tfidf,1,D5,0.33279240347886463,1,,,"93 Sekolah Rakyat Tahap II Selesai Dibangun, Targetkan Anak dari Keluarga Miskin"
+Q11,tfidf,2,D49,0.2272446665543161,1,,,Sekolah Rakyat Buka Akses Pendidikan Gratis bagi 44 Ribu Lebih Anak Keluarga Miskin
+Q11,tfidf,3,D252,0.22421716381519124,1,,,"Setahun Sekolah Rakyat 166 Titik 15 Ribu Harapan, Gus Ipul: Ini Gerakan Memutus Kemiskinan"
+Q11,tfidf,4,D57,0.20473205795981725,0,,,"Menteri Diktisaintek Ungkap Dampak Kemiskinan: Anak Sulit Dapat Pendidikan, Pilihan Kerja Terbatas"
+Q11,tfidf,5,D139,0.19280329002434593,1,,,Wamensos Yakinkan Siswa Sekolah Rakyat Bisa Sukses Meski Berasal dari Keluarga Miskin
+Q11,tfidf,6,D80,0.1831645591748024,1,,,Jangan Cuma Bangun Gedung! Sekolah Rakyat Harus Fokus pada Kualitas dan Akses
+Q11,tfidf,7,D295,0.17749035203040014,1,,,"Perkuat Akses Pendidikan, Brantas Abipraya Garap Sekolah Rakyat di 7 Wilayah"
+Q11,tfidf,8,D246,0.17291933421565822,1,,,Siti Pilih Mengabdi di Sekolah Rakyat Meski Sempat Jadi Kepsek SMA Favorit
+Q11,tfidf,9,D266,0.1638725546612907,1,,,"Kunjungan ke Makassar, Gus Ipul: Siswa Sekolah Rakyat Lebih Percaya Diri dan Berprestasi"
+Q11,tfidf,10,D228,0.15591606153092688,0,,,PNM Perluas Akses Pendidikan dari Beasiswa hingga Ruang Pintar PNM di Pelosok Negeri
+Q11,bm25,1,D5,15.938867204022335,1,,,"93 Sekolah Rakyat Tahap II Selesai Dibangun, Targetkan Anak dari Keluarga Miskin"
+Q11,bm25,2,D252,13.152497344181391,1,,,"Setahun Sekolah Rakyat 166 Titik 15 Ribu Harapan, Gus Ipul: Ini Gerakan Memutus Kemiskinan"
+Q11,bm25,3,D266,12.318756320159912,1,,,"Kunjungan ke Makassar, Gus Ipul: Siswa Sekolah Rakyat Lebih Percaya Diri dan Berprestasi"
+Q11,bm25,4,D295,12.262272328756096,1,,,"Perkuat Akses Pendidikan, Brantas Abipraya Garap Sekolah Rakyat di 7 Wilayah"
+Q11,bm25,5,D246,12.1749611102249,1,,,Siti Pilih Mengabdi di Sekolah Rakyat Meski Sempat Jadi Kepsek SMA Favorit
+Q11,bm25,6,D80,11.7443507375614,1,,,Jangan Cuma Bangun Gedung! Sekolah Rakyat Harus Fokus pada Kualitas dan Akses
+Q11,bm25,7,D49,10.497509181661307,1,,,Sekolah Rakyat Buka Akses Pendidikan Gratis bagi 44 Ribu Lebih Anak Keluarga Miskin
+Q11,bm25,8,D139,10.467764960884438,1,,,Wamensos Yakinkan Siswa Sekolah Rakyat Bisa Sukses Meski Berasal dari Keluarga Miskin
+Q11,bm25,9,D57,9.91729830908523,0,,,"Menteri Diktisaintek Ungkap Dampak Kemiskinan: Anak Sulit Dapat Pendidikan, Pilihan Kerja Terbatas"
+Q11,bm25,10,D211,9.741307341061772,1,,,Budisatrio Djiwandono Siap Hadirkan Para Dubes untuk Simak Sinergi Karang Taruna - Sekolah Rakyat
+Q11,semantic,1,D5,0.8764466047286987,1,,,"93 Sekolah Rakyat Tahap II Selesai Dibangun, Targetkan Anak dari Keluarga Miskin"
+Q11,semantic,2,D49,0.8713383078575134,1,,,Sekolah Rakyat Buka Akses Pendidikan Gratis bagi 44 Ribu Lebih Anak Keluarga Miskin
+Q11,semantic,3,D266,0.8698604106903076,1,,,"Kunjungan ke Makassar, Gus Ipul: Siswa Sekolah Rakyat Lebih Percaya Diri dan Berprestasi"
+Q11,semantic,4,D139,0.8687871694564819,1,,,Wamensos Yakinkan Siswa Sekolah Rakyat Bisa Sukses Meski Berasal dari Keluarga Miskin
+Q11,semantic,5,D252,0.866930365562439,1,,,"Setahun Sekolah Rakyat 166 Titik 15 Ribu Harapan, Gus Ipul: Ini Gerakan Memutus Kemiskinan"
+Q11,semantic,6,D80,0.8618218302726746,1,,,Jangan Cuma Bangun Gedung! Sekolah Rakyat Harus Fokus pada Kualitas dan Akses
+Q11,semantic,7,D182,0.8585754036903381,1,,,Wamensos Apresiasi Dukungan ESQ Group untuk Pendidikan dan Karier Siswa Sekolah Rakyat
+Q11,semantic,8,D161,0.858500063419342,0,,,"Empat Siswa dari Wolo Raih Beasiswa ke Sekolah Unggulan, Potret Pentingnya Pemerataan Pendidikan"
+Q11,semantic,9,D152,0.8568941950798035,0,,,"Biaya Pendidikan Terus Naik, Ini Solusi Perencanaan Keuangan Bagi Orang Tua"
+Q11,semantic,10,D208,0.856390118598938,0,,,JPPI Sentil Pemerintah: Kasih Anak Makan Gratis Tak Otomatis Ubah Program Pangan Jadi Pendidikan
+Q11,hybrid,1,D5,0.03278688524590164,1,1,1,"93 Sekolah Rakyat Tahap II Selesai Dibangun, Targetkan Anak dari Keluarga Miskin"
+Q11,hybrid,2,D266,0.031746031746031744,1,3,3,"Kunjungan ke Makassar, Gus Ipul: Siswa Sekolah Rakyat Lebih Percaya Diri dan Berprestasi"
+Q11,hybrid,3,D252,0.0315136476426799,1,2,5,"Setahun Sekolah Rakyat 166 Titik 15 Ribu Harapan, Gus Ipul: Ini Gerakan Memutus Kemiskinan"
+Q11,hybrid,4,D49,0.031054405392392875,1,7,2,Sekolah Rakyat Buka Akses Pendidikan Gratis bagi 44 Ribu Lebih Anak Keluarga Miskin
+Q11,hybrid,5,D139,0.030330882352941176,1,8,4,Wamensos Yakinkan Siswa Sekolah Rakyat Bisa Sukses Meski Berasal dari Keluarga Miskin
+Q11,hybrid,6,D80,0.030303030303030304,1,6,6,Jangan Cuma Bangun Gedung! Sekolah Rakyat Harus Fokus pada Kualitas dan Akses
+Q11,hybrid,7,D182,0.028814262023217248,1,12,7,Wamensos Apresiasi Dukungan ESQ Group untuk Pendidikan dan Karier Siswa Sekolah Rakyat
+Q11,hybrid,8,D295,0.028612012987012988,1,4,17,"Perkuat Akses Pendidikan, Brantas Abipraya Garap Sekolah Rakyat di 7 Wilayah"
+Q11,hybrid,9,D57,0.028381642512077296,0,9,12,"Menteri Diktisaintek Ungkap Dampak Kemiskinan: Anak Sulit Dapat Pendidikan, Pilihan Kerja Terbatas"
+Q11,hybrid,10,D161,0.02690100430416069,0,22,8,"Empat Siswa dari Wolo Raih Beasiswa ke Sekolah Unggulan, Potret Pentingnya Pemerataan Pendidikan"
+Q12,tfidf,1,D111,0.18226885246655702,1,,,"DPR Dukung Putusan MK, Anggaran MBG Tak Boleh Ambil Jatah Pendidikan"
+Q12,tfidf,2,D94,0.17510479995814565,1,,,"Jangan Tunggu 2028, MBG dan Anggaran Pendidikan Didesak Pisah Tahun Depan"
+Q12,tfidf,3,D207,0.1718615317342307,1,,,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q12,tfidf,4,D115,0.1436817646800928,1,,,"Resmi, MK Larang Program MBG Pakai 20 Persen Anggaran Pendidikan"
+Q12,tfidf,5,D93,0.11228206408754718,1,,,Selamatkan Uang Pajak Rakyat! Prabowo Didesak Segera Pisahkan Dana MBG dari Anggaran Pendidikan
+Q12,tfidf,6,D187,0.10627277985779852,1,,,"Tolak Kelola Dapur MBG Demi Etika, Wali Murid di Sleman Bongkar Sisi Buruk Makan Bergizi Gratis"
+Q12,tfidf,7,D208,0.10367086414999147,1,,,JPPI Sentil Pemerintah: Kasih Anak Makan Gratis Tak Otomatis Ubah Program Pangan Jadi Pendidikan
+Q12,tfidf,8,D107,0.10268127568626241,1,,,Harapan Baru Kesejahteraan Guru Setelah MK Pisahkan Dana MBG dari Pos Pendidikan
+Q12,tfidf,9,D66,0.10109567042561739,1,,,"Ikuti Putusan MK, Purbaya Akan Pisahkan MBG dari Dana Pendidikan Mulai 2028"
+Q12,tfidf,10,D79,0.09698180925299026,1,,,"Pasca Putusan MK, DPR Titip Pemerintah Naikkan Gaji Guru dari Anggaran Pendidikan"
+Q12,bm25,1,D94,12.126750402507279,1,,,"Jangan Tunggu 2028, MBG dan Anggaran Pendidikan Didesak Pisah Tahun Depan"
+Q12,bm25,2,D111,11.898196724598721,1,,,"DPR Dukung Putusan MK, Anggaran MBG Tak Boleh Ambil Jatah Pendidikan"
+Q12,bm25,3,D207,10.620620787251564,1,,,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q12,bm25,4,D187,10.26730836841981,1,,,"Tolak Kelola Dapur MBG Demi Etika, Wali Murid di Sleman Bongkar Sisi Buruk Makan Bergizi Gratis"
+Q12,bm25,5,D115,9.929154085025932,1,,,"Resmi, MK Larang Program MBG Pakai 20 Persen Anggaran Pendidikan"
+Q12,bm25,6,D208,9.284424640831746,1,,,JPPI Sentil Pemerintah: Kasih Anak Makan Gratis Tak Otomatis Ubah Program Pangan Jadi Pendidikan
+Q12,bm25,7,D109,9.282562848648928,1,,,"Sanjung Putusan MK Larang MBG Pakai Dana Pendidikan, Das'ad Latif Soroti Peran PDIP"
+Q12,bm25,8,D93,9.0916769816066,1,,,Selamatkan Uang Pajak Rakyat! Prabowo Didesak Segera Pisahkan Dana MBG dari Anggaran Pendidikan
+Q12,bm25,9,D206,9.02694361649557,1,,,KPK Ungkap Banyak Stakeholder Pendidikan dan Kesehatan Teriak Gegara Anggaran MBG
+Q12,bm25,10,D258,7.584242493568032,0,,,Belajar Selamatkan Bumi Sejak Sekolah: Pentingnya Pendidikan Iklim untuk Generasi Muda
+Q12,semantic,1,D208,0.8750399947166443,1,,,JPPI Sentil Pemerintah: Kasih Anak Makan Gratis Tak Otomatis Ubah Program Pangan Jadi Pendidikan
+Q12,semantic,2,D115,0.8722544312477112,1,,,"Resmi, MK Larang Program MBG Pakai 20 Persen Anggaran Pendidikan"
+Q12,semantic,3,D188,0.8700883388519287,1,,,"Dana Pendidikan Dikuras Buat MBG, Pemerintah Terancam Gugatan Ganti Rugi Triliunan!"
+Q12,semantic,4,D93,0.8619961738586426,1,,,Selamatkan Uang Pajak Rakyat! Prabowo Didesak Segera Pisahkan Dana MBG dari Anggaran Pendidikan
+Q12,semantic,5,D207,0.8606144189834595,1,,,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q12,semantic,6,D300,0.8593317270278931,1,,,"DPR Resmi Masukkan Anggaran Makan Bergizi Gratis ke Pos Pendidikan, Segini Angkanya!"
+Q12,semantic,7,D107,0.8589785099029541,1,,,Harapan Baru Kesejahteraan Guru Setelah MK Pisahkan Dana MBG dari Pos Pendidikan
+Q12,semantic,8,D48,0.8585872650146484,0,,,"Rentetan Kasus Keracunan Jadi Sorotan, Program MBG Tuai Penolakan di Sejumlah Daerah"
+Q12,semantic,9,D66,0.8572817444801331,1,,,"Ikuti Putusan MK, Purbaya Akan Pisahkan MBG dari Dana Pendidikan Mulai 2028"
+Q12,semantic,10,D109,0.8571950793266296,1,,,"Sanjung Putusan MK Larang MBG Pakai Dana Pendidikan, Das'ad Latif Soroti Peran PDIP"
+Q12,hybrid,1,D208,0.031544957774465976,1,6,1,JPPI Sentil Pemerintah: Kasih Anak Makan Gratis Tak Otomatis Ubah Program Pangan Jadi Pendidikan
+Q12,hybrid,2,D115,0.0315136476426799,1,5,2,"Resmi, MK Larang Program MBG Pakai 20 Persen Anggaran Pendidikan"
+Q12,hybrid,3,D207,0.03125763125763126,1,3,5,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q12,hybrid,4,D93,0.030330882352941176,1,8,4,Selamatkan Uang Pajak Rakyat! Prabowo Didesak Segera Pisahkan Dana MBG dari Anggaran Pendidikan
+Q12,hybrid,5,D94,0.03009207275993712,1,1,13,"Jangan Tunggu 2028, MBG dan Anggaran Pendidikan Didesak Pisah Tahun Depan"
+Q12,hybrid,6,D109,0.029211087420042643,1,7,10,"Sanjung Putusan MK Larang MBG Pakai Dana Pendidikan, Das'ad Latif Soroti Peran PDIP"
+Q12,hybrid,7,D111,0.02878726010616578,1,2,19,"DPR Dukung Putusan MK, Anggaran MBG Tak Boleh Ambil Jatah Pendidikan"
+Q12,hybrid,8,D107,0.028083267871170464,1,16,7,Harapan Baru Kesejahteraan Guru Setelah MK Pisahkan Dana MBG dari Pos Pendidikan
+Q12,hybrid,9,D66,0.02782608695652174,1,15,9,"Ikuti Putusan MK, Purbaya Akan Pisahkan MBG dari Dana Pendidikan Mulai 2028"
+Q12,hybrid,10,D187,0.027673192771084338,1,4,23,"Tolak Kelola Dapur MBG Demi Etika, Wali Murid di Sleman Bongkar Sisi Buruk Makan Bergizi Gratis"
+Q13,tfidf,1,D1,0.21528913319124524,1,,,"Respons Gibran Terkait Ijazah Dinilai Menyesatkan, Kuliah S1 Tak Otomatis Buktikan Tamat SMA"
+Q13,tfidf,2,D12,0.18983978779728428,1,,,"Respons Gibran Usai Putusan MK: Kalau Tak Lulus SMA, Tak Mungkin Saya Kuliah S1 di Singapura"
+Q13,tfidf,3,D13,0.1532352677749171,1,,,"Dampak Putusan MK: Peluang Gibran Maju Pilpres 2029 Terkunci, Kecuali Ikut Paket C"
+Q13,tfidf,4,D46,0.15197513617706893,1,,,"Gibran Digugat soal Keabsahan Cawapres, Apa yang Sebenarnya Dipersoalkan di MK?"
+Q13,tfidf,5,D27,0.14317613070406768,1,,,MK Tolak Hadirkan Wapres Gibran dalam Sidang Pembuktian Gugatan Syarat Pendidikan
+Q13,tfidf,6,D20,0.1404022190039727,1,,,MK Jawab Gugatan Ijazah Gibran Besok? Kuasa Hukum Denny Indrayana cs Belum diundang
+Q13,tfidf,7,D16,0.13571564483051726,1,,,"Meski Tak Temukan Bukti Gibran Lulus Setara SMA, MK Tak Berwenang Copot Wapres"
+Q13,tfidf,8,D9,0.12747947934848347,1,,,"MK Tak Temukan Bukti Pendidikan yang Memadai, Mengapa KPU Bisa Meloloskan Gibran?"
+Q13,tfidf,9,D41,0.1134879259682485,1,,,"'Tapi Saya Enggak', Cerita Mahfud MD Tolak Ajakan Denny Indrayana Gugat Pendidikan Gibran ke MK"
+Q13,tfidf,10,D4,0.10372509044456359,1,,,KPU Bisa Tindaklanjuti Putusan MK dengan Menyatakan Syarat Pendidikan Gibran di Pilpres 2024 Tak Sah
+Q13,bm25,1,D1,17.173601589802974,1,,,"Respons Gibran Terkait Ijazah Dinilai Menyesatkan, Kuliah S1 Tak Otomatis Buktikan Tamat SMA"
+Q13,bm25,2,D46,16.776529541263955,1,,,"Gibran Digugat soal Keabsahan Cawapres, Apa yang Sebenarnya Dipersoalkan di MK?"
+Q13,bm25,3,D12,15.180173481134872,1,,,"Respons Gibran Usai Putusan MK: Kalau Tak Lulus SMA, Tak Mungkin Saya Kuliah S1 di Singapura"
+Q13,bm25,4,D13,14.43476120907107,1,,,"Dampak Putusan MK: Peluang Gibran Maju Pilpres 2029 Terkunci, Kecuali Ikut Paket C"
+Q13,bm25,5,D9,13.718695024870465,1,,,"MK Tak Temukan Bukti Pendidikan yang Memadai, Mengapa KPU Bisa Meloloskan Gibran?"
+Q13,bm25,6,D27,13.123788755858055,1,,,MK Tolak Hadirkan Wapres Gibran dalam Sidang Pembuktian Gugatan Syarat Pendidikan
+Q13,bm25,7,D16,12.434384743642592,1,,,"Meski Tak Temukan Bukti Gibran Lulus Setara SMA, MK Tak Berwenang Copot Wapres"
+Q13,bm25,8,D20,12.291665589522037,1,,,MK Jawab Gugatan Ijazah Gibran Besok? Kuasa Hukum Denny Indrayana cs Belum diundang
+Q13,bm25,9,D41,12.282773621566644,1,,,"'Tapi Saya Enggak', Cerita Mahfud MD Tolak Ajakan Denny Indrayana Gugat Pendidikan Gibran ke MK"
+Q13,bm25,10,D4,9.882800429466116,1,,,KPU Bisa Tindaklanjuti Putusan MK dengan Menyatakan Syarat Pendidikan Gibran di Pilpres 2024 Tak Sah
+Q13,semantic,1,D16,0.8942481279373169,1,,,"Meski Tak Temukan Bukti Gibran Lulus Setara SMA, MK Tak Berwenang Copot Wapres"
+Q13,semantic,2,D9,0.8817585110664368,1,,,"MK Tak Temukan Bukti Pendidikan yang Memadai, Mengapa KPU Bisa Meloloskan Gibran?"
+Q13,semantic,3,D4,0.8757277131080627,1,,,KPU Bisa Tindaklanjuti Putusan MK dengan Menyatakan Syarat Pendidikan Gibran di Pilpres 2024 Tak Sah
+Q13,semantic,4,D12,0.8739148378372192,1,,,"Respons Gibran Usai Putusan MK: Kalau Tak Lulus SMA, Tak Mungkin Saya Kuliah S1 di Singapura"
+Q13,semantic,5,D41,0.8738269209861755,1,,,"'Tapi Saya Enggak', Cerita Mahfud MD Tolak Ajakan Denny Indrayana Gugat Pendidikan Gibran ke MK"
+Q13,semantic,6,D11,0.8704193830490112,1,,,"MK Tolak Gugatan Syarat Pendidikan Gibran, Gerindra Minta Semua Pihak Move On"
+Q13,semantic,7,D1,0.8700037002563477,1,,,"Respons Gibran Terkait Ijazah Dinilai Menyesatkan, Kuliah S1 Tak Otomatis Buktikan Tamat SMA"
+Q13,semantic,8,D46,0.8689049482345581,1,,,"Gibran Digugat soal Keabsahan Cawapres, Apa yang Sebenarnya Dipersoalkan di MK?"
+Q13,semantic,9,D20,0.8687847256660461,1,,,MK Jawab Gugatan Ijazah Gibran Besok? Kuasa Hukum Denny Indrayana cs Belum diundang
+Q13,semantic,10,D27,0.865090012550354,1,,,MK Tolak Hadirkan Wapres Gibran dalam Sidang Pembuktian Gugatan Syarat Pendidikan
+Q13,hybrid,1,D9,0.0315136476426799,1,5,2,"MK Tak Temukan Bukti Pendidikan yang Memadai, Mengapa KPU Bisa Meloloskan Gibran?"
+Q13,hybrid,2,D12,0.03149801587301587,1,3,4,"Respons Gibran Usai Putusan MK: Kalau Tak Lulus SMA, Tak Mungkin Saya Kuliah S1 di Singapura"
+Q13,hybrid,3,D1,0.03131881575727918,1,1,7,"Respons Gibran Terkait Ijazah Dinilai Menyesatkan, Kuliah S1 Tak Otomatis Buktikan Tamat SMA"
+Q13,hybrid,4,D16,0.03131881575727918,1,7,1,"Meski Tak Temukan Bukti Gibran Lulus Setara SMA, MK Tak Berwenang Copot Wapres"
+Q13,hybrid,5,D46,0.030834914611005692,1,2,8,"Gibran Digugat soal Keabsahan Cawapres, Apa yang Sebenarnya Dipersoalkan di MK?"
+Q13,hybrid,6,D4,0.030158730158730156,1,10,3,KPU Bisa Tindaklanjuti Putusan MK dengan Menyatakan Syarat Pendidikan Gibran di Pilpres 2024 Tak Sah
+Q13,hybrid,7,D41,0.029877369007803793,1,9,5,"'Tapi Saya Enggak', Cerita Mahfud MD Tolak Ajakan Denny Indrayana Gugat Pendidikan Gibran ke MK"
+Q13,hybrid,8,D27,0.029437229437229435,1,6,10,MK Tolak Hadirkan Wapres Gibran dalam Sidang Pembuktian Gugatan Syarat Pendidikan
+Q13,hybrid,9,D20,0.02919863597612958,1,8,9,MK Jawab Gugatan Ijazah Gibran Besok? Kuasa Hukum Denny Indrayana cs Belum diundang
+Q13,hybrid,10,D11,0.028850145288501453,1,13,6,"MK Tolak Gugatan Syarat Pendidikan Gibran, Gerindra Minta Semua Pihak Move On"
+Q14,tfidf,1,D216,0.25654590883107586,1,,,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q14,tfidf,2,D50,0.10674599587985553,0,,,Gebrakan Prabowo: Sekolah-Kuliah Gratis dan Berantas Korupsi Lewat Kesejahteraan
+Q14,tfidf,3,D67,0.07757782764466925,0,,,KPK Geledah Kantor Disdik Kabupaten Bogor Terkait Dugaan Korupsi Pengadaan Barang dan Jasa!
+Q14,tfidf,4,D193,0.07148078215529421,0,,,"Prabowo Minta Anggaran Dijaga Ketat Demi Sekolah Rakyat: Negara Kaya, Tapi Harus Pandai Mengelola"
+Q14,tfidf,5,D190,0.06983694784530899,1,,,"Kritik Keras DPR Soal Anggaran Pendidikan 2027: Jangan Cuma Fokus Fisik, Guru Juga Butuh Sejahtera!"
+Q14,tfidf,6,D207,0.0695483409763882,0,,,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q14,tfidf,7,D234,0.06679747112773607,0,,,"Soal Pendidikan di Era Prabowo, DPR: Ada Perubahan Nyata, Tapi Tantangannya Masih Sangat Berat"
+Q14,tfidf,8,D278,0.06640829720059316,0,,,"Krisis Air Bikin Perempuan Kehilangan Akses Pendidikan, Bagaimana Hubungannya?"
+Q14,tfidf,9,D24,0.06618043486169316,0,,,"Geruduk DPR Siang Ini, BEM SI Bawa 4 Tuntutan: Realisasikan Pendidikan Gratis Sekarang!"
+Q14,tfidf,10,D227,0.06480901418772896,0,,,Sentilan DPR di Hardiknas 2026: Jangan Sampai Pendidikan Berkualitas Hanya Milik Orang Kota
+Q14,bm25,1,D216,11.376510468140207,1,,,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q14,bm25,2,D67,5.436305151743354,0,,,KPK Geledah Kantor Disdik Kabupaten Bogor Terkait Dugaan Korupsi Pengadaan Barang dan Jasa!
+Q14,bm25,3,D278,4.697180192363549,0,,,"Krisis Air Bikin Perempuan Kehilangan Akses Pendidikan, Bagaimana Hubungannya?"
+Q14,bm25,4,D8,4.513385891399568,0,,,"Teknologi Makin Canggih, Sekolah Dituntut Tetap Jaga Sisi Kemanusiaan Siswa"
+Q14,bm25,5,D95,4.43308699711931,0,,,Gojek Salurkan 35.000 Paket Perlengkapan Sekolah untuk Anak Mitra Driver di 100 Kota
+Q14,bm25,6,D190,4.407058826228952,1,,,"Kritik Keras DPR Soal Anggaran Pendidikan 2027: Jangan Cuma Fokus Fisik, Guru Juga Butuh Sejahtera!"
+Q14,bm25,7,D227,4.286362733808911,0,,,Sentilan DPR di Hardiknas 2026: Jangan Sampai Pendidikan Berkualitas Hanya Milik Orang Kota
+Q14,bm25,8,D113,4.206008722660149,0,,,Putusan MK soal Anggaran MBG Dinilai Masih Sisakan Celah hingga 2027
+Q14,bm25,9,D193,4.164176839534386,0,,,"Prabowo Minta Anggaran Dijaga Ketat Demi Sekolah Rakyat: Negara Kaya, Tapi Harus Pandai Mengelola"
+Q14,bm25,10,D234,4.126649845560905,0,,,"Soal Pendidikan di Era Prabowo, DPR: Ada Perubahan Nyata, Tapi Tantangannya Masih Sangat Berat"
+Q14,semantic,1,D216,0.8525254726409912,1,,,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q14,semantic,2,D142,0.8494659662246704,0,,,Ketika Biaya Pendidikan Memicu Ledakan Emosi Orang Tua Siswa
+Q14,semantic,3,D281,0.8453371524810791,0,,,Harita Nickel Tingkatkan Kualitas Pendidikan Pulau Obi Melalui Revitalisasi Sekolah
+Q14,semantic,4,D258,0.8452793955802917,0,,,Belajar Selamatkan Bumi Sejak Sekolah: Pentingnya Pendidikan Iklim untuk Generasi Muda
+Q14,semantic,5,D232,0.8423616290092468,1,,,Perjuangan dan Realita Kesejahteraan Guru Honorer di Indonesia
+Q14,semantic,6,D134,0.8417212963104248,0,,,"Kisah Anak-anak di Wae Moto: Orang Tua Saya Berjuang di Sawah, Saya Berjuang di Sekolah"
+Q14,semantic,7,D8,0.8416391611099243,0,,,"Teknologi Makin Canggih, Sekolah Dituntut Tetap Jaga Sisi Kemanusiaan Siswa"
+Q14,semantic,8,D80,0.8401937484741211,0,,,Jangan Cuma Bangun Gedung! Sekolah Rakyat Harus Fokus pada Kualitas dan Akses
+Q14,semantic,9,D209,0.839320182800293,0,,,"Biaya Sekolah Naik Gila-gilaan, Orang Tua Dipaksa Putar Otak Siapkan Dana Pendidikan"
+Q14,semantic,10,D203,0.8390891551971436,0,,,"Narapidana Kuliah dari Balik Jeruji, Hak Pendidikan atau Privilege?"
+Q14,hybrid,1,D216,0.03278688524590164,1,1,1,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q14,hybrid,2,D8,0.03055037313432836,0,4,7,"Teknologi Makin Canggih, Sekolah Dituntut Tetap Jaga Sisi Kemanusiaan Siswa"
+Q14,hybrid,3,D232,0.028205128205128206,1,18,5,Perjuangan dan Realita Kesejahteraan Guru Honorer di Indonesia
+Q14,hybrid,4,D142,0.02565284178187404,0,45,2,Ketika Biaya Pendidikan Memicu Ledakan Emosi Orang Tua Siswa
+Q14,hybrid,5,D226,0.02398989898989899,0,12,39,"Anggaran Pendidikan Tembus Rp19,75 Triliun, DPRD: Tak Boleh Ada Lagi Anak Putus Sekolah di Jakarta!"
+Q14,hybrid,6,D177,0.02381289865343728,1,23,25,Wacana Gaji Guru Rp5 Juta Tuai Kritik: Apa Sudah Bisa Hidup Layak?
+Q14,hybrid,7,D229,0.022947475777664456,0,46,14,"Tak Ditemui Pemerintah karena Demo di Patung Kuda, Massa Mahasiswa Bubarkan Diri Janji Balik Lagi"
+Q14,hybrid,8,D208,0.02249747219413549,0,32,26,JPPI Sentil Pemerintah: Kasih Anak Makan Gratis Tak Otomatis Ubah Program Pangan Jadi Pendidikan
+Q14,hybrid,9,D24,0.021363636363636362,0,28,40,"Geruduk DPR Siang Ini, BEM SI Bawa 4 Tuntutan: Realisasikan Pendidikan Gratis Sekarang!"
+Q14,hybrid,10,D266,0.02072649572649573,0,30,44,"Kunjungan ke Makassar, Gus Ipul: Siswa Sekolah Rakyat Lebih Percaya Diri dan Berprestasi"
+Q15,tfidf,1,D207,0.11125460096583929,0,,,"Anggaran MBG Dipangkas, JPPI Minta Dana Pendidikan Fokus untuk Sekolah Rusak dan Guru"
+Q15,tfidf,2,D44,0.09810571553809495,1,,,"Siswa SD Tewas Tersedak Menu MBG, JPPI Soroti SOP Keamanan Makanan hingga Penanganan Darurat"
+Q15,tfidf,3,D216,0.09639308486045689,0,,,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q15,tfidf,4,D87,0.09490213902952382,0,,,Maba UI Lempar Pertanyaan Menohok ke Bima Arya: Pilih Pendidikan atau Makan Bergizi Gratis?
+Q15,tfidf,5,D58,0.09355033881415853,1,,,"43 Ribu Orang Keracunan MBG, Koalisi Sipil Somasi Prabowo"
+Q15,tfidf,6,D111,0.09302660071036548,0,,,"DPR Dukung Putusan MK, Anggaran MBG Tak Boleh Ambil Jatah Pendidikan"
+Q15,tfidf,7,D106,0.0930177557859555,0,,,Putusan MK Bongkar Pengaburan Dana Pendidikan untuk Program MBG
+Q15,tfidf,8,D208,0.09229030739065902,0,,,JPPI Sentil Pemerintah: Kasih Anak Makan Gratis Tak Otomatis Ubah Program Pangan Jadi Pendidikan
+Q15,tfidf,9,D261,0.08414229179391412,0,,,"Agar Kompetensi Optimal, Menaker Dorong Tugas Magang Sesuai Pendidikan"
+Q15,tfidf,10,D21,0.083627453340658,0,,,"Kekerasan Seksual Dominasi Kasus di Sekolah, Pelaku Didominasi Orang Dewasa"
+Q15,bm25,1,D44,9.75147811968075,1,,,"Siswa SD Tewas Tersedak Menu MBG, JPPI Soroti SOP Keamanan Makanan hingga Penanganan Darurat"
+Q15,bm25,2,D208,9.082266112781468,0,,,JPPI Sentil Pemerintah: Kasih Anak Makan Gratis Tak Otomatis Ubah Program Pangan Jadi Pendidikan
+Q15,bm25,3,D216,9.017772770653602,0,,,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q15,bm25,4,D58,8.960339370416017,1,,,"43 Ribu Orang Keracunan MBG, Koalisi Sipil Somasi Prabowo"
+Q15,bm25,5,D106,8.545232762841774,0,,,Putusan MK Bongkar Pengaburan Dana Pendidikan untuk Program MBG
+Q15,bm25,6,D87,8.348420466085619,0,,,Maba UI Lempar Pertanyaan Menohok ke Bima Arya: Pilih Pendidikan atau Makan Bergizi Gratis?
+Q15,bm25,7,D21,7.941912380955154,0,,,"Kekerasan Seksual Dominasi Kasus di Sekolah, Pelaku Didominasi Orang Dewasa"
+Q15,bm25,8,D233,7.8206720930457605,0,,,"Momentum Hardiknas, BEM SI Gelar Demo di Patung Kuda Kritisi Soal Pendidikan"
+Q15,bm25,9,D167,7.795028296656918,0,,,Penahanan Ijazah karena Tunggakan Biaya Sudah Jadi Masalah Nasional
+Q15,bm25,10,D206,7.69006646373486,0,,,KPK Ungkap Banyak Stakeholder Pendidikan dan Kesehatan Teriak Gegara Anggaran MBG
+Q15,semantic,1,D44,0.8669402599334717,1,,,"Siswa SD Tewas Tersedak Menu MBG, JPPI Soroti SOP Keamanan Makanan hingga Penanganan Darurat"
+Q15,semantic,2,D208,0.862097978591919,0,,,JPPI Sentil Pemerintah: Kasih Anak Makan Gratis Tak Otomatis Ubah Program Pangan Jadi Pendidikan
+Q15,semantic,3,D187,0.8583574891090393,0,,,"Tolak Kelola Dapur MBG Demi Etika, Wali Murid di Sleman Bongkar Sisi Buruk Makan Bergizi Gratis"
+Q15,semantic,4,D48,0.8552646636962891,0,,,"Rentetan Kasus Keracunan Jadi Sorotan, Program MBG Tuai Penolakan di Sejumlah Daerah"
+Q15,semantic,5,D233,0.8545461297035217,0,,,"Momentum Hardiknas, BEM SI Gelar Demo di Patung Kuda Kritisi Soal Pendidikan"
+Q15,semantic,6,D185,0.8538650274276733,0,,,Ahli Pendidikan Tolak Adanya MBG: Lebih dari 2 Juta Pegawai Kantin Tergusur karena Program Ini
+Q15,semantic,7,D33,0.8538011312484741,0,,,Suahasil Ungkap Anggaran Sekolah Gratis Diambil dari Dana Pendidikan Rp 824 Triliun
+Q15,semantic,8,D216,0.853520393371582,0,,,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q15,semantic,9,D51,0.8534113764762878,0,,,"Kasus Keracunan Massal Meluas, Daerah Ramai-ramai Mulai Berani Tolak MBG"
+Q15,semantic,10,D58,0.8525150418281555,1,,,"43 Ribu Orang Keracunan MBG, Koalisi Sipil Somasi Prabowo"
+Q15,hybrid,1,D44,0.03278688524590164,1,1,1,"Siswa SD Tewas Tersedak Menu MBG, JPPI Soroti SOP Keamanan Makanan hingga Penanganan Darurat"
+Q15,hybrid,2,D208,0.03225806451612903,0,2,2,JPPI Sentil Pemerintah: Kasih Anak Makan Gratis Tak Otomatis Ubah Program Pangan Jadi Pendidikan
+Q15,hybrid,3,D216,0.03057889822595705,0,3,8,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q15,hybrid,4,D233,0.030090497737556562,0,8,5,"Momentum Hardiknas, BEM SI Gelar Demo di Patung Kuda Kritisi Soal Pendidikan"
+Q15,hybrid,5,D58,0.029910714285714284,1,4,10,"43 Ribu Orang Keracunan MBG, Koalisi Sipil Somasi Prabowo"
+Q15,hybrid,6,D187,0.029571646010002173,0,13,3,"Tolak Kelola Dapur MBG Demi Etika, Wali Murid di Sleman Bongkar Sisi Buruk Makan Bergizi Gratis"
+Q15,hybrid,7,D48,0.02797067901234568,0,21,4,"Rentetan Kasus Keracunan Jadi Sorotan, Program MBG Tuai Penolakan di Sejumlah Daerah"
+Q15,hybrid,8,D51,0.027313266443701224,0,18,9,"Kasus Keracunan Massal Meluas, Daerah Ramai-ramai Mulai Berani Tolak MBG"
+Q15,hybrid,9,D87,0.026387470207694927,0,6,29,Maba UI Lempar Pertanyaan Menohok ke Bima Arya: Pilih Pendidikan atau Makan Bergizi Gratis?
+Q15,hybrid,10,D106,0.025384615384615387,0,5,40,Putusan MK Bongkar Pengaburan Dana Pendidikan untuk Program MBG
+Q16,tfidf,1,D217,0.1713115068112462,0,,,"JPPI Kritik Keras SE Mendikdasmen, Guru Honorer Terancam Tersingkir dari Sekolah Negeri"
+Q16,tfidf,2,D216,0.15677014688343363,0,,,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q16,tfidf,3,D257,0.13835457757928885,0,,,Mending Negeri atau Swasta? Viral Pria Ini Bongkar Selisih Biaya Rp360 Juta yang Bisa Jadi Aset Anak
+Q16,tfidf,4,D189,0.12221383067399497,1,,,"Ribuan Siswa Jabar Tak Tertampung di Negeri, Pemerintah Wajib Biayai Sekolah Swasta"
+Q16,tfidf,5,D39,0.1135577381853522,0,,,Sekolah Gratis Hanya untuk SPP? Ini Penjelasan Lengkap Mendikdasmen Soal Seragam dan Ekskul
+Q16,tfidf,6,D269,0.09723665584919772,1,,,103 Sekolah Swasta Gratis di Jakarta Resmi Diluncurkan
+Q16,tfidf,7,D167,0.09422355122449427,0,,,Penahanan Ijazah karena Tunggakan Biaya Sudah Jadi Masalah Nasional
+Q16,tfidf,8,D287,0.08907181721322756,0,,,"Pemerintah Terbitkan SKB 7 Menteri soal Penggunaan AI di Pendidikan, Atur Batasan Berdasarkan Usia"
+Q16,tfidf,9,D163,0.08118525652625577,0,,,Lebih dari 16 Ribu Lulusan SD di Tangsel Tak Kebagian SMP Negeri saat SPMB 2026
+Q16,tfidf,10,D28,0.07832063084683863,0,,,"UGM Kritik Wacana Pendidikan Gratis Prabowo, Orang Kaya Harus Tetap Berkontribusi"
+Q16,bm25,1,D257,13.541239334989491,0,,,Mending Negeri atau Swasta? Viral Pria Ini Bongkar Selisih Biaya Rp360 Juta yang Bisa Jadi Aset Anak
+Q16,bm25,2,D217,12.079589388466813,0,,,"JPPI Kritik Keras SE Mendikdasmen, Guru Honorer Terancam Tersingkir dari Sekolah Negeri"
+Q16,bm25,3,D216,10.690787645219332,0,,,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q16,bm25,4,D189,9.710389155528699,1,,,"Ribuan Siswa Jabar Tak Tertampung di Negeri, Pemerintah Wajib Biayai Sekolah Swasta"
+Q16,bm25,5,D167,9.654813163096918,0,,,Penahanan Ijazah karena Tunggakan Biaya Sudah Jadi Masalah Nasional
+Q16,bm25,6,D39,9.055647268086023,0,,,Sekolah Gratis Hanya untuk SPP? Ini Penjelasan Lengkap Mendikdasmen Soal Seragam dan Ekskul
+Q16,bm25,7,D287,7.5361837723094185,0,,,"Pemerintah Terbitkan SKB 7 Menteri soal Penggunaan AI di Pendidikan, Atur Batasan Berdasarkan Usia"
+Q16,bm25,8,D28,7.194935088077768,0,,,"UGM Kritik Wacana Pendidikan Gratis Prabowo, Orang Kaya Harus Tetap Berkontribusi"
+Q16,bm25,9,D10,6.979666234661425,0,,,Bagaimana Cara Penyetaraan Ijazah Luar Negeri? Ini Syarat dan Prosedurnya
+Q16,bm25,10,D143,6.830469571355555,0,,,Peluang Cuan di Blok Masela Demi Gaji Guru dan Sekolah Kelas Dunia
+Q16,semantic,1,D262,0.8529403805732727,1,,,"Sasar Wilayah Tanpa Negeri, 103 Sekolah Swasta di Jakarta Resmi Gratis Mulai Juli Ini!"
+Q16,semantic,2,D1,0.8525704145431519,0,,,"Respons Gibran Terkait Ijazah Dinilai Menyesatkan, Kuliah S1 Tak Otomatis Buktikan Tamat SMA"
+Q16,semantic,3,D203,0.8494547605514526,0,,,"Narapidana Kuliah dari Balik Jeruji, Hak Pendidikan atau Privilege?"
+Q16,semantic,4,D171,0.8493162393569946,1,,,"Rp1,1 Triliun Anggaran Pendidikan Jakarta Tak Terserap, DPRD: Harusnya Bisa untuk Sekolah Gratis"
+Q16,semantic,5,D39,0.845324695110321,0,,,Sekolah Gratis Hanya untuk SPP? Ini Penjelasan Lengkap Mendikdasmen Soal Seragam dan Ekskul
+Q16,semantic,6,D156,0.8449245095252991,1,,,"Daya Tampung SMA Negeri Terbatas, DPRD Jakarta Temukan Anak 17 Tahun Belum Pernah Sekolah"
+Q16,semantic,7,D43,0.8431620597839355,0,,,"Pendidikan Gratis SD Hingga Perguruan Tinggi Mulai Digodok, Kampus Swasta Masuk Skema?"
+Q16,semantic,8,D35,0.8425078988075256,0,,,"Pendidikan Gratis di PTN Makin Serius Dikaji, Prabowo Bentuk Tim Khusus"
+Q16,semantic,9,D47,0.8416692614555359,0,,,"Prabowo Mau Gratiskan Sekolah hingga PTN, DPR Minta Hitung Ulang Nafas Anggaran"
+Q16,semantic,10,D30,0.8403225541114807,1,,,DPR Minta Pendidikan Gratis Prabowo Juga Berlaku untuk Sekolah Swasta
+Q16,hybrid,1,D39,0.030536130536130537,0,6,5,Sekolah Gratis Hanya untuk SPP? Ini Penjelasan Lengkap Mendikdasmen Soal Seragam dan Ekskul
+Q16,hybrid,2,D216,0.02976190476190476,0,3,12,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q16,hybrid,3,D257,0.02938045560996381,0,1,17,Mending Negeri atau Swasta? Viral Pria Ini Bongkar Selisih Biaya Rp360 Juta yang Bisa Jadi Aset Anak
+Q16,hybrid,4,D156,0.02904040404040404,1,12,6,"Daya Tampung SMA Negeri Terbatas, DPRD Jakarta Temukan Anak 17 Tahun Belum Pernah Sekolah"
+Q16,hybrid,5,D189,0.028782894736842105,1,4,16,"Ribuan Siswa Jabar Tak Tertampung di Negeri, Pemerintah Wajib Biayai Sekolah Swasta"
+Q16,hybrid,6,D262,0.028588564574170333,1,22,1,"Sasar Wilayah Tanpa Negeri, 103 Sekolah Swasta di Jakarta Resmi Gratis Mulai Juli Ini!"
+Q16,hybrid,7,D1,0.028474711270410194,0,21,2,"Respons Gibran Terkait Ijazah Dinilai Menyesatkan, Kuliah S1 Tak Otomatis Buktikan Tamat SMA"
+Q16,hybrid,8,D167,0.027432808155699723,0,5,23,Penahanan Ijazah karena Tunggakan Biaya Sudah Jadi Masalah Nasional
+Q16,hybrid,9,D142,0.027417840375586856,0,15,11,Ketika Biaya Pendidikan Memicu Ledakan Emosi Orang Tua Siswa
+Q16,hybrid,10,D47,0.026120660599932594,0,26,9,"Prabowo Mau Gratiskan Sekolah hingga PTN, DPR Minta Hitung Ulang Nafas Anggaran"
+Q17,tfidf,1,D287,0.24124235062328533,1,,,"Pemerintah Terbitkan SKB 7 Menteri soal Penggunaan AI di Pendidikan, Atur Batasan Berdasarkan Usia"
+Q17,tfidf,2,D282,0.17383341523331708,1,,,Pembatasan AI bagi Siswa SD hingga SMA: Melindungi atau Mengancam Masa Depan Anak Bangsa?
+Q17,tfidf,3,D227,0.10322779704760619,0,,,Sentilan DPR di Hardiknas 2026: Jangan Sampai Pendidikan Berkualitas Hanya Milik Orang Kota
+Q17,tfidf,4,D64,0.10125066864205964,0,,,EduMind Wellbeing dan AI Camp di Makassar dari Telkom Dihadiri 350 Peserta
+Q17,tfidf,5,D214,0.09508053065874005,0,,,BRI Multiguna Karya Mempermudah Berbagai Rencana Untuk Segala Kebutuhan
+Q17,tfidf,6,D150,0.08575348514251058,0,,,"DPRK Puncak Kawal Beasiswa Puncak Cerdas, Peserta Diminta Tinggalkan Kebiasaan Buruk"
+Q17,tfidf,7,D241,0.08096687781868807,0,,,Upacara Hari Pendidikan Nasional 2 Mei 2026 Pakai Baju Apa? Ini Pedoman Resminya
+Q17,tfidf,8,D86,0.07981475051130697,0,,,"Ganti Buku Pelajaran Tak Cukup, Pengamat Soroti Persoalan Pendidikan yang Lebih Kompleks"
+Q17,tfidf,9,D232,0.07929846505347973,0,,,Perjuangan dan Realita Kesejahteraan Guru Honorer di Indonesia
+Q17,tfidf,10,D240,0.07863392831933656,0,,,"30 Poster Hari Pendidikan Nasional 2026, Gratis, Estetik, dan Siap Pakai!"
+Q17,bm25,1,D287,13.736657451546797,1,,,"Pemerintah Terbitkan SKB 7 Menteri soal Penggunaan AI di Pendidikan, Atur Batasan Berdasarkan Usia"
+Q17,bm25,2,D282,11.868290923598874,1,,,Pembatasan AI bagi Siswa SD hingga SMA: Melindungi atau Mengancam Masa Depan Anak Bangsa?
+Q17,bm25,3,D214,6.957144172981753,0,,,BRI Multiguna Karya Mempermudah Berbagai Rencana Untuk Segala Kebutuhan
+Q17,bm25,4,D267,6.856162832965371,0,,,Mengapa Mahasiswa Perlu Menguasai Robotika Sebelum Lulus?
+Q17,bm25,5,D64,6.778292902537673,0,,,EduMind Wellbeing dan AI Camp di Makassar dari Telkom Dihadiri 350 Peserta
+Q17,bm25,6,D227,6.40913700280082,0,,,Sentilan DPR di Hardiknas 2026: Jangan Sampai Pendidikan Berkualitas Hanya Milik Orang Kota
+Q17,bm25,7,D198,6.22271350132616,0,,,Kampus Mengukur Masa Depan dengan Penggaris Lama
+Q17,bm25,8,D237,6.0800116097730434,0,,,"Pedoman Hardiknas 2026: Tema, Logo, dan Susunan Upacara Sesuai Kemendikdasmen"
+Q17,bm25,9,D297,5.802966904506546,0,,,"Gaji Tak Cukup, Kebutuhan Hidup Menumpuk: Guru Honorer Nekat Rangkap Jabatan Meski Dilarang Aturan"
+Q17,bm25,10,D256,5.5382426635809825,0,,,Link Download Logo Hari Pendidikan Nasional 2026 Kemendikdasmen dan Maknanya
+Q17,semantic,1,D287,0.8498926162719727,1,,,"Pemerintah Terbitkan SKB 7 Menteri soal Penggunaan AI di Pendidikan, Atur Batasan Berdasarkan Usia"
+Q17,semantic,2,D282,0.8479846119880676,1,,,Pembatasan AI bagi Siswa SD hingga SMA: Melindungi atau Mengancam Masa Depan Anak Bangsa?
+Q17,semantic,3,D198,0.8460277318954468,0,,,Kampus Mengukur Masa Depan dengan Penggaris Lama
+Q17,semantic,4,D267,0.8460262417793274,0,,,Mengapa Mahasiswa Perlu Menguasai Robotika Sebelum Lulus?
+Q17,semantic,5,D142,0.8431267738342285,0,,,Ketika Biaya Pendidikan Memicu Ledakan Emosi Orang Tua Siswa
+Q17,semantic,6,D238,0.8391051292419434,0,,,"Teks Ikrar Pelajar Indonesia, Dibaca saat Upacara Hardiknas 2026"
+Q17,semantic,7,D275,0.8363666534423828,0,,,"Sentuhan Luna Maya untuk Pendidikan, Hadirkan Ruang Belajar Lebih Layak"
+Q17,semantic,8,D8,0.8352255821228027,0,,,"Teknologi Makin Canggih, Sekolah Dituntut Tetap Jaga Sisi Kemanusiaan Siswa"
+Q17,semantic,9,D81,0.8334041833877563,0,,,"Buku Pelajaran Indonesia Mau Dirombak, Apa Saja yang Harus Dibenahi?"
+Q17,semantic,10,D221,0.8326278924942017,0,,,"Tahun Ajaran Baru Datang, Orang Tua Jangan Cuma Fokus Seragam, Cek 5 Poin Krusial Ini!"
+Q17,hybrid,1,D287,0.03278688524590164,1,1,1,"Pemerintah Terbitkan SKB 7 Menteri soal Penggunaan AI di Pendidikan, Atur Batasan Berdasarkan Usia"
+Q17,hybrid,2,D282,0.03225806451612903,1,2,2,Pembatasan AI bagi Siswa SD hingga SMA: Melindungi atau Mengancam Masa Depan Anak Bangsa?
+Q17,hybrid,3,D267,0.03125,0,4,4,Mengapa Mahasiswa Perlu Menguasai Robotika Sebelum Lulus?
+Q17,hybrid,4,D198,0.030798389007344232,0,7,3,Kampus Mengukur Masa Depan dengan Penggaris Lama
+Q17,hybrid,5,D86,0.02667140825035562,0,16,14,"Ganti Buku Pelajaran Tak Cukup, Pengamat Soroti Persoalan Pendidikan yang Lebih Kompleks"
+Q17,hybrid,6,D274,0.0264301860545992,0,21,11,Lompatan Besar Pendidikan RI: Penggunaan 288 Ribu Papan Tulis Interaktif Disorot Dunia
+Q17,hybrid,7,D123,0.02574682290807064,0,23,13,"RUU Sisdiknas Dikritik, Wewenang Menteri Pilih Rektor Dinilai Ancam Demokrasi Kampus"
+Q17,hybrid,8,D142,0.025588697017268444,0,38,5,Ketika Biaya Pendidikan Memicu Ledakan Emosi Orang Tua Siswa
+Q17,hybrid,9,D227,0.025460793502030614,0,6,37,Sentilan DPR di Hardiknas 2026: Jangan Sampai Pendidikan Berkualitas Hanya Milik Orang Kota
+Q17,hybrid,10,D237,0.025122549019607844,0,8,36,"Pedoman Hardiknas 2026: Tema, Logo, dan Susunan Upacara Sesuai Kemendikdasmen"
+Q18,tfidf,1,D128,0.17659599884615315,1,,,Dukungan Pendidikan Jadi Langkah untuk Mempersiapkan Generasi Muda Berintegritas
+Q18,tfidf,2,D70,0.1673366644274175,0,,,"Ijazah Tertahan, Zonasi Dikeluhkan: DPRD DKI Desak Evaluasi Total PPDB"
+Q18,tfidf,3,D26,0.1513842868514033,1,,,"Pemprov DKI Resmi Buka Pendataan KJMU Tahap II 2026, Cek Syaratnya"
+Q18,tfidf,4,D174,0.14456375925061574,1,,,"Ribuan Siswa Lolos PTN Memilih Tak Daftar Ulang, Sinyal Krisis Biaya Pendidikan?"
+Q18,tfidf,5,D56,0.14106132087576584,1,,,"Sudah Sukses, Jangan Lupa! Alumni Penerima KIP Kuliah Diminta Balas Budi ke Adik Kelas"
+Q18,tfidf,6,D57,0.1334325330946681,1,,,"Menteri Diktisaintek Ungkap Dampak Kemiskinan: Anak Sulit Dapat Pendidikan, Pilihan Kerja Terbatas"
+Q18,tfidf,7,D7,0.12506935452256607,0,,,"Realisasi Anggaran Pendidikan Rp 574,2 T di September 2026, MBG Sedot Rp 134,4 T"
+Q18,tfidf,8,D189,0.12381803727876416,0,,,"Ribuan Siswa Jabar Tak Tertampung di Negeri, Pemerintah Wajib Biayai Sekolah Swasta"
+Q18,tfidf,9,D28,0.11912020617798702,0,,,"UGM Kritik Wacana Pendidikan Gratis Prabowo, Orang Kaya Harus Tetap Berkontribusi"
+Q18,tfidf,10,D30,0.11475719762432107,0,,,DPR Minta Pendidikan Gratis Prabowo Juga Berlaku untuk Sekolah Swasta
+Q18,bm25,1,D174,9.319772054024302,1,,,"Ribuan Siswa Lolos PTN Memilih Tak Daftar Ulang, Sinyal Krisis Biaya Pendidikan?"
+Q18,bm25,2,D128,8.457046485904339,1,,,Dukungan Pendidikan Jadi Langkah untuk Mempersiapkan Generasi Muda Berintegritas
+Q18,bm25,3,D70,8.44973969669037,0,,,"Ijazah Tertahan, Zonasi Dikeluhkan: DPRD DKI Desak Evaluasi Total PPDB"
+Q18,bm25,4,D7,7.711890714013998,0,,,"Realisasi Anggaran Pendidikan Rp 574,2 T di September 2026, MBG Sedot Rp 134,4 T"
+Q18,bm25,5,D26,7.637019250474308,1,,,"Pemprov DKI Resmi Buka Pendataan KJMU Tahap II 2026, Cek Syaratnya"
+Q18,bm25,6,D28,6.490233955499013,0,,,"UGM Kritik Wacana Pendidikan Gratis Prabowo, Orang Kaya Harus Tetap Berkontribusi"
+Q18,bm25,7,D57,6.351065282422967,1,,,"Menteri Diktisaintek Ungkap Dampak Kemiskinan: Anak Sulit Dapat Pendidikan, Pilihan Kerja Terbatas"
+Q18,bm25,8,D68,6.194699504544862,0,,,"Mengejar Brain Gain Indonesia, Pendidikan Tinggi Perlu Perluas Akses Global"
+Q18,bm25,9,D56,5.804454347160192,1,,,"Sudah Sukses, Jangan Lupa! Alumni Penerima KIP Kuliah Diminta Balas Budi ke Adik Kelas"
+Q18,bm25,10,D161,5.593114962089086,1,,,"Empat Siswa dari Wolo Raih Beasiswa ke Sekolah Unggulan, Potret Pentingnya Pemerataan Pendidikan"
+Q18,semantic,1,D152,0.8838672637939453,0,,,"Biaya Pendidikan Terus Naik, Ini Solusi Perencanaan Keuangan Bagi Orang Tua"
+Q18,semantic,2,D209,0.8744864463806152,0,,,"Biaya Sekolah Naik Gila-gilaan, Orang Tua Dipaksa Putar Otak Siapkan Dana Pendidikan"
+Q18,semantic,3,D33,0.8703511953353882,0,,,Suahasil Ungkap Anggaran Sekolah Gratis Diambil dari Dana Pendidikan Rp 824 Triliun
+Q18,semantic,4,D30,0.8663206100463867,0,,,DPR Minta Pendidikan Gratis Prabowo Juga Berlaku untuk Sekolah Swasta
+Q18,semantic,5,D122,0.8655247688293457,1,,,Intip Kemajuan Pendidikan Malaysia: Siswa Difokuskan Kuliah hingga Dapat Bantuan Uang Tunai
+Q18,semantic,6,D174,0.86348557472229,1,,,"Ribuan Siswa Lolos PTN Memilih Tak Daftar Ulang, Sinyal Krisis Biaya Pendidikan?"
+Q18,semantic,7,D7,0.8632774949073792,0,,,"Realisasi Anggaran Pendidikan Rp 574,2 T di September 2026, MBG Sedot Rp 134,4 T"
+Q18,semantic,8,D29,0.8608577251434326,0,,,Pemerintah & DPR Sepakat Anggaran Sekolah Gratis SD-SMA Rp5 Triliun di APBN 2027
+Q18,semantic,9,D32,0.8606257438659668,0,,,"MPR Dukung Pendidikan Gratis hingga Perguruan Tinggi: Gagasan Luhur, Tapi Biayanya Tak Kecil"
+Q18,semantic,10,D35,0.860203206539154,0,,,"Pendidikan Gratis di PTN Makin Serius Dikaji, Prabowo Bentuk Tim Khusus"
+Q18,hybrid,1,D174,0.031544957774465976,1,1,6,"Ribuan Siswa Lolos PTN Memilih Tak Daftar Ulang, Sinyal Krisis Biaya Pendidikan?"
+Q18,hybrid,2,D7,0.03055037313432836,0,4,7,"Realisasi Anggaran Pendidikan Rp 574,2 T di September 2026, MBG Sedot Rp 134,4 T"
+Q18,hybrid,3,D152,0.029726775956284153,0,15,1,"Biaya Pendidikan Terus Naik, Ini Solusi Perencanaan Keuangan Bagi Orang Tua"
+Q18,hybrid,4,D30,0.028782894736842105,0,16,4,DPR Minta Pendidikan Gratis Prabowo Juga Berlaku untuk Sekolah Swasta
+Q18,hybrid,5,D128,0.028629032258064516,1,2,20,Dukungan Pendidikan Jadi Langkah untuk Mempersiapkan Generasi Muda Berintegritas
+Q18,hybrid,6,D57,0.028258706467661692,1,7,15,"Menteri Diktisaintek Ungkap Dampak Kemiskinan: Anak Sulit Dapat Pendidikan, Pilihan Kerja Terbatas"
+Q18,hybrid,7,D39,0.027783137179239824,1,13,11,Sekolah Gratis Hanya untuk SPP? Ini Penjelasan Lengkap Mendikdasmen Soal Seragam dan Ekskul
+Q18,hybrid,8,D28,0.02719970792259949,0,6,23,"UGM Kritik Wacana Pendidikan Gratis Prabowo, Orang Kaya Harus Tetap Berkontribusi"
+Q18,hybrid,9,D56,0.02715098147128967,1,9,19,"Sudah Sukses, Jangan Lupa! Alumni Penerima KIP Kuliah Diminta Balas Budi ke Adik Kelas"
+Q18,hybrid,10,D209,0.027118043247075507,0,31,2,"Biaya Sekolah Naik Gila-gilaan, Orang Tua Dipaksa Putar Otak Siapkan Dana Pendidikan"
+Q19,tfidf,1,D135,0.17940926073463423,1,,,"Atap Kelas Ambruk, Siswa SD di Grobogan Terpaksa Belajar Bergantian"
+Q19,tfidf,2,D5,0.14179994614493607,0,,,"93 Sekolah Rakyat Tahap II Selesai Dibangun, Targetkan Anak dari Keluarga Miskin"
+Q19,tfidf,3,D130,0.139294139164102,1,,,"Delapan Bulan Pasca Bencana, Ratusan Siswa SD di Aceh Masih Belajar Darurat"
+Q19,tfidf,4,D121,0.13039955227399172,1,,,"Usai Jadi Sorotan Nasional, SDN Tanggirejo Akhirnya Direvitalisasi"
+Q19,tfidf,5,D259,0.12090767606617288,1,,,"Belajar di Kelas Rusak, Puluhan Siswa SD di Tasikmalaya Bertahan dalam Keterbatasan"
+Q19,tfidf,6,D80,0.11713837033482723,0,,,Jangan Cuma Bangun Gedung! Sekolah Rakyat Harus Fokus pada Kualitas dan Akses
+Q19,tfidf,7,D132,0.11468642230974178,1,,,BRI Peduli Peringati Hari Anak Nasional Lewat Kegiatan Edukatif di Enam Sekolah
+Q19,tfidf,8,D275,0.11436502973537062,1,,,"Sentuhan Luna Maya untuk Pendidikan, Hadirkan Ruang Belajar Lebih Layak"
+Q19,tfidf,9,D292,0.113963839927528,1,,,"Dari Tenda ke Kelas Darurat, 6 RKD Kini Hadir untuk Pulihkan Pembelajaran di Pidie Jaya Aceh"
+Q19,tfidf,10,D201,0.09815393969646541,0,,,Curhat Menteri Pendidikan Saat Nobar Children of Heaven: Pakai Sepatu Seminggu Sekali
+Q19,bm25,1,D135,8.776613594564328,1,,,"Atap Kelas Ambruk, Siswa SD di Grobogan Terpaksa Belajar Bergantian"
+Q19,bm25,2,D130,8.536728229006929,1,,,"Delapan Bulan Pasca Bencana, Ratusan Siswa SD di Aceh Masih Belajar Darurat"
+Q19,bm25,3,D5,8.137398601107869,0,,,"93 Sekolah Rakyat Tahap II Selesai Dibangun, Targetkan Anak dari Keluarga Miskin"
+Q19,bm25,4,D292,8.01469864560214,1,,,"Dari Tenda ke Kelas Darurat, 6 RKD Kini Hadir untuk Pulihkan Pembelajaran di Pidie Jaya Aceh"
+Q19,bm25,5,D121,7.792825301566769,1,,,"Usai Jadi Sorotan Nasional, SDN Tanggirejo Akhirnya Direvitalisasi"
+Q19,bm25,6,D132,7.659428445935633,1,,,BRI Peduli Peringati Hari Anak Nasional Lewat Kegiatan Edukatif di Enam Sekolah
+Q19,bm25,7,D275,7.595314971836444,1,,,"Sentuhan Luna Maya untuk Pendidikan, Hadirkan Ruang Belajar Lebih Layak"
+Q19,bm25,8,D80,7.399030401570386,0,,,Jangan Cuma Bangun Gedung! Sekolah Rakyat Harus Fokus pada Kualitas dan Akses
+Q19,bm25,9,D201,7.377988154155993,0,,,Curhat Menteri Pendidikan Saat Nobar Children of Heaven: Pakai Sepatu Seminggu Sekali
+Q19,bm25,10,D281,6.833606765638574,1,,,Harita Nickel Tingkatkan Kualitas Pendidikan Pulau Obi Melalui Revitalisasi Sekolah
+Q19,semantic,1,D1,0.8614840507507324,0,,,"Respons Gibran Terkait Ijazah Dinilai Menyesatkan, Kuliah S1 Tak Otomatis Buktikan Tamat SMA"
+Q19,semantic,2,D116,0.8546868562698364,1,,,BGN Enggan MBG Dibenturkan dengan Sekolah Roboh: Enggak Nyambung
+Q19,semantic,3,D135,0.8537291884422302,1,,,"Atap Kelas Ambruk, Siswa SD di Grobogan Terpaksa Belajar Bergantian"
+Q19,semantic,4,D34,0.8531994819641113,0,,,Bawaslu Akui Tak Pernah Dapat Laporan Soal Pendidikan Gibran pada Pilpres 2024
+Q19,semantic,5,D9,0.8530177474021912,0,,,"MK Tak Temukan Bukti Pendidikan yang Memadai, Mengapa KPU Bisa Meloloskan Gibran?"
+Q19,semantic,6,D12,0.8518384695053101,0,,,"Respons Gibran Usai Putusan MK: Kalau Tak Lulus SMA, Tak Mungkin Saya Kuliah S1 di Singapura"
+Q19,semantic,7,D130,0.851645827293396,1,,,"Delapan Bulan Pasca Bencana, Ratusan Siswa SD di Aceh Masih Belajar Darurat"
+Q19,semantic,8,D198,0.8513091802597046,0,,,Kampus Mengukur Masa Depan dengan Penggaris Lama
+Q19,semantic,9,D229,0.8511985540390015,0,,,"Tak Ditemui Pemerintah karena Demo di Patung Kuda, Massa Mahasiswa Bubarkan Diri Janji Balik Lagi"
+Q19,semantic,10,D113,0.8507919311523438,1,,,Putusan MK soal Anggaran MBG Dinilai Masih Sisakan Celah hingga 2027
+Q19,hybrid,1,D135,0.032266458495966696,1,1,3,"Atap Kelas Ambruk, Siswa SD di Grobogan Terpaksa Belajar Bergantian"
+Q19,hybrid,2,D130,0.031054405392392875,1,2,7,"Delapan Bulan Pasca Bencana, Ratusan Siswa SD di Aceh Masih Belajar Darurat"
+Q19,hybrid,3,D292,0.028283227848101264,1,4,19,"Dari Tenda ke Kelas Darurat, 6 RKD Kini Hadir untuk Pulihkan Pembelajaran di Pidie Jaya Aceh"
+Q19,hybrid,4,D80,0.027526395173453996,0,8,18,Jangan Cuma Bangun Gedung! Sekolah Rakyat Harus Fokus pada Kualitas dan Akses
+Q19,hybrid,5,D142,0.02546333601933924,0,25,13,Ketika Biaya Pendidikan Memicu Ledakan Emosi Orang Tua Siswa
+Q19,hybrid,6,D106,0.024695121951219513,0,22,20,Putusan MK Bongkar Pengaburan Dana Pendidikan untuk Program MBG
+Q19,hybrid,7,D216,0.024146905725853096,0,16,31,Polemik Anggaran Pendidikan! JPPI Sebut Jutaan Guru Hidup dengan Upah Tak Layak
+Q19,hybrid,8,D259,0.023467173087357567,1,37,16,"Belajar di Kelas Rusak, Puluhan Siswa SD di Tasikmalaya Bertahan dalam Keterbatasan"
+Q19,hybrid,9,D81,0.022549760644998737,0,38,21,"Buku Pelajaran Indonesia Mau Dirombak, Apa Saja yang Harus Dibenahi?"
+Q19,hybrid,10,D60,0.0222522744037374,1,23,38,1.931 Sekolah di Flores Kembali Aktif Pascagempa
+Q20,tfidf,1,D253,0.30760910456849017,1,,,Hari Pendidikan Nasional 2 Mei 2026 Apakah Libur? Ini Penjelasan Resminya
+Q20,tfidf,2,D247,0.2574690683993268,1,,,"Contoh Pidato Hari Pendidikan Nasional 2026 Inspiratif, Singkat, dan Penuh Makna"
+Q20,tfidf,3,D256,0.20006649279440428,1,,,Link Download Logo Hari Pendidikan Nasional 2026 Kemendikdasmen dan Maknanya
+Q20,tfidf,4,D240,0.19820643569898894,1,,,"30 Poster Hari Pendidikan Nasional 2026, Gratis, Estetik, dan Siap Pakai!"
+Q20,tfidf,5,D255,0.19601438715690234,1,,,Susunan Upacara Bendera Hardiknas 2026 Sesuai Pedoman Kemendikdasmen Lengkap
+Q20,tfidf,6,D241,0.19006200737876205,1,,,Upacara Hari Pendidikan Nasional 2 Mei 2026 Pakai Baju Apa? Ini Pedoman Resminya
+Q20,tfidf,7,D237,0.18926923619991723,1,,,"Pedoman Hardiknas 2026: Tema, Logo, dan Susunan Upacara Sesuai Kemendikdasmen"
+Q20,tfidf,8,D243,0.1486621503968442,1,,,"30 Twibbon Hari Pendidikan Nasional, Kualitas Jernih Siap Pakai!"
+Q20,tfidf,9,D238,0.13261283984439765,1,,,"Teks Ikrar Pelajar Indonesia, Dibaca saat Upacara Hardiknas 2026"
+Q20,tfidf,10,D236,0.12839182923068396,0,,,Kenapa Ki Hajar Dewantara Dijadikan Bapak Pendidikan Indonesia? Ini Sejarah Lengkapnya
+Q20,bm25,1,D253,16.563920942991988,1,,,Hari Pendidikan Nasional 2 Mei 2026 Apakah Libur? Ini Penjelasan Resminya
+Q20,bm25,2,D247,14.996633121283145,1,,,"Contoh Pidato Hari Pendidikan Nasional 2026 Inspiratif, Singkat, dan Penuh Makna"
+Q20,bm25,3,D237,14.207147338594755,1,,,"Pedoman Hardiknas 2026: Tema, Logo, dan Susunan Upacara Sesuai Kemendikdasmen"
+Q20,bm25,4,D255,13.977001231227682,1,,,Susunan Upacara Bendera Hardiknas 2026 Sesuai Pedoman Kemendikdasmen Lengkap
+Q20,bm25,5,D256,13.663625986877683,1,,,Link Download Logo Hari Pendidikan Nasional 2026 Kemendikdasmen dan Maknanya
+Q20,bm25,6,D240,13.313957155801527,1,,,"30 Poster Hari Pendidikan Nasional 2026, Gratis, Estetik, dan Siap Pakai!"
+Q20,bm25,7,D241,13.279164846564573,1,,,Upacara Hari Pendidikan Nasional 2 Mei 2026 Pakai Baju Apa? Ini Pedoman Resminya
+Q20,bm25,8,D236,11.007551030392884,0,,,Kenapa Ki Hajar Dewantara Dijadikan Bapak Pendidikan Indonesia? Ini Sejarah Lengkapnya
+Q20,bm25,9,D238,9.590397254365662,1,,,"Teks Ikrar Pelajar Indonesia, Dibaca saat Upacara Hardiknas 2026"
+Q20,bm25,10,D37,9.47275939636624,0,,,"Tangkis Gugatan Denny Indrayana Cs, KPU Sebut PHPU Syarat Pendidikan Gibran Kedaluwarsa 905 Hari"
+Q20,semantic,1,D247,0.8802016973495483,1,,,"Contoh Pidato Hari Pendidikan Nasional 2026 Inspiratif, Singkat, dan Penuh Makna"
+Q20,semantic,2,D253,0.8795689344406128,1,,,Hari Pendidikan Nasional 2 Mei 2026 Apakah Libur? Ini Penjelasan Resminya
+Q20,semantic,3,D240,0.8752225637435913,1,,,"30 Poster Hari Pendidikan Nasional 2026, Gratis, Estetik, dan Siap Pakai!"
+Q20,semantic,4,D241,0.8665263652801514,1,,,Upacara Hari Pendidikan Nasional 2 Mei 2026 Pakai Baju Apa? Ini Pedoman Resminya
+Q20,semantic,5,D256,0.8637793064117432,1,,,Link Download Logo Hari Pendidikan Nasional 2026 Kemendikdasmen dan Maknanya
+Q20,semantic,6,D237,0.8607301115989685,1,,,"Pedoman Hardiknas 2026: Tema, Logo, dan Susunan Upacara Sesuai Kemendikdasmen"
+Q20,semantic,7,D255,0.8554248213768005,1,,,Susunan Upacara Bendera Hardiknas 2026 Sesuai Pedoman Kemendikdasmen Lengkap
+Q20,semantic,8,D239,0.855387806892395,1,,,30 Contoh Ucapan Hari Pendidikan Nasional Untuk Guru yang Menyentuh
+Q20,semantic,9,D24,0.8465993404388428,0,,,"Geruduk DPR Siang Ini, BEM SI Bawa 4 Tuntutan: Realisasikan Pendidikan Gratis Sekarang!"
+Q20,semantic,10,D227,0.8424699306488037,0,,,Sentilan DPR di Hardiknas 2026: Jangan Sampai Pendidikan Berkualitas Hanya Milik Orang Kota
+Q20,hybrid,1,D247,0.03252247488101534,1,2,1,"Contoh Pidato Hari Pendidikan Nasional 2026 Inspiratif, Singkat, dan Penuh Makna"
+Q20,hybrid,2,D253,0.03252247488101534,1,1,2,Hari Pendidikan Nasional 2 Mei 2026 Apakah Libur? Ini Penjelasan Resminya
+Q20,hybrid,3,D237,0.031024531024531024,1,3,6,"Pedoman Hardiknas 2026: Tema, Logo, dan Susunan Upacara Sesuai Kemendikdasmen"
+Q20,hybrid,4,D240,0.031024531024531024,1,6,3,"30 Poster Hari Pendidikan Nasional 2026, Gratis, Estetik, dan Siap Pakai!"
+Q20,hybrid,5,D256,0.03076923076923077,1,5,5,Link Download Logo Hari Pendidikan Nasional 2026 Kemendikdasmen dan Maknanya
+Q20,hybrid,6,D241,0.03055037313432836,1,7,4,Upacara Hari Pendidikan Nasional 2 Mei 2026 Pakai Baju Apa? Ini Pedoman Resminya
+Q20,hybrid,7,D255,0.03055037313432836,1,4,7,Susunan Upacara Bendera Hardiknas 2026 Sesuai Pedoman Kemendikdasmen Lengkap
+Q20,hybrid,8,D227,0.02817460317460317,0,12,10,Sentilan DPR di Hardiknas 2026: Jangan Sampai Pendidikan Berkualitas Hanya Milik Orang Kota
+Q20,hybrid,9,D243,0.02797339593114241,1,11,12,"30 Twibbon Hari Pendidikan Nasional, Kualitas Jernih Siap Pakai!"
+Q20,hybrid,10,D239,0.02786377708978328,1,16,8,30 Contoh Ucapan Hari Pendidikan Nasional Untuk Guru yang Menyentuh

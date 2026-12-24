@@ -1,0 +1,9 @@
+{
+  "dataset_signature": "e4c2c13c68c4c0d68dfaf87a1c66c745bc24ee68754e774eb19171d0a80ad53f",
+  "pipeline_signature": "ccbe4eb2fd3006360f8b2b3511b4d49947a1fc7cb51781d10c38459f6b20359e",
+  "raw_count": 300,
+  "document_count": 300,
+  "vocabulary_size": 6551,
+  "average_length": 347.3833333333333,
+  "discarded": []
+}

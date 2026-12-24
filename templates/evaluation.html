@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% from '_ui.html' import icon, mascot, wave, cloud %}
+{% macro number(value) %}{{ '%.3f'|format(value) }}{% endmacro %}
+{% macro pips(hits, k) %}<span class="pips" aria-hidden="true">{% for n in range(k) %}<i {% if n < hits %}class="on"{% endif %}></i>{% endfor %}</span>{% endmacro %}
+{% block title %}Evaluasi | Temu{% endblock %}
+{% block content %}
+<div class="band band-cream band-top">{{ cloud(76, 34, 100) }}{{ cloud(87, 96, 130, 4) }}<div class="container"><div class="page-heading"><div id="mascot">{{ mascot(glass=False) }}</div><div><h1>Rapor keempat metode</h1><p>Semua metode diuji pada artikel, query, dan label relevansi yang sama.</p></div></div>
+{% if error %}
+<section class="panel"><h2>Evaluasi belum dapat dihitung</h2><p role="alert">{{ error }}</p></section></div></div>
+{% else %}
+{% set k = report.k %}
+{% set kinds = [('semua', 'Semua query'), ('kata_kunci', 'Kata kunci'), ('parafrase', 'Parafrase')] %}
+{% set metrics = [('map', 'MAP'), ('precision', 'Precision'), ('recall', 'Recall'), ('mrr', 'MRR')] %}
+<p class="status">{{ icon('info') }}<span><strong>Status label:</strong> {{ report.metadata.status }}.</span></p></div></div>
+<div class="band band-white">{{ wave(1) }}<div class="container"><section class="panel" aria-labelledby="summary-title">
+  <h2 id="summary-title"><span id="chart-title">MAP</span>@{{ k }}, <span id="chart-kind">semua query</span></h2>
+  <p class="muted" id="chart-help" style="margin-bottom:20px">Menilai seberapa banyak artikel relevan yang muncul dan seberapa atas posisinya.</p>
+  <form class="controls" id="chart-controls" action="{{ url_for('evaluation') }}">
+    <fieldset class="needs-js"><legend>Ukuran</legend><div class="segment">{% for key, label in metrics %}<label class="tile"><input class="sr" type="radio" name="metric" value="{{ key }}" {% if loop.first %}checked{% endif %}>{{ label }}</label>{% endfor %}</div></fieldset>
+    <fieldset class="needs-js"><legend>Jenis query</legend><div class="segment">{% for key, label in kinds %}<label class="tile"><input class="sr" type="radio" name="kind" value="{{ key }}" {% if loop.first %}checked{% endif %}>{{ label }}</label>{% endfor %}</div></fieldset>
+    <div role="group" aria-label="Jumlah hasil"><p class="round" style="font-size:15px;margin-bottom:8px">Jumlah hasil</p><div class="segment">{% for n in [5, 10] %}<a class="tile {{ 'is-picked' if n == k }}" style="text-decoration:none" href="{{ url_for('evaluation', k=n, query_id=selected.query_id) }}" {% if n == k %}aria-current="true"{% endif %}>Top {{ n }}</a>{% endfor %}</div></div>
+  </form>
+  <div class="bars" id="chart" aria-live="polite">{% for row in report.summary if row.jenis == 'semua' %}<div class="bar-row method-{{ row.method }}" data-method="{{ row.method }}"><b><i class="swatch"></i>{{ methods[row.method] }}</b><span class="bar-track"><i class="bar-fill" data-grow style="--v:{{ number(row.map) }}"></i></span><span class="val">{{ number(row.map) }}</span></div>{% endfor %}</div>
+  <p class="note">Panjang batang memakai skala 0 sampai 1. Dengan {{ report.queries|length }} query, selisih kecil belum membuktikan satu metode lebih unggul secara umum.</p>
+  <script type="application/json" id="summary-data">{{ report.summary|tojson }}</script>
+  <details class="fold"><summary>Lihat tabel lengkap</summary><div>{% for kind, title in kinds %}{% set rows = report.summary|selectattr('jenis', 'equalto', kind)|list %}
+    <h3>{{ title }} ({{ rows[0].jumlah_query }})</h3>
+    <div class="table-wrap" role="region" aria-label="Metrik {{ title }}" tabindex="0"><table><thead><tr><th scope="col">Metode</th><th scope="col">Precision@{{ k }}</th><th scope="col">Recall@{{ k }}</th><th scope="col">MRR@{{ k }}</th><th scope="col">MAP@{{ k }}</th></tr></thead><tbody>{% for row in rows %}<tr><td>{{ methods[row.method] }}</td>{% for m in ['precision', 'recall', 'mrr', 'map'] %}<td {% if number(row[m]) == number(rows|map(attribute=m)|max) %}class="best"{% endif %}>{{ number(row[m]) }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>{% endfor %}
+    <p class="muted">Latar kuning menandai nilai tertinggi.</p></div></details>
+</section></div></div>
+
+<div class="band band-sky">{{ wave(2) }}<div class="container"><section class="panel" id="rincian" aria-labelledby="detail-title">
+  <h2 id="detail-title">“{{ selected.query }}”</h2>
+  <p class="muted">{{ selected.query_id }}, {{ report.relevant[selected.query_id]|length }} artikel relevan dalam koleksi. Centang hijau berarti artikel itu relevan.</p>
+  <form class="inline-form" action="{{ url_for('evaluation') }}#rincian" method="get"><input type="hidden" name="k" value="{{ k }}"><label>Ganti query<select name="query_id" data-autosubmit>{% for q in report.queries %}<option value="{{ q.query_id }}" {% if q.query_id == selected.query_id %}selected{% endif %}>{{ q.query_id }}: {{ q.query }}</option>{% endfor %}</select></label><button class="button button-line" type="submit">Tampilkan</button></form>
+  <div class="runs">{% for name, label in methods.items() %}<section class="method-{{ name }}" aria-label="Ranking {{ label }}"><h3>{{ label }}<span class="count">{{ pips(table[selected.query_id][name].hits, k) }}{{ table[selected.query_id][name].hits }} dari {{ k }}</span></h3><ol>{% for row in report.runs[selected.query_id, name] %}<li><span class="verdict {{ 'yes' if row.relevant }}">{{ icon('check' if row.relevant else 'minus') }}<span class="sr">{{ 'Relevan' if row.relevant else 'Tidak relevan' }}</span></span><a href="{{ row.url }}" target="_blank" rel="noopener noreferrer">{{ row.rank }}. {{ row.title }}</a><small>{{ '%.4f'|format(row.score) }}</small></li>{% endfor %}</ol></section>{% endfor %}</div>
+  <div class="causes"><h3>Kemungkinan penyebab perbedaannya</h3>
+  {% if selected.query_id in causes %}<ul>{% for text in causes[selected.query_id] %}<li>{{ text }}</li>{% endfor %}</ul>
+  <p class="muted">Berlaku untuk lima hasil teratas. Buktinya dihitung di notebook bagian 9.</p>
+  {% else %}<p>Penjelasan ditulis untuk empat query yang hasilnya paling berbeda.</p>{% endif %}
+  <p>{% for id in causes if id != selected.query_id %}<a href="{{ url_for('evaluation', k=k, query_id=id) }}#rincian">{{ id }}: {% for q in report.queries if q.query_id == id %}{{ q.query }}{% endfor %}</a>{% endfor %}</p></div>
+</section></div></div>
+
+<div class="band band-green">{{ wave(1) }}<div class="container"><section class="panel" aria-labelledby="per-query-title">
+  <h2 id="per-query-title">Artikel relevan yang ditemukan per query</h2>
+  <div class="table-wrap" role="region" aria-label="Hasil per query" tabindex="0"><table class="query-table"><thead><tr><th scope="col">Query</th><th scope="col">Relevan</th>{% for label in methods.values() %}<th scope="col">{{ label }}</th>{% endfor %}</tr></thead><tbody>{% for q in report.queries %}<tr><td><a href="{{ url_for('evaluation', k=k, query_id=q.query_id) }}#rincian">{{ q.query }}</a></td><td>{{ report.relevant[q.query_id]|length }}</td>{% for name in methods %}{% set hits = table[q.query_id][name].hits %}<td class="method-{{ name }}">{{ pips(hits, k) }}{{ hits }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+</section></div></div>
+{% endif %}
+{% endblock %}

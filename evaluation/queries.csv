@@ -1,0 +1,21 @@
+query_id,topic_id,query,jenis
+Q01,T01,sekolah rakyat,kata_kunci
+Q02,T02,anggaran MBG pendidikan,kata_kunci
+Q03,T03,ijazah Gibran,kata_kunci
+Q04,T04,gaji guru,kata_kunci
+Q05,T05,keracunan MBG,kata_kunci
+Q06,T06,sekolah swasta gratis,kata_kunci
+Q07,T07,pembatasan AI siswa,kata_kunci
+Q08,T08,beasiswa,kata_kunci
+Q09,T09,sekolah rusak,kata_kunci
+Q10,T10,Hardiknas 2026,kata_kunci
+Q11,T01,program pendidikan berasrama untuk anak keluarga miskin,parafrase
+Q12,T02,program makan siswa yang memakai jatah dana pendidikan,parafrase
+Q13,T03,keabsahan bukti kelulusan SMA wakil presiden,parafrase
+Q14,T04,upah dan kesejahteraan pengajar sekolah,parafrase
+Q15,T05,siswa jatuh sakit akibat makanan gratis dari pemerintah,parafrase
+Q16,T06,belajar di sekolah non-negeri tanpa membayar SPP,parafrase
+Q17,T07,aturan penggunaan kecerdasan buatan oleh pelajar,parafrase
+Q18,T08,bantuan biaya pendidikan bagi siswa dan mahasiswa,parafrase
+Q19,T09,bangunan kelas tidak layak dipakai belajar,parafrase
+Q20,T10,peringatan hari pendidikan tanggal 2 Mei,parafrase
