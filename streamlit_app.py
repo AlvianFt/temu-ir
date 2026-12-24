@@ -38,6 +38,7 @@ def get_site():
 
 def render(url):
     """Ambil halaman Flask. Alamat berkas static dibuat relatif terhadap static/index.html."""
+    get_site().jinja_env.auto_reload = True  # template yang baru di-push langsung dipakai
     parts = urlsplit(url)
     response = get_site().test_client().get(f"/{parts.path.lstrip('/')}?{parts.query}")
     return response.get_data(as_text=True).replace('"/static/', '"'), response.status_code
