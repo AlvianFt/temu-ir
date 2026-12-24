@@ -1,0 +1,20 @@
+name: Jaga aplikasi tetap aktif
+
+on:
+  schedule:
+    - cron: "17 */5 * * *" # lima kali sehari, jaraknya paling lama 5 jam
+  push:
+    paths: [".github/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  buka:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright==1.62.0
+      - run: python .github/buka_aplikasi.py
