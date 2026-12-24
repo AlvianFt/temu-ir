@@ -1,78 +1,133 @@
-# Temu: Semantic dan Hybrid Search (Tugas 3)
+# Temu
 
-Pencarian 300 berita pendidikan Suara.com dengan empat metode: TF-IDF + Cosine dan BM25 dari
-Tugas 2, Semantic Search, dan Hybrid Search.
+Mesin pencari untuk 300 berita pendidikan dari Suara.com. Satu query bisa dicari dengan empat metode, yaitu TF-IDF, BM25, Semantic Search, dan Hybrid Search, lalu hasilnya dibandingkan.
 
-## Menjalankan
+Coba langsung: https://temu-ir.streamlit.app/
 
-```powershell
-.\.venv\Scripts\python.exe app.py
+Proyek ini dibuat untuk Tugas 3 mata kuliah Temu Kembali Informasi kelas C, Informatika Universitas Muhammadiyah Malang.
+
+| Nama | NIM |
+|---|---|
+| Alvian Farhat | 202310370311436 |
+| Alfito Afdhan Nugraha | 202310370311415 |
+
+## Data
+
+Artikel diambil dari halaman [tag pendidikan Suara.com](https://www.suara.com/tag/pendidikan) pada 14 Oktober 2026, saat mengerjakan Tugas 1. Isinya 300 artikel, tanpa URL atau isi yang berulang. Panjangnya 61 sampai 2.311 kata.
+
+Data mentah ada di `data/dataset_crawling_ir.csv` dengan kolom berikut.
+
+| Kolom | Isi |
+|---|---|
+| `doc_id` | Nomor artikel, D1 sampai D300 |
+| `title` | Judul |
+| `url` | Tautan artikel asli |
+| `content` | Isi artikel |
+| `crawl_date` | Waktu pengambilan |
+| `source` | Sumber berita |
+
+Hak cipta artikel tetap milik Suara.com. Data di sini hanya dipakai untuk tugas kuliah.
+
+## Metode
+
+| Metode | Cara kerja |
+|---|---|
+| TF-IDF + cosine | Memberi bobot pada kata, lalu membandingkan vektor query dan artikel |
+| BM25 | Menghitung kecocokan kata dengan memperhatikan panjang artikel. k1 = 1,2 dan b = 0,75 |
+| Semantic Search | Mengubah query dan artikel menjadi embedding, lalu mengurutkannya dengan cosine similarity |
+| Hybrid Search | Menggabungkan peringkat BM25 dan Semantic Search dengan Reciprocal Rank Fusion, k = 60 |
+
+TF-IDF dan BM25 berasal dari Tugas 2. Teksnya diubah ke huruf kecil, dibersihkan dari tanda baca dan kata umum, lalu diubah ke kata dasar dengan Sastrawi.
+
+Semantic Search memakai model [`intfloat/multilingual-e5-small`](https://huggingface.co/intfloat/multilingual-e5-small). Model ini hanya membaca 512 token, sedangkan 224 artikel lebih panjang dari itu. Karena itu artikel dipecah per 180 kata dengan tumpang tindih 40 kata, dan skor artikel diambil dari bagian yang paling mirip dengan query.
+
+## Hasil evaluasi
+
+Pengujian memakai 20 query dari 10 topik. Setiap topik punya satu query kata kunci, misalnya "gaji guru", dan satu parafrase, misalnya "upah dan kesejahteraan pengajar sekolah". Semua metode diuji dengan query dan label relevansi yang sama.
+
+Rata-rata pada 5 hasil teratas:
+
+| Metode | Precision | Recall | MRR | MAP |
+|---|---:|---:|---:|---:|
+| TF-IDF + cosine | 0,720 | 0,376 | 0,938 | 0,764 |
+| BM25 | 0,730 | 0,378 | **0,963** | 0,805 |
+| Semantic Search | 0,720 | 0,362 | 0,910 | 0,766 |
+| Hybrid Search | **0,750** | **0,392** | **0,963** | **0,815** |
+
+MAP menurut jenis query:
+
+| Metode | Kata kunci | Parafrase |
+|---|---:|---:|
+| TF-IDF + cosine | 0,846 | 0,683 |
+| BM25 | 0,886 | **0,723** |
+| Semantic Search | 0,896 | 0,635 |
+| Hybrid Search | **0,926** | 0,704 |
+
+Hybrid Search tertinggi secara keseluruhan, tetapi BM25 masih lebih baik pada query parafrase. Dengan 20 query, selisih sekecil ini belum cukup untuk menyebut satu metode selalu lebih unggul.
+
+Kriteria relevansi tiap topik ada di [`evaluation/kriteria_relevansi.md`](evaluation/kriteria_relevansi.md). Hasil untuk K = 10 dan rincian per query ada di folder `evaluation`.
+
+## Menjalankan di komputer sendiri
+
+Yang dibutuhkan adalah Git dan Python 3.13. Internet diperlukan saat pertama kali dijalankan untuk mengunduh model sekitar 470 MB.
+
+Unduh kode:
+
+```bash
+git clone https://github.com/AlvianFt/temu-ir.git
+cd temu-ir
 ```
 
-Buka http://localhost:5000. Halamannya: Pencarian, Cara Kerja, dan Evaluasi.
-
-Untuk menyiapkan di komputer lain:
+Pasang pustaka di Windows (PowerShell):
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
 ```
 
-Model (sekitar 470 MB) diunduh ke folder `models` saat pertama dijalankan. Setelah itu aplikasi bisa
-dipakai tanpa internet.
+Di Linux atau macOS:
 
-## Versi Streamlit
-
-`streamlit_app.py` menampilkan halaman Flask yang sama persis di Streamlit, untuk versi online. Perubahan di
-`templates/` dan `static/` otomatis ikut.
-
-```powershell
-.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-Di https://share.streamlit.io: **Create app**, repository `AlvianFt/temu-ir`, branch `main`, main file
-`streamlit_app.py`, lalu pilih Python 3.13 di **Advanced settings**.
+Jalankan aplikasi:
 
-## Label relevansi
-
-Label final diisi AI dan belum ditinjau manual. Untuk meninjaunya sendiri:
-
-1. Di `evaluation/tinjauan_label.xlsx`, ubah **label final** (0 atau 1) bila perlu, lalu ganti "AI" di kolom
-   **peninjau** dengan namamu.
-2. Jalankan perintah berikut, lalu buka ulang aplikasi dan jalankan ulang notebook.
-
-```powershell
-.\.venv\Scripts\python.exe evaluation/buat_qrels.py
-.\.venv\Scripts\python.exe evaluate.py
+```bash
+python app.py
 ```
 
-Baris yang label finalnya kosong memakai usulan label. Status peninjauan tampil di halaman Evaluasi.
+Buka http://localhost:5000. Setelah model tersimpan di folder `models`, aplikasi bisa dipakai tanpa internet.
 
-## Parameter
+Versi Streamlit menampilkan halaman yang sama:
 
-| Bagian | Nilai |
+```bash
+streamlit run streamlit_app.py
+```
+
+## Perintah lain
+
+| Perintah | Kegunaan |
 |---|---|
-| Model | `intfloat/multilingual-e5-small`, 384 dimensi, batas 512 token, revisi dikunci di `src/semantic.py` |
-| Sumber model | https://huggingface.co/intfloat/multilingual-e5-small, lisensi MIT. Alasan pemilihan ada di notebook bagian 3 dan halaman Cara Kerja |
-| Pemecahan artikel | 180 kata, tumpang tindih 40 kata, judul disertakan di tiap bagian (976 bagian) |
-| Skor Semantic | cosine tertinggi di antara bagian artikel |
-| BM25 | k1 = 1,2; b = 0,75 |
-| Hybrid | Reciprocal Rank Fusion, k = 60, 50 artikel teratas dari BM25 dan Semantic |
-| Evaluasi | 20 query, K = 5 dan 10, Precision, Recall, MRR, MAP |
+| `python evaluate.py` | Menghitung ulang evaluasi untuk K = 5 dan K = 10 |
+| `python evaluation/buat_qrels.py` | Membuat ulang `qrels.csv` setelah kolom "label final" di `tinjauan_label.xlsx` diubah |
+| `python -m unittest discover tests` | Menjalankan tes |
 
-Parameter ditetapkan sebelum evaluasi dan tidak disetel dari query uji.
+Penjelasan langkah demi langkah beserta keluarannya ada di [`Tugas_3_Semantic_Hybrid_Search.ipynb`](Tugas_3_Semantic_Hybrid_Search.ipynb).
 
 ## Isi folder
 
-| Berkas | Isi |
-|---|---|
-| `Tugas_3_Semantic_Hybrid_Search.ipynb` | Notebook lengkap beserta keluarannya |
-| `app.py`, `templates/`, `static/` | Prototipe web: Cari, Cara Kerja, Evaluasi |
-| `streamlit_app.py`, `static/index.html` | Versi Streamlit dan penghubungnya ke halaman Flask |
-| `static/koran.js` | Lembar koran di latar beranda dan rak hasil, satu lembar untuk tiap artikel |
-| `src/semantic.py`, `src/hybrid.py` | Semantic Search dan RRF |
-| `src/pembahasan.py` | Penjelasan penyebab perbedaan hasil di halaman Evaluasi |
-| `evaluation/kriteria_relevansi.md` | Kriteria relevansi per topik |
-| `evaluation/tinjauan_label.xlsx` | Lembar peninjauan 509 pasangan topik dan artikel |
-| `evaluation/summary.csv`, `results.csv`, `rankings_top10.csv` | Hasil evaluasi |
-| `tests/` | `python -m unittest discover tests` |
+```text
+app.py               aplikasi web Flask
+streamlit_app.py     versi Streamlit
+evaluate.py          menghitung metrik evaluasi
+data/                dataset mentah dan hasil prapemrosesan
+index/               inverted index dan embedding artikel
+src/                 kode keempat metode, prapemrosesan, dan metrik
+evaluation/          query, label, kriteria relevansi, dan hasil evaluasi
+templates/, static/  tampilan web
+tests/               tes program
+```

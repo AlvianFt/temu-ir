@@ -11,7 +11,7 @@
 {% set k = report.k %}
 {% set kinds = [('semua', 'Semua query'), ('kata_kunci', 'Kata kunci'), ('parafrase', 'Parafrase')] %}
 {% set metrics = [('map', 'MAP'), ('precision', 'Precision'), ('recall', 'Recall'), ('mrr', 'MRR')] %}
-<p class="status">{{ icon('info') }}<span><strong>Status label:</strong> {{ report.metadata.status }}.</span></p></div></div>
+</div></div>
 <div class="band band-white">{{ wave(1) }}<div class="container"><section class="panel" aria-labelledby="summary-title">
   <h2 id="summary-title"><span id="chart-title">MAP</span>@{{ k }}, <span id="chart-kind">semua query</span></h2>
   <p class="muted" id="chart-help" style="margin-bottom:20px">Menilai seberapa banyak artikel relevan yang muncul dan seberapa atas posisinya.</p>
