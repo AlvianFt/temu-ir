@@ -21,6 +21,17 @@ python -m venv .venv
 Model (sekitar 470 MB) diunduh ke folder `models` saat pertama dijalankan. Setelah itu aplikasi bisa
 dipakai tanpa internet.
 
+## Versi Streamlit
+
+`streamlit_app.py` memakai mesin pencarian yang sama dengan tampilan lebih sederhana, untuk versi online.
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
+```
+
+Di https://share.streamlit.io: **Create app**, repository `AlvianFt/temu-ir`, branch `main`, main file
+`streamlit_app.py`, lalu pilih Python 3.13 di **Advanced settings**.
+
 ## Label relevansi
 
 Label final diisi AI dan belum ditinjau manual. Untuk meninjaunya sendiri:
@@ -56,6 +67,7 @@ Parameter ditetapkan sebelum evaluasi dan tidak disetel dari query uji.
 |---|---|
 | `Tugas_3_Semantic_Hybrid_Search.ipynb` | Notebook lengkap beserta keluarannya |
 | `app.py`, `templates/`, `static/` | Prototipe web: Cari, Cara Kerja, Evaluasi |
+| `streamlit_app.py`, `.streamlit/config.toml` | Versi Streamlit dan temanya |
 | `static/koran.js` | Lembar koran di latar beranda dan rak hasil, satu lembar untuk tiap artikel |
 | `src/semantic.py`, `src/hybrid.py` | Semantic Search dan RRF |
 | `src/pembahasan.py` | Penjelasan penyebab perbedaan hasil di halaman Evaluasi |

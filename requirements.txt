@@ -1,8 +1,12 @@
 Flask==3.1.2
+streamlit==1.68.0
 Sastrawi==1.0.1
 sentence-transformers==6.3.0
 transformers==5.12.1
-torch>=2.6.0
+# Linux (Streamlit Cloud): PyTorch khusus CPU supaya ukurannya kecil.
+torch @ https://download.pytorch.org/whl/cpu/torch-2.6.0%2Bcpu-cp312-cp312-linux_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.12"
+torch @ https://download.pytorch.org/whl/cpu/torch-2.6.0%2Bcpu-cp313-cp313-linux_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.13"
+torch>=2.6.0 ; sys_platform != "linux" or platform_machine != "x86_64" or python_version not in "3.12 3.13"
 numpy
 openpyxl
 pandas
